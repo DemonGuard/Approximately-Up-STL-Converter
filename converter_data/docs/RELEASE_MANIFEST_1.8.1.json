@@ -1,0 +1,19 @@
+{
+  "version": "1.8.1",
+  "based_on": "1.8.0",
+  "date": "2026-12-30",
+  "changes": [
+    "Startup environment check is read-only and performs no venv creation, download or installation.",
+    "Green opt-in setup button appears beside Create Blueprint only when required components are missing; a confirmation dialog precedes venv creation and package download/install.",
+    "Setup button disappears after successful initialization and returns on setup failure.",
+    "X/Y/Z rotation starts at 0 degrees every session; saved rotations are ignored.",
+    "Visible -90/+90 rotation button effects are inverted for all axes.",
+    "Rear-wall dashed projections include bottom edges at Z=0 and retain the exact model X/Y extents for STL and Blueprint."
+  ],
+  "production_converter_changed": false,
+  "bp_serializer_changed": false,
+  "controlled_reference_files_changed": false,
+  "startup_download_without_consent": false,
+  "native_windows_test": "not performed",
+  "in_game_import_test": "not performed"
+}

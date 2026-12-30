@@ -1,0 +1,24 @@
+{
+  "version": "1.7.5",
+  "date": "2026-12-30",
+  "checks": {
+    "settings_and_preview_equal_weights": true,
+    "measured_column_widths_px": [
+      686,
+      687
+    ],
+    "column_difference_px": 1,
+    "zoom_slider_visual_length_px": 130,
+    "zoom_slider_visual_width_px": 12,
+    "zoom_slider_thumb_length_px": 14,
+    "zoom_range_percent": [
+      100,
+      300
+    ],
+    "zoom_step_percent": 25,
+    "slider_does_not_fill_panel_height": true,
+    "production_converter_changed": false,
+    "bp_serializer_changed": false
+  },
+  "native_windows_test": "not performed"
+}

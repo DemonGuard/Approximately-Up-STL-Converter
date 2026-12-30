@@ -1,0 +1,20 @@
+{
+  "version": "1.8.2",
+  "based_on": "1.8.1",
+  "date": "2026-12-30",
+  "changes": [
+    "Green setup button click is the explicit user consent; no extra confirmation popup is shown.",
+    "Adjacent status text explains private environment creation, required package names and internet requirement.",
+    "Bundled default language is English; preview remains off by default.",
+    "Rear-wall projection lower edges align with actual STL/Blueprint minimum Z instead of build-floor Z=0.",
+    "Clicking the STL/Blueprint preview tab opts into rendering; Blueprint mode is set before exactly one BP render is scheduled.",
+    "The Preview Blueprint result action uses the same single-request path.",
+    "Production STL conversion and BP serialization are unchanged."
+  ],
+  "production_converter_changed": false,
+  "bp_serializer_changed": false,
+  "controlled_reference_files_changed": false,
+  "startup_download_without_consent": false,
+  "native_windows_test": "not performed",
+  "in_game_import_test": "not performed"
+}

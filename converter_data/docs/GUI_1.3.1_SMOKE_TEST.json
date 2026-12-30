@@ -1,0 +1,72 @@
+{
+  "application_version": "1.3.1",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_python_syntax": "passed",
+    "converter_python_syntax": "passed",
+    "cli_x_alignment_auto": "passed",
+    "cli_manual_numeric_x_alignment_override": "passed",
+    "gui_default_x_alignment_value": "auto",
+    "gui_manual_x_shift_validation": "passed by source inspection and method test",
+    "game_position_encoder_regressions": "passed (4 known in-game regression points)",
+    "no_csv_unless_selected": "unchanged; passed in existing 1.3.0 CLI contract",
+    "native_windows_gui": "pending native Windows desktop verification"
+  },
+  "regression_tests": {
+    "krait_mk2_65_auto": {
+      "x_alignment_shift_model_units": -0.518318697810173,
+      "grid": [
+        64,
+        65,
+        13
+      ],
+      "final_surface_cells": 6200,
+      "unmatched_source_voxels": 70,
+      "blocks": {
+        "1x1x1": 426,
+        "2x1x1": 475,
+        "2x2x1": 1206
+      },
+      "total_blocks": 2107,
+      "matches_prior_user_confirmed_krait_result": true
+    },
+    "krait_mk2_65_manual_zero_regression": {
+      "x_alignment_shift_model_units": 0.0,
+      "grid": [
+        64,
+        65,
+        13
+      ],
+      "final_surface_cells": 6133,
+      "unmatched_source_voxels": 1793,
+      "blocks": {
+        "1x1x1": 2179,
+        "2x1x1": 419,
+        "2x2x1": 779
+      },
+      "total_blocks": 3377
+    },
+    "imperial_clipper_49_auto": {
+      "x_alignment_shift_model_units": 0.028793334960941053,
+      "grid": [
+        47,
+        49,
+        12
+      ],
+      "final_surface_cells": 2529,
+      "unmatched_source_voxels": 0,
+      "blocks": {
+        "1x1x1": 209,
+        "2x1x1": 364,
+        "2x2x1": 398
+      },
+      "total_blocks": 971
+    }
+  },
+  "notes": [
+    "Version 1.3.0 defaulted to a numeric X shift of 0.0. On the symmetric Krait STL this placed the mirror plane between the voxel-lattice phase and created many unmatched surface cells, all conservatively emitted as 1x1x1 blocks.",
+    "Version 1.3.1 defaults to auto alignment by matching the mesh X bounding-box centre to the voxel-grid X centre. The Krait test reproduces the old manually calibrated successful block counts.",
+    "A numeric X alignment override remains available in Advanced Settings.",
+    "CLI conversion was tested in the available Linux environment. Native Windows desktop operation still needs user verification."
+  ]
+}

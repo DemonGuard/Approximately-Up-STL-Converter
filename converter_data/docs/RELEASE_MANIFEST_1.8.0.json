@@ -1,0 +1,16 @@
+{
+  "version": "1.8.0",
+  "based_on": "1.7.9",
+  "date": "2026-12-30",
+  "changes": [
+    "Exact model bounds unchanged; added dashed top-footprint projections on rear walls X=0 and Y=100 down to floor.",
+    "Four lower-corner floor drop-lines retained.",
+    "Same STL and Blueprint rendering behavior.",
+    "Blueprint preview now sets mode before enabling and schedules one render request.",
+    "Missing BP preview file is reported visibly and in Activity log."
+  ],
+  "production_converter_changed": false,
+  "bp_serializer_changed": false,
+  "controlled_reference_files_changed": false,
+  "native_windows_test": "not performed"
+}

@@ -1,0 +1,16 @@
+{
+  "application": "Approximately Up – STL to Blueprint Converter",
+  "version": "1.7.0",
+  "target_game_version": "1.0.327",
+  "entry_point": "converter_STL_to_Blueprint.pyw",
+  "main_converter": "converter_data/Approximately_Up_Converter_Backup/tools/convert_stl_shell.py",
+  "preview_helper": "converter_data/Approximately_Up_Converter_Backup/tools/preview_3d.py",
+  "release_notes": "converter_data/docs/CHANGELOG_GUI_1.7.0.md",
+  "smoke_test": "converter_data/docs/GUI_1.7.0_SMOKE_TEST.json",
+  "native_windows_test": false,
+  "in_game_test": false,
+  "conversion_engine_changed": true,
+  "calibrated_krait_output_unchanged": true,
+  "reference_files_changed": false,
+  "tested_non_watertight_upload": "xxx_-_donny.stl"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.7.7",
+  "date": "2026-12-30",
+  "checks": {
+    "python_syntax_app": "passed",
+    "python_syntax_preview_helper": "passed",
+    "gui_build_xvfb": "passed",
+    "full_width_shift_label_en": "passed",
+    "full_width_shift_label_de": "passed",
+    "status_label_font_pt": 10,
+    "scrollbar_hidden_when_content_fits": true,
+    "scrollbar_shown_when_content_overflows": true,
+    "canvas_returns_to_top_after_resize": true,
+    "preview_arrow_en": "Front",
+    "preview_arrow_de": "Vorne",
+    "preview_arrow_global_direction": "Y-",
+    "dimension_estimate_donny_target_100_scale_100_rotation_0": [
+      40,
+      100,
+      40
+    ],
+    "dimension_estimate_donny_target_90_scale_100_rotation_z_90": [
+      90,
+      36,
+      36
+    ],
+    "dimension_estimate_uses_same_transform_as_preview": true,
+    "dimension_estimate_updates_on_length_scale_rotation_and_stl": true,
+    "dimension_estimate_is_approximate": true,
+    "dimension_estimate_process_cancelled_on_window_close": true,
+    "production_converter_changed": false,
+    "bp_serializer_changed": false,
+    "reference_files_changed": false
+  },
+  "native_windows_test": "not performed",
+  "in_game_test": "not performed"
+}

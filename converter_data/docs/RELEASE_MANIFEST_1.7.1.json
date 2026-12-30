@@ -1,0 +1,17 @@
+{
+  "application": "Approximately Up – STL to Blueprint Converter",
+  "version": "1.7.1",
+  "target_game_version": "1.0.327",
+  "entry_point": "converter_STL_to_Blueprint.pyw",
+  "debug_launcher": "Start_Converter_Debug.bat",
+  "main_converter": "converter_data/Approximately_Up_Converter_Backup/tools/convert_stl_shell.py",
+  "preview_helper": "converter_data/Approximately_Up_Converter_Backup/tools/preview_3d.py",
+  "release_notes": "converter_data/docs/CHANGELOG_GUI_1.7.1.md",
+  "smoke_test": "converter_data/docs/GUI_1.7.1_SMOKE_TEST.json",
+  "native_windows_test": false,
+  "in_game_test": false,
+  "conversion_engine_changed": false,
+  "bp_serialization_changed": false,
+  "reference_files_changed": false,
+  "startup_fix": "Defer Pillow import until private venv is ready; add launch_error.log and console launcher."
+}

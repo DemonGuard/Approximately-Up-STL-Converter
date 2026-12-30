@@ -1,0 +1,43 @@
+{
+  "application_version": "1.3.2",
+  "game_version": "1.0.327",
+  "checks": [
+    {
+      "name": "Python syntax compile",
+      "result": "passed"
+    },
+    {
+      "name": "Tk GUI construction under Xvfb",
+      "result": "passed"
+    },
+    {
+      "name": "English UI and themed language menu",
+      "result": "passed"
+    },
+    {
+      "name": "German UI language switching",
+      "result": "passed"
+    },
+    {
+      "name": "Section heading background and font style",
+      "result": "passed"
+    },
+    {
+      "name": "Ready status punctuation EN/DE",
+      "result": "passed"
+    },
+    {
+      "name": "Footer creator credit strings",
+      "result": "passed"
+    },
+    {
+      "name": "Converter engine unchanged from 1.3.1",
+      "result": "passed"
+    },
+    {
+      "name": "Native Windows desktop interaction",
+      "result": "not tested in this environment"
+    }
+  ],
+  "notes": "Visual-only GUI update. Conversion engine and blueprint generation logic are unchanged."
+}

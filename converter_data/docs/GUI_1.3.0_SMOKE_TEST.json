@@ -1,0 +1,67 @@
+{
+  "application_version": "1.3.0",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_python_syntax": "passed",
+    "converter_python_syntax": "passed",
+    "english_scale_x_tooltip": "passed by source inspection",
+    "english_scale_y_tooltip": "passed by source inspection",
+    "english_scale_z_tooltip": "passed by source inspection",
+    "german_scale_x_tooltip": "passed by source inspection",
+    "german_scale_y_tooltip": "passed by source inspection",
+    "german_scale_z_tooltip": "passed by source inspection",
+    "scale_range_10_to_500": "passed by CLI validation and GUI validation method",
+    "scale_100_regression": "passed: same target grid, final cell count, block-type counts and block count as 1.2.2 for the same Krait source STL and target length 65",
+    "scale_x_130": "passed: width grid extent increases from 23 to 31 cells in 24-cell smoke model",
+    "scale_y_130": "passed: target length remains 24; width ratio changes as expected after target-length fitting",
+    "scale_z_130": "passed: height grid extent increases from 5 to 7 cells in 24-cell smoke model",
+    "report_records_scaling": "passed",
+    "preview_titles_include_scaling": "passed by source inspection",
+    "gui_tk_window": "pending native Windows desktop verification",
+    "advanced_settings_panel_visibility": "passed under Xvfb: panel is inserted before Create Blueprint and remains visible in scrollable content area",
+    "scrollable_main_window": "passed under Xvfb: advanced panel, output controls and lower content remain reachable by vertical scrolling",
+    "tooltip_hover": "passed under Xvfb: Scale X hover tooltip displayed localized dynamic text",
+    "scale_input_validation": "passed: values 10 and 500 are allowed; values outside the range and non-integers are rejected"
+  },
+  "test_model": "krait_mk2.stl included in the backup data",
+  "smoke_target_length": 24,
+  "scale_smoke_results": {
+    "100_100_100": {
+      "grid": [
+        23,
+        24,
+        5
+      ],
+      "blocks": 286
+    },
+    "130_100_100": {
+      "grid": [
+        31,
+        24,
+        5
+      ],
+      "blocks": 363
+    },
+    "100_130_100": {
+      "grid": [
+        19,
+        24,
+        5
+      ],
+      "blocks": 227
+    },
+    "100_100_130": {
+      "grid": [
+        23,
+        24,
+        7
+      ],
+      "blocks": 352
+    }
+  },
+  "notes": [
+    "When Scale Y changes, the mesh is still resized to the configured target cell length along Y. Scale Y therefore changes the proportions of the other axes relative to that final length rather than changing the final Y cell count.",
+    "The tool was syntax-checked and the CLI conversion engine was tested in the available environment. Native Windows GUI interaction was not verified here.",
+    "A Tk window/widget smoke test was executed under Xvfb. This validates layout and tooltip behavior but is not a native Windows desktop test."
+  ]
+}

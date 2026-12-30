@@ -1,0 +1,19 @@
+{
+  "version": "1.7.1",
+  "purpose": "startup hotfix",
+  "checks": {
+    "gui_syntax_compiles": true,
+    "pillow_not_imported_at_module_load": true,
+    "pillow_loaded_from_private_venv_after_environment_ready": true,
+    "private_site_packages_resolved_via_sysconfig": true,
+    "tkinter_import_failure_is_captured": true,
+    "startup_exception_logged_to_converter_data_logs_launch_error_log": true,
+    "debug_batch_launcher_included": true,
+    "converter_algorithm_changed": false,
+    "bp_serialization_changed": false,
+    "preview_renderer_changed": false,
+    "reference_data_changed": false
+  },
+  "native_windows_test": "not performed in this environment",
+  "in_game_test": "not applicable; no conversion changes"
+}

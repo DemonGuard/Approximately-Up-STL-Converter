@@ -1,0 +1,42 @@
+{
+  "application_version": "1.2.1",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_and_converter_python_compile": true,
+    "stl_and_length_change_traces_present": true,
+    "button_ready_state_checks_existing_stl_extension_and_length_range": true,
+    "default_export": {
+      "blueprint_bp": true,
+      "metadata_bpmeta": true,
+      "preview_pngs": false,
+      "report_json": false,
+      "blocklist_csv": false,
+      "per_conversion_zip": false
+    },
+    "all_optional_exports_enabled": {
+      "preview_pngs": true,
+      "report_json": true,
+      "blocklist_csv": true,
+      "per_conversion_zip": false
+    },
+    "localized_blocklist_filename": true,
+    "report_contains_optional_blocklist_path": true,
+    "blocklist_csv_headers_follow_selected_language": true,
+    "per_conversion_zip_removed": true,
+    "no_optional_output_files_by_default": true,
+    "gui_button_ready_state_unit_test": true
+  },
+  "test_model": "imperial_clipper.stl",
+  "test_target_lengths": [
+    18,
+    19
+  ],
+  "default_run_blocks": 126,
+  "optional_run_blocks": 150,
+  "notes": [
+    "The command-line conversion engine was executed successfully for both default and all-optional-output cases.",
+    "The GUI source passed Python bytecode compilation. A native Windows GUI interaction test was not available in this environment.",
+    "The no-optional-output run created only .bp and .bpmeta output files. No CSV, PNG, JSON report, or per-conversion ZIP was created.",
+    "Both English default and German all-optional export modes were executed against the Imperial Clipper STL; output contents and optional-file paths were asserted."
+  ]
+}

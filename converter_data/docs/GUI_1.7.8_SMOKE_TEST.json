@@ -1,0 +1,33 @@
+{
+  "version": "1.7.8",
+  "date": "2026-12-30",
+  "checks": {
+    "per_axis_estimates_in_preview_legend": true,
+    "estimate_uses_preview_transform_pipeline": true,
+    "stl_bounds_projected_to_floor_z0": true,
+    "full_width_axis_alignment_shift_label": true,
+    "width_axis_label_wrap_after_width_axis": true,
+    "production_converter_unchanged": true,
+    "bp_serializer_unchanged": true,
+    "native_windows_test": "not performed",
+    "gui_tk_test_1440x980": "passed under Xvfb",
+    "preview_dimensions_donny_target_100_scale_100_rotation_0": {
+      "x": 40,
+      "y": 100,
+      "z": 40,
+      "status": "passed"
+    },
+    "preview_dimensions_donny_target_90_rotation_z_90": {
+      "x": 90,
+      "y": 36,
+      "z": 36,
+      "longest_axis": "X",
+      "status": "passed"
+    },
+    "preview_render_donny_520x520": "passed",
+    "floor_drop_guides_visible_in_stl_render": true,
+    "german_width_axis_label": "Breitenachsen-\\nAusrichtungsversatz"
+  },
+  "native_windows_test": "not performed",
+  "in_game_test": "not performed"
+}

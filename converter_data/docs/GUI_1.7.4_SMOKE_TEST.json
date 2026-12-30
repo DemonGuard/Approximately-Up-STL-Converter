@@ -1,0 +1,17 @@
+{
+  "version": "1.7.4",
+  "date": "2026-12-30",
+  "checks": {
+    "disabled_message_only_inside_preview": true,
+    "disabled_message_paragraph_break": true,
+    "zoom_label_shortened": true,
+    "zoom_percentage_label_removed": true,
+    "preview_axis_labels_panel_background": true,
+    "layout_ratio_settings_to_preview": "2:1",
+    "width_axis_shift_tooltip_expanded": true,
+    "preview_orientation_button_removed": true,
+    "production_converter_changed": false,
+    "bp_serializer_changed": false
+  },
+  "native_windows_test": "not performed"
+}

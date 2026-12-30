@@ -1,0 +1,18 @@
+{
+  "version": "1.8.2",
+  "date": "2026-12-30",
+  "checks": {
+    "inline_setup_consent_no_popup": "passed",
+    "setup_status_label_wraps_beside_button": "passed",
+    "bundled_default_language": "en",
+    "bundled_preview_default": false,
+    "wall_baseline_matches_actual_min_z": "passed coordinate test for STL and BP bounds",
+    "blueprint_tab_from_preview_off": "passed in Tk GUI test; exactly one render request",
+    "blueprint_result_button_from_preview_off": "same tested shared path",
+    "blueprint_renderer_krait_reference": "passed",
+    "production_converter_changed": false,
+    "bp_serializer_changed": false,
+    "controlled_reference_files_changed": false,
+    "native_windows_test": "not performed"
+  }
+}

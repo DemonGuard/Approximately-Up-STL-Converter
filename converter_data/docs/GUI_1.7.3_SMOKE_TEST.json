@@ -1,0 +1,17 @@
+{
+  "version": "1.7.3",
+  "date": "2026-12-30",
+  "checks": {
+    "python_syntax_gui": "passed",
+    "preview_panel_visible_when_unchecked": "passed under Xvfb; grid-mapped in the default fresh profile",
+    "preview_checkbox_in_preview_panel_header": "passed; label is localized and placed beside 3D PREVIEW title",
+    "preview_panel_layout_ratio_2_to_1_always": "passed under Xvfb; preview about 36.6% of combined settings/preview width",
+    "preview_render_skipped_when_unchecked": "passed; no render schedule at launch while checkbox is unchecked",
+    "preview_render_scheduled_when_checked": "passed; checkbox schedules one render attempt",
+    "preview_disable_cancels_render_and_releases_cache": "passed; pending process cancellation/cache clearing retained and UI-tested",
+    "zoom_range_100_300_step_25": "passed; unchanged from 1.7.2",
+    "conversion_pipeline_unchanged_from_1.7.2": "passed; convert_stl_shell.py and preview_3d.py byte-identical",
+    "native_windows_test": false,
+    "in_game_import_test": false
+  }
+}

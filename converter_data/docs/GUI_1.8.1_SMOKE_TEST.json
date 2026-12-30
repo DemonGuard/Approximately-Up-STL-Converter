@@ -1,0 +1,26 @@
+{
+  "version": "1.8.1",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_syntax": true,
+    "preview_renderer_syntax": true,
+    "startup_check_read_only": true,
+    "no_auto_venv_creation": true,
+    "no_auto_download_or_install": true,
+    "setup_button_appears_when_components_missing": true,
+    "declining_confirmation_starts_no_setup": true,
+    "ready_event_sets_python_executable_and_hides_button": true,
+    "stale_saved_z_rotation_90_ignored": true,
+    "startup_rotation_xyz_zero": true,
+    "minus90_button_applies_plus90_all_axes": true,
+    "plus90_button_applies_minus90_all_axes": true,
+    "rear_wall_bottom_edges_at_z0": true,
+    "rear_wall_projections_match_model_xy_extents": true,
+    "stl_static_render": true,
+    "blueprint_static_render": true,
+    "production_converter_unchanged": true,
+    "controlled_reference_files_unchanged": true
+  },
+  "native_windows_test": "not performed",
+  "in_game_import_test": "not performed"
+}

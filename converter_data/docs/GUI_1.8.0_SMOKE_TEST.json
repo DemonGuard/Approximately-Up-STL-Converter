@@ -1,0 +1,19 @@
+{
+  "version": "1.8.0",
+  "checks": {
+    "preview_3d_py_syntax": true,
+    "converter_gui_syntax": true,
+    "stl_static_render": true,
+    "blueprint_static_render": true,
+    "rear_wall_projection_guides_stl": true,
+    "rear_wall_projection_guides_blueprint": true,
+    "lower_corner_floor_drops_retained": true,
+    "blueprint_preview_mode_set_before_enable": true,
+    "blueprint_preview_single_render_request": true,
+    "missing_bp_path_visible_error": true,
+    "production_converter_unchanged": true,
+    "controlled_reference_files_unchanged": true
+  },
+  "native_windows_test": "not performed",
+  "in_game_import_test": "not performed"
+}

@@ -1,0 +1,71 @@
+{
+  "application_version": "1.2.0",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_python_syntax_compilation": true,
+    "converter_python_syntax_compilation": true,
+    "english_cli_no_optional_files": {
+      "passed": true,
+      "test_input": "models/source_stl/krait_mk2.stl",
+      "target_length": 24,
+      "language": "en",
+      "grid_xyz": [
+        23,
+        24,
+        5
+      ],
+      "final_surface_cells": 791,
+      "blocks": {
+        "1x1x1": 57,
+        "2x1x1": 91,
+        "2x2x1": 138,
+        "total": 286
+      },
+      "generated_previews": false,
+      "generated_report": false,
+      "csv_created": false,
+      "files_created": [
+        ".bp",
+        ".bpmeta",
+        "_ApproximatelyUp.zip"
+      ],
+      "bundle_integrity": "passed"
+    },
+    "german_cli_optional_files": {
+      "passed": true,
+      "test_input": "models/source_stl/krait_mk2.stl",
+      "target_length": 24,
+      "language": "de",
+      "grid_xyz": [
+        23,
+        24,
+        5
+      ],
+      "final_surface_cells": 791,
+      "blocks": {
+        "1x1x1": 57,
+        "2x1x1": 91,
+        "2x2x1": 138,
+        "total": 286
+      },
+      "generated_previews": true,
+      "generated_report": true,
+      "csv_created": false,
+      "files_created": [
+        ".bp",
+        ".bpmeta",
+        "_3D.png",
+        "_Isometrisch.png",
+        "_Filtervergleich.png",
+        "_Bericht.json",
+        "_ApproximatelyUp.zip"
+      ],
+      "bundle_integrity": "passed",
+      "report_text_language": "German"
+    }
+  },
+  "not_tested": [
+    "Native Windows Tkinter window launch and interactive GUI behavior were not executable in this Linux build environment.",
+    "Windows first-run dependency installation was not run natively; setup logic uses a staged estimated percentage because pip does not expose a reliable total dependency count."
+  ]
+}

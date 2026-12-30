@@ -1,0 +1,28 @@
+{
+  "application_version": "1.2.2",
+  "date": "2026-12-30",
+  "checks": {
+    "gui_python_syntax": "passed",
+    "converter_python_syntax": "passed",
+    "game_blueprints_folder_button": "static code check passed; points to %USERPROFILE%/AppData/LocalLow/ApproximatelyGames/ApproximatelyUp/Blueprints and creates the folder if missing",
+    "default_name_en": "passed: imperial_clipper - 10 cells",
+    "default_name_de": "passed: imperial_clipper - 10 Zellen",
+    "minimum_length_9": "passed: rejected by command-line converter with exit code 2",
+    "minimum_length_10": "passed: generated a valid structural BP and matching BP metadata",
+    "optional_exports_disabled": "passed: only .bp and .bpmeta were created",
+    "optional_exports_enabled_de": "passed: preview images, JSON report and CSV blocklist were created with German filenames",
+    "extra_per_blueprint_zip": "not created",
+    "advanced_settings_button": "retained"
+  },
+  "test_model": "imperial_clipper.stl",
+  "test_target_length": 10,
+  "minimal_output": {
+    "total_blocks": 40,
+    "grid": [9, 10, 3],
+    "files": [".bp", ".bpmeta"]
+  },
+  "limitations": [
+    "The Tk GUI was syntax-checked but not launched in a native Windows desktop session.",
+    "The converter smoke test was executed in the available Python 3.13 environment; the packaged application still requires Python 3.11 or newer on Windows."
+  ]
+}

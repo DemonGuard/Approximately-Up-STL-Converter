@@ -1,0 +1,18 @@
+{
+  "version": "1.7.2",
+  "date": "2026-12-30",
+  "checks": {
+    "python_syntax_gui": "passed",
+    "python_syntax_converter": "passed",
+    "gui_preview_default_off": "passed under Xvfb",
+    "gui_preview_toggle_layout": "passed; preview 33.7% width when enabled and settings use full width when disabled",
+    "zoom_range_100_300_step_25": "passed; scale from=300, to=100, resolution=25, initial=100",
+    "preview_disabled_cancels_pending_render_and_releases_cached_image": "passed",
+    "donny_stl_non_watertight_conversion": "passed with networkx import blocked; 39x100x40, 8155 shell cells, 3350 blocks, 9428 seal voxels added",
+    "donny_bp_validation": "passed; 5044-byte header, 3350 records, unique GUIDs, unique positions, no unknown block types",
+    "krait_reference_regression": "passed; 64x65x13, 6200 shell cells, 2107 blocks; header and all non-GUID record bytes match known-good reference",
+    "native_windows_test": false,
+    "in_game_import_test": false,
+    "preview_disabled_terminates_running_render_process": "passed with a simulated active renderer process under Xvfb"
+  }
+}
