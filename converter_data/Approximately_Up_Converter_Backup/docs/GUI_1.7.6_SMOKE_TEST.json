@@ -1,0 +1,38 @@
+{
+  "version": "1.7.6",
+  "date": "2026-12-30",
+  "checks": {
+    "python_syntax": "passed",
+    "gui_import_and_build_under_xvfb": "passed",
+    "default_preview_disabled_panel_persists": true,
+    "preview_toggle_keeps_panel_geometry": true,
+    "zoom_slider_visual_length_px": 195,
+    "zoom_slider_visual_width_px": 12,
+    "zoom_slider_thumb_length_px": 14,
+    "zoom_range_percent": [
+      100,
+      300
+    ],
+    "zoom_step_percent": 25,
+    "rotation_reset_shares_row_with_xyz_controls": true,
+    "width_axis_shift_shares_row_with_scale_xyz": true,
+    "length_and_blueprint_name_share_primary_row": true,
+    "results_and_activity_side_by_side": true,
+    "optional_output_checkboxes_all_visible": true,
+    "preview_disabled_message_wraps_to_square_host": true,
+    "settings_preview_column_widths_px": [
+      686,
+      687
+    ],
+    "column_difference_px": 1,
+    "content_height_px": 936,
+    "available_canvas_height_px": 980,
+    "all_content_visible_without_vertical_scroll": true,
+    "production_converter_changed": false,
+    "preview_renderer_changed": false,
+    "bp_serializer_changed": false,
+    "reference_files_changed": false
+  },
+  "native_windows_test": "not performed",
+  "in_game_test": "not performed"
+}

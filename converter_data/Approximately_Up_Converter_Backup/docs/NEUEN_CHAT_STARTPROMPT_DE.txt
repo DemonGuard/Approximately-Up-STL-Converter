@@ -1,0 +1,64 @@
+# Startprompt für einen neuen Chat
+
+Ich setze mein Projekt „Approximately Up – STL-zu-Blueprint-Konverter“ fort. Dieses ZIP ist das vollständige Arbeitsbackup. Bitte lies zuerst die README.md im ZIP-Stammverzeichnis und danach die technischen Dokumente in `converter_data/Approximately_Up_Converter_Backup/docs/`. Die Dateien unter `references/` sind kontrollierte Referenz-Saves und dürfen nicht durch Annahmen ersetzt werden.
+
+Wichtige Punkte:
+- Spielversion 1.0.327.
+- BP: 5044-Byte-Header + 48-Byte-Records.
+- Die gepackte Positions-/Orientierungsadresse in Record-Bytes 32–35 ist gemeinsam zu behandeln. Nicht Byte 35 isoliert verändern.
+- Bewährte Blocktypen und alle sechs Großblock-Footprints stehen in `docs/GROSSBLOCKS_DE.md`.
+- Positionierung, Chunk-16er-Struktur, 100³-Baubereich und Regressionstests sind dokumentiert.
+- 1×1×1-Konvertierungen sowie 2×1×1- und 2×2×1-Footprints wurden vom Nutzer im Spiel erfolgreich geprüft.
+- Die Krait Mk-II-Hülle wurde im Spiel als nahezu perfekt bestätigt. Kleine Hüllenlöcher sind akzeptabel; versteckte Innenblöcke sollen vermieden werden.
+- Symmetrische Schiffe sollen möglichst symmetrische 2×1×1-/2×2×1-Paarungen bekommen. Keine Geometrie erfinden, um Symmetrie zu erzwingen.
+- Der aktuelle Produktionskonverter liegt unter `converter_data/Approximately_Up_Converter_Backup/tools/convert_stl_shell.py`.
+- Die aktuelle Windows-GUI heißt `converter_STL_to_Blueprint.pyw` (GUI 1.7.7), startet standardmäßig auf Englisch und kann auf Deutsch umgestellt werden. Die Mindestlänge beträgt 10 Zellen. PNG-Vorschau-Export, JSON-Bericht und CSV-Blockliste sind optionale Haken. Der Ergebnis-Button „Open Blueprint folder“ öffnet den Spielordner unter `%USERPROFILE%\AppData\LocalLow\ApproximatelyGames\ApproximatelyUp\Blueprints`. Die Advanced Settings (Scale X/Y/Z und X-Alignment-Shift) sind direkt in Abschnitt 02 „Size & Blueprint“ integriert.
+
+Bitte arbeite auf Basis der tatsächlichen Dateien und unterscheide klar zwischen experimentell bestätigt, plausibel und noch ungetestet. Vor Ausgabe neuer BP-Dateien alle Records, GUIDs, Positionen, Footprints und ZIP-Inhalte prüfen. Ein erfolgreicher statischer Check ist nicht gleichbedeutend mit einem In-Game-Test.
+
+GUI 1.4.0 (historischer Ausgangsstand) ergänzte einen 90°-STL-Ausrichtungseditor mit 100×100×100-Baubereich, 90°-Drehungen um X/Y/Z und eine interaktive Vorschau der tatsächlich erzeugten BP-Block-Footprints. Die damalige Y-Achsen-Vorgabe wurde in GUI/Engine 1.7.0 aufgehoben: Die Ziellänge wird jetzt an die längste skalierte Achse nach Rotation angepasst. Implementierung: tools/preview_3d.py und tools/convert_stl_shell.py.
+
+
+Historischer GUI-Stand 1.7.0. Die rechte Seite des Hauptfensters enthält eine kleinere feste, quadratische 3D-Vorschau; 02 und 03 stehen links untereinander und sind breiter. STL- und Blueprint-Auswahl sowie der Zoom-Slider stehen vertikal links neben dem Bild. Zoom 0–300 % skaliert nur das bereits gerenderte Bild und startet keinen neuen 3D-Renderlauf; 0 % blendet das Bild aus. STL-Dreiecke und sichtbare Blueprint-Blockflächen haben winkelabhängiges Shading ohne Polygonkanten-Overlay und dieselbe leicht transparente Materialfarbe. Der Bodenpfeil zeigt Y−/Vorne. In Abschnitt 02 gibt es direkte −90°/+90°-Drehschaltflächen für X/Y/Z samt Winkelanzeige und Reset; der separate 90°-Ausrichtungsdialog bleibt zusätzlich erhalten. Scale X/Y/Z und X-Alignment-Shift sind direkt in Abschnitt 02 integriert. Der Renderer liegt in `tools/preview_3d.py`. Die GUI 1.7.0 ändert nicht das BP-Dateiformat (5044-Byte-Header, 48-Byte-Records, Positionen in Bytes 32–35) und lässt die kontrollierten Referenzdateien unverändert. Der Konverter wurde jedoch funktional erweitert: Ziellänge entlang der längsten Achse nach Rotation/Scale sowie voxelbasierte Abdichtung nicht-watertight Meshes. Krait ohne Rotation bleibt byte-/positionsseitig auf dem bekannten Referenzergebnis.
+
+
+GUI-Hinweis (1.7.1): Der GUI-Start lädt Pillow erst nach erfolgreicher Vorbereitung der privaten virtuellen Umgebung. Startfehler werden unter converter_data/logs/launch_error.log protokolliert; Start_Converter_Debug.bat zeigt Fehler mit sichtbarer Konsole. Der Produktionskonverter und BP-Serializer wurden in diesem Hotfix nicht geändert.
+
+
+Aktueller GUI-Stand 1.7.3: Der 3D-Vorschaubereich bleibt dauerhaft rechts sichtbar und belegt ca. ein Drittel der Breite; 02/03 belegen dauerhaft ca. zwei Drittel. Die Checkbox direkt im Kopf des Vorschaubereichs schaltet nur das Rendering ein/aus. Standard ist aus; ohne Haken wird kein Renderer gestartet und die Vorschau-Cache-Ressourcen werden freigegeben. Zoom 100–300 % in 25-%-Schritten skaliert nur das gecachte Bild.
+
+1.7.2 behebt außerdem einen Donny-Fehler im Report-Schritt: Bei nicht-watertight Meshes wird `mesh.split()` zur Ermittlung der optionalen Komponentenanzahl übersprungen (Reportwert `null`), weil Trimesh dabei `networkx` über seinen Hole-Repair-Pfad importieren wollte. Die voxelbasierte Abdichtung und BP-Erstellung benötigen diese Diagnose nicht. BP-Serialisierung und kontrollierte Referenzdateien sind unverändert.
+
+GUI 1.7.3: Der Vorschaubereich bleibt dauerhaft sichtbar (2/3 Einstellungen, 1/3 Vorschau). Die Checkbox direkt im Vorschaubereich steuert nur die Vorschauerzeugung; standardmäßig aus. Konverter und BP-Format unverändert.
+
+GUI 1.7.4: Vorschauhinweis nur im Vorschaufenster und mit Absatz; Zoom-Status/Prozenttext entfernt; Zoom-Label „Zoom“; 2:1-Layout; ausführlicher Tooltip für Width-axis alignment shift; separater Preview-&-Orient-Button entfernt. Konverter und BP-Serializer unverändert.
+
+GUI 1.7.5: Layout 02/03 links und 3D-Vorschau rechts gleich breit (1:1). Zoom-Slider optisch kürzer und schmaler; weiterhin 100–300 % in 25-%-Schritten. Produktionskonverter und BP-Serializer unverändert.
+
+GUI 1.7.6: Zoom-Slider 195 px lang (100–300 %, 25-%-Schritte); Reset Rotation in Rotationszeile; Width-axis shift neben Scale X/Y/Z; Ziellänge und Blueprint-Name auf einer Zeile; Results und Activity nebeneinander. Im Xvfb-Test 1440×980 waren alle Bereiche einschließlich Footer ohne vertikales Scrollen sichtbar (936 px Inhalt / 980 px Canvas). Produktionskonverter, Preview-Renderer, BP-Serializer und Referenzdateien unverändert.
+
+
+Aktueller GUI-Stand 1.7.7: „Width-axis alignment shift“ ist wieder vollständig beschriftet; Status neben „Create Blueprint“ etwas größer. Hauptfenster-Scrollbar wird nur bei Überlauf gezeigt; bei passendem Fenster keine Scrollbar und keine große obere Leerstelle. 3D-Bodenpfeil zeigt global Y− und ist je nach UI-Sprache „Front“/„Vorne“. Neue ungefähre Zellmaß-Anzeige W×L×H (X×Y×Z) nutzt exakt dieselbe X→Y→Z-Rotationsreihenfolge, globale Scale X/Y/Z und Anpassung der längsten skalierten Achse wie der Preview-Helper. Ergebnisse sind Näherungswerte; Raster/Voxelisierung kann geringfügig abweichen. Für die GUI-Dimensionsanzeige `tools/preview_3d.py --mode estimate-dimensions` verwenden. Der Produktionskonverter und BP-Serializer bleiben unverändert.
+
+GUI 1.7.8: Geschätzte X/Y/Z-Zellmaße neben der Preview-Achsenlegende; die gestrichelte STL-Begrenzung reicht an den vier Ecken bis zum Boden (Z=0); „Width-axis alignment shift“ steht vollständig und zweizeilig neben Scale X/Y/Z. Produktionskonverter und BP-Serializer unverändert.
+
+GUI 1.7.9: STL-Bounding-Box bleibt auf echten STL-Min-/Max-Grenzen; vier separate Drop-Linien verbinden den unteren Rahmen mit Z=0. Blueprint-Vorschau besitzt denselben exakten gestrichelten Rahmen und Drop-Linien. Boden und hintere Wände X=0/Y=100 zeigen ein gemeinsames 10-Zellen-Schachbrett. Produktionskonverter und BP-Serializer unverändert.
+
+
+Aktueller GUI-Stand 1.8.0: Die exakte STL-/BP-Bounding-Box bleibt an den Modellgrenzen; zusätzlich projizieren gestrichelte Linien das obere Modell-Footprint auf die beiden hinteren 100³-Referenzwände X=0 und Y=100 bis zur Bodenlinie. Vier separate Drops von den unteren Rahmen-Ecken zum Boden bleiben. STL- und BP-Preview nutzen dieselbe Darstellung. Der BP-Preview-Start setzt zuerst den Modus „blueprint“ und startet nur einen Renderauftrag; fehlende BP-Dateien werden sichtbar protokolliert. Produktionskonverter und BP-Serializer unverändert.
+
+Aktueller GUI-Stand 1.8.1: Ersteinrichtung ist opt-in. Beim Start ausschließlich lokale, schreibgeschützte Prüfung; bei fehlenden Python-Komponenten erscheint neben „Blueprint erstellen“ ein grüner Button. Erst Klick plus expliziter Bestätigungsdialog erstellt converter_data/.venv und lädt/installiert NumPy, SciPy, trimesh, Matplotlib und Pillow. Nach Setup verschwindet der Button. Kein Download/keine Installation ohne Zustimmung. Jede neue Sitzung beginnt mit Rotation X/Y/Z = 0°; gespeicherte alte Rotationen werden ignoriert. Sichtbare −90°/+90°-Tasten haben invertierte interne Richtung. Hintere gestrichelte Vorschau-Projektionen besitzen untere Abschlusskanten auf Z=0 und folgen den exakten STL-/BP-Rahmenmaßen.
+
+GUI 1.8.2: Setup erfolgt nach ausdrücklichem Klick auf grünen Button ohne zweites Popup; erläuternder Text steht neben dem Button. Paketstandard ist Englisch. Rückwand-Unterkante liegt auf tatsächlicher STL-/BP-Unterkante statt Z=0. Blueprint-Preview aktiviert mit genau einem expliziten Blueprint-Renderauftrag. Produktionskonverter und BP-Serializer unverändert.
+
+GUI 1.8.2: Die grüne Schaltfläche „Download required components“ selbst ist die ausdrückliche Zustimmung; kein zweites Popup. Der Text daneben benennt private Umgebung, benötigte Bibliotheken und Internetbedarf. Gebündelte Standardsprache Englisch. Unterkante der Rückwandprojektionen folgt tatsächlichem min-Z von STL/Blueprint statt Z=0. Blueprint-Vorschau wird beim Öffnen mit genau einem expliziten BP-Renderauftrag gestartet. Produktionskonverter und BP-Serializer unverändert.
+
+GUI 1.8.2: Die grüne Schaltfläche „Download required components“ selbst ist die ausdrückliche Zustimmung; es gibt kein zweites Popup. Der Text daneben benennt private Umgebung, benötigte Bibliotheken und Internetbedarf. Gebündelte Standardsprache Englisch, Vorschau standardmäßig ausgeschaltet. Unterkante der Rückwandprojektionen folgt tatsächlichem min-Z von STL/Blueprint statt Z=0. Ein direkter Klick auf STL-/Blueprint-Tab aktiviert die Vorschau bei Bedarf; Blueprint-Modus wird vor genau einem Renderauftrag gesetzt. Produktionskonverter und BP-Serializer unverändert.
+
+GUI 2.0.0: Die statische STL-/Blueprint-Vorschau zeigt nun statt vier vertikalen Eck-Drop-Linien ein gestricheltes XY-Footprint-Rechteck auf dem Boden bei Z=0. Die Footprint-Kanten verwenden exakt die X/Y-Grenzen des Modellrahmens. Hintere Wandprojektionen bleiben erhalten. Konverter und BP-Serializer unverändert.
+
+GUI 2.0.0: Die gestrichelten STL-/Blueprint-Außenrahmen bleiben exakt auf den Modellgrenzen. Die bisherigen vier vertikalen Eck-Drop-Linien zu Z=0 wurden entfernt und durch ein gestricheltes XY-Footprint-Rechteck direkt auf dem Boden ersetzt. Die hinteren Wandprojektionen bleiben erhalten. Nur der statische Preview-Renderer wurde geändert; Produktionskonverter und BP-Serializer sind unverändert.
+
+GUI 2.0.0: Die gestrichelten STL-/Blueprint-Außenrahmen bleiben exakt auf den Modellgrenzen. Die bisherigen vier vertikalen Eck-Drop-Linien zu Z=0 wurden entfernt und durch ein gestricheltes XY-Footprint-Rechteck direkt auf dem Boden ersetzt. Die hinteren Wandprojektionen bleiben erhalten. Nur der statische Preview-Renderer wurde geändert; Produktionskonverter und BP-Serializer sind unverändert.
+
+GUI 2.0.0: Die gestrichelten STL-/Blueprint-Außenrahmen bleiben exakt auf den Modellgrenzen. Die bisherigen vier vertikalen Eck-Drop-Linien zu Z=0 wurden entfernt und durch ein gestricheltes XY-Footprint-Rechteck direkt auf dem Boden ersetzt. Die hinteren Wandprojektionen bleiben erhalten. Nur der statische Preview-Renderer wurde geändert; Produktionskonverter und BP-Serializer sind unverändert.

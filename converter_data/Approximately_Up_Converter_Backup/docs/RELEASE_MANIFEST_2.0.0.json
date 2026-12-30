@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "application": "Approximately Up STL-to-Blueprint Converter",
+  "game_format": "Approximately Up 1.0.327",
+  "release_date": "2026-12-30",
+  "gui_entrypoint": "converter_STL_to_Blueprint.pyw",
+  "preview_helper": "converter_data/Approximately_Up_Converter_Backup/tools/preview_3d.py",
+  "changes": [
+    "dashed exact-size floor footprint for STL preview",
+    "dashed exact-size floor footprint for Blueprint preview",
+    "removed vertical corner drop-lines to Z=0"
+  ],
+  "unchanged": [
+    "production converter",
+    "BP serializer",
+    "conversion pipeline",
+    "controlled references"
+  ],
+  "native_windows_test": false,
+  "in_game_import_test": false
+}

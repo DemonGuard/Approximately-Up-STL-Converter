@@ -1,0 +1,144 @@
+{
+  "version": "1.7.0",
+  "target_game": "Approximately Up 1.0.327",
+  "syntax": {
+    "gui": true,
+    "converter": true,
+    "preview_helper": true
+  },
+  "layout": {
+    "sections_02_and_03_stacked_left": true,
+    "section_02_and_03_tested_width_px": [
+      620,
+      620
+    ],
+    "preview_panel_right": true,
+    "preview_image_aspect_ratio": "1:1",
+    "preview_host_xvfb_pixels": [
+      580,
+      580
+    ],
+    "preview_host_smaller_than_1_6_0": true,
+    "preview_mode_controls_vertical_left": true,
+    "zoom_slider_vertical_left": true,
+    "axis_names_outside_rendered_image": true
+  },
+  "rotation": {
+    "main_window_direct_controls": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "rotation_buttons_use_custom_theme_style": "Rotation.TButton",
+    "increments_degrees": 90,
+    "reset_button": true,
+    "tooltips": {
+      "X": "Pitch",
+      "Y": "Roll",
+      "Z": "Yaw"
+    },
+    "direct_z_plus_90_test_result": [
+      0,
+      0,
+      90
+    ],
+    "static_stl_preview_updated_after_rotation": true,
+    "orientation_editor_retained_in_source": true
+  },
+  "zoom": {
+    "range_percent": [
+      0,
+      300
+    ],
+    "source_preview_size_xvfb_pixels": [
+      580,
+      580
+    ],
+    "zoom_300_preview_pixels": [
+      1740,
+      1740
+    ],
+    "zero_hides_preview": true,
+    "uses_cached_pil_image_resize": true,
+    "starts_new_3d_render": false,
+    "render_generation_unchanged_at_0_and_300": true
+  },
+  "preview": {
+    "stl_source": "user upload xxx_-_donny.stl and reference Krait",
+    "all_triangle_faces_rendered": true,
+    "explicit_polygon_edge_overlay": false,
+    "face_shading": "two-sided diffuse shading from face normal and fixed light direction",
+    "blueprint_preview_from_real_bp_records": true,
+    "blueprint_preview_loaded_from_donny_bp": true,
+    "arrow_direction": "Y-",
+    "axis_labels": [
+      "X · Width",
+      "Y · Length",
+      "Z · Height"
+    ]
+  },
+  "target_length": {
+    "fit_axis": "longest scaled global axis after X/Y/Z rotation and morph scale",
+    "allowed_global_axes": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "longest_axis_grid_phase_retry": "1e-6 voxel units only if rasterized dimension initially mismatches",
+    "rotation_z_90_donny_grid_xyz": [
+      90,
+      35,
+      36
+    ]
+  },
+  "non_watertight": {
+    "strict_watertight_abort_removed": true,
+    "method": "2 iterations of 6-neighbour binary closing followed by binary hole filling; sealed voxels included in outer-boundary selection",
+    "donny_input": "xxx_-_donny.stl",
+    "donny_mesh_triangles": 902744,
+    "donny_grid_unrotated": [
+      35,
+      90,
+      36
+    ],
+    "donny_outer_shell_cells_unrotated": 6606,
+    "donny_blueprint_blocks_unrotated": 2747,
+    "donny_grid_rotate_z_90": [
+      90,
+      35,
+      36
+    ],
+    "donny_outer_shell_cells_rotate_z_90": 6530,
+    "donny_blueprint_blocks_rotate_z_90": 2695,
+    "all_static_report_validations_true": true,
+    "wide_openings_universal_guarantee": false
+  },
+  "krait_regression": {
+    "input": "models/source_stl/krait_mk2.stl",
+    "target_length": 65,
+    "rotation_xyz": [
+      0,
+      0,
+      0
+    ],
+    "grid_xyz": [
+      64,
+      65,
+      13
+    ],
+    "outer_shell_cells": 6200,
+    "blueprint_blocks": 2107,
+    "header_identical_to_known_good": true,
+    "ordered_record_type_and_position_bytes_identical_to_known_good": true
+  },
+  "reference_files": {
+    "count": 59,
+    "bytewise_unchanged": true
+  },
+  "native_windows_test": "not performed in this environment",
+  "in_game_import_of_donny_blueprints": "not performed",
+  "other_log_stls_not_attached": [
+    "Small Version Rickerts Ship.stl",
+    "xxx_-_roci_whole.stl"
+  ]
+}

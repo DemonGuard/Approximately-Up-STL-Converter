@@ -1,0 +1,25 @@
+{
+  "command": "python tools/convert_stl_shell.py models/source_stl/krait_mk2.stl --target-length 65 --x-alignment-shift -0.518318697810173 --output-dir output --name \"Krait Mk II - Backup Converter Smoke Test\"",
+  "python_syntax_checks": "passed for au_bp_tools.py, inspect_bp.py, convert_stl_shell.py",
+  "position_encoder_regression_tests": "passed: all four documented packed-position byte vectors reproduced exactly",
+  "portable_converter_smoke_test": "passed",
+  "mesh_grid": [
+    64,
+    65,
+    13
+  ],
+  "raw_surface_voxels": 8547,
+  "filled_solid_voxels": 18455,
+  "boundary_candidates": 6233,
+  "embedded_or_internal_candidates_removed": 2314,
+  "26_direction_visibility_candidates_removed": 33,
+  "final_hull_cells": 6200,
+  "block_counts": {
+    "1x1x1": 426,
+    "2x1x1": 475,
+    "2x2x1": 1206,
+    "total": 2107
+  },
+  "blocklist_equivalence": "The generated smoke-test CSV matches the in-game-tested Krait blocklist in every column except freshly randomized GUIDs.",
+  "in_game_status": "The already-existing reference Krait output was user-tested and accepted; this smoke-test output was only statically regenerated and not separately imported."
+}

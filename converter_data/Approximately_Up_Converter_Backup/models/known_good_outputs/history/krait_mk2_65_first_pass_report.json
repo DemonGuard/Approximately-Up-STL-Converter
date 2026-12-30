@@ -1,0 +1,260 @@
+{
+  "name": "Krait Mk II - 65 Zellen - symmetrische Aussenhuelle",
+  "save_id": "20af5bfa-724b-4618-8660-02d43090c797",
+  "game_version": "1.0.327",
+  "source_stl": "krait_mk2(1).stl",
+  "source_stl_sha256": "eb1c8db117ea50cb01864711e5b28eb67679e9f56d4b77b454a36cc07ab691cf",
+  "mesh_bounds_original": [
+    [
+      -36.05392837524414,
+      -53.855079650878906,
+      -6.683590412139893
+    ],
+    [
+      35.94607162475586,
+      19.392545700073242,
+      6.789063930511475
+    ]
+  ],
+  "mesh_extents": [
+    72.0,
+    73.24762535095215,
+    13.472654342651367
+  ],
+  "mesh_bounds_voxelization_after_x_alignment": [
+    [
+      -36.572247073054314,
+      -53.855079650878906,
+      -6.683590412139893
+    ],
+    [
+      35.427752926945686,
+      19.392545700073242,
+      6.789063930511475
+    ]
+  ],
+  "vertices": 80764,
+  "triangles": 161524,
+  "mesh_watertight": true,
+  "winding_consistent": true,
+  "connected_mesh_components": 1,
+  "longest_stl_axis": "Y",
+  "target_long_axis_cells": 65,
+  "voxel_pitch_model_units": 1.1444941461086273,
+  "x_symmetry_alignment_shift_model_units": -0.518318697810173,
+  "voxel_grid_dimensions_X_Y_Z": [
+    64,
+    65,
+    13
+  ],
+  "raw_surface_voxels": 8547,
+  "interior_or_enclosed_voxels_removed": 61,
+  "final_outer_surface_cells": 8486,
+  "mirror_axis": "X (ship width)",
+  "mirror_plane_local_x": 31.5,
+  "mirror_difference_cell_count": 140,
+  "unmatched_source_voxels_kept_as_single_units": 70,
+  "symmetry_policy": "X lattice aligned to mesh symmetry plane; exact raster occupancy preserved; large-block candidates on symmetric core committed in mirrored pairs; unmatched raster details retained as 1x1x1 without invented counterparts.",
+  "symmetry_core_cells": 8416,
+  "grid_origin_game_xyz": [
+    18,
+    17,
+    43
+  ],
+  "game_bounds_inclusive": {
+    "min": [
+      18,
+      17,
+      43
+    ],
+    "max": [
+      81,
+      81,
+      55
+    ]
+  },
+  "counts_by_type": {
+    "2x2x1": 1774,
+    "2x1x1": 437,
+    "1x1x1": 516
+  },
+  "counts_by_variant": {
+    "2x2_XY": 1680,
+    "2x2_XZ": 42,
+    "2x2_YZ": 52,
+    "2x1_X": 229,
+    "2x1_Y": 180,
+    "2x1_Z": 28,
+    "unit": 446,
+    "asymmetric-detail": 70
+  },
+  "symmetry_status_counts": {
+    "paired": 2624,
+    "self-mirrored": 33,
+    "unpaired-source-detail": 70
+  },
+  "total_blueprint_blocks": 2727,
+  "covered_surface_cells": 8486,
+  "interior_filled": false,
+  "optimization": "Symmetry-constrained deterministic greedy exact-cover heuristic: paired 2x2x1 surfaces first, then paired 2x1x1 strips, then 1x1x1; not a proof of globally minimal block count.",
+  "orientation_map": {
+    "2x1_X": {
+      "type": "2x1x1",
+      "orientation": 9,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "2x1_Y": {
+      "type": "2x1x1",
+      "orientation": 6,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "2x1_Z": {
+      "type": "2x1x1",
+      "orientation": 8,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "2x2_XY": {
+      "type": "2x2x1",
+      "orientation": 6,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "2x2_XZ": {
+      "type": "2x2x1",
+      "orientation": 8,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "2x2_YZ": {
+      "type": "2x2x1",
+      "orientation": 1,
+      "y_field_correction": 128,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "position_encoding": {
+    "X_field": "(packed >> 2) & 0x1FF",
+    "Z_field": "(packed >> 11) & 0x1FF",
+    "Y_field": "((packed >> 20) & 0xFF) - 128 - y_field_correction (wrapped to 8 bits)",
+    "orientation": "(packed >> 28) & 0x0F",
+    "packed": "(X << 2) | (Z << 11) | (((Y + 128 + y_field_correction) & 0xFF) << 20) | (orientation << 28)",
+    "byte_order": "little-endian; record bytes 32..35"
+  },
+  "templates": {
+    "unit_source": "251a3804-c168-4ad4-9487-2af19f3c9d41.bp",
+    "large_source": "2x1x1 and 2x2x1 blocks.bp",
+    "header_sha256": "3c04eebac08d4c5296d6fb564cf0035d95983182e771d18cd5113202301dc352"
+  },
+  "validations": {
+    "all_final_surface_cells_covered_exactly_once": true,
+    "no_footprint_overlap": true,
+    "all_blueprint_guids_unique": true,
+    "all_position_keys_unique": true,
+    "all_paired_blocks_have_mirrored_partner": true,
+    "all_game_coordinates_inside_0_to_99": true,
+    "header_size_5044": true,
+    "all_records_48_bytes": true,
+    "all_type_signatures_valid": true,
+    "bp_size_matches_records": true
+  },
+  "user_in_game_import": "Not yet tested; user must verify this Krait Mk II output in-game."
+}

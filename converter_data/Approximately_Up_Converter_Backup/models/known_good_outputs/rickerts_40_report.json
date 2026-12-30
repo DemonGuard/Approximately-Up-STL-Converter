@@ -1,0 +1,240 @@
+{
+  "name": "Rickerts Ship - 40 Zellen - symmetrische Huelle",
+  "save_id": "c3ace45d-8c35-4ae8-95ca-65314afb0e81",
+  "game_version": "1.0.327",
+  "source_stl": "Small Version Rickerts Ship(1).stl",
+  "source_stl_sha256": "40344127589bce55906545a694b007145d8ad0830e1fbd4e063667f985a0307e",
+  "mesh_bounds": [
+    [
+      -35.3488883972168,
+      15.439523696899414,
+      14.747770309448242
+    ],
+    [
+      35.3488883972168,
+      107.0,
+      32.735923767089844
+    ]
+  ],
+  "mesh_extents": [
+    70.6977767944336,
+    91.56047630310059,
+    17.9881534576416
+  ],
+  "vertices": 2521,
+  "triangles": 5250,
+  "mesh_watertight": false,
+  "connected_components": 1,
+  "longest_stl_axis": "Y",
+  "target_long_axis_cells": 40,
+  "voxel_pitch_model_units": 2.347704520592323,
+  "voxel_grid_dimensions_X_Y_Z": [
+    31,
+    40,
+    9
+  ],
+  "raw_surface_voxels": 2619,
+  "mirror_axis": "X (ship width)",
+  "mirror_plane_local_x": 15.0,
+  "raw_mirror_difference_cell_count": 10,
+  "unmatched_source_voxels_kept_as_single_units": 5,
+  "symmetry_policy": "Keep the exact rasterized STL occupancy. Form large-block placements in mirrored pairs across X whenever matching footprints exist. Keep the 5 unmatched source cells as 1x1x1 rather than invent mirrored geometry.",
+  "symmetry_core_cells": 2614,
+  "symmetry_paired_large_block_records": 676,
+  "grid_origin_game_xyz": [
+    34,
+    30,
+    45
+  ],
+  "game_bounds_inclusive": {
+    "min": [
+      34,
+      30,
+      45
+    ],
+    "max": [
+      64,
+      69,
+      53
+    ]
+  },
+  "counts_by_type": {
+    "2x2x1": 531,
+    "2x1x1": 187,
+    "1x1x1": 121
+  },
+  "counts_by_variant": {
+    "2x2_XY": 480,
+    "2x2_XZ": 6,
+    "2x2_YZ": 45,
+    "2x1_X": 64,
+    "2x1_Y": 110,
+    "2x1_Z": 13,
+    "unit": 116,
+    "asymmetric-detail": 5
+  },
+  "total_blueprint_blocks": 839,
+  "covered_surface_cells": 2619,
+  "interior_filled": false,
+  "optimization": "Symmetry-constrained greedy exact-cover heuristic: paired 2x2x1 footprints first, then paired 2x1x1 footprints, then 1x1x1 cells. Not claimed globally optimal.",
+  "orientation_map": {
+    "2x1_X": {
+      "type": "2x1x1",
+      "orientation": 9,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "2x1_Y": {
+      "type": "2x1x1",
+      "orientation": 6,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "2x1_Z": {
+      "type": "2x1x1",
+      "orientation": 8,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "2x2_XY": {
+      "type": "2x2x1",
+      "orientation": 6,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "2x2_XZ": {
+      "type": "2x2x1",
+      "orientation": 8,
+      "y_field_correction": 0,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "2x2_YZ": {
+      "type": "2x2x1",
+      "orientation": 1,
+      "y_field_correction": 128,
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "position_encoding": {
+    "X_field": "(packed >> 2) & 0x1FF",
+    "Z_field": "(packed >> 11) & 0x1FF",
+    "Y_field": "((packed >> 20) & 0xFF) - 128 - y_field_correction (wrapped to 8 bits)",
+    "orientation": "(packed >> 28) & 0x0F",
+    "packed": "(X << 2) | (Z << 11) | (((Y + 128 + y_field_correction) & 0xFF) << 20) | (orientation << 28)",
+    "byte_order": "little-endian; record bytes 32..35"
+  },
+  "templates": {
+    "unit_source": "251a3804-c168-4ad4-9487-2af19f3c9d41.bp",
+    "large_source": "2x1x1 and 2x2x1 blocks.bp",
+    "header_sha256": "3c04eebac08d4c5296d6fb564cf0035d95983182e771d18cd5113202301dc352"
+  },
+  "validations": {
+    "all_source_surface_cells_covered_exactly_once": true,
+    "no_footprint_overlap": true,
+    "all_blueprint_guids_unique": true,
+    "all_position_keys_unique": true,
+    "all_paired_blocks_have_mirrored_partner": true,
+    "all_game_coordinates_inside_0_to_99": true,
+    "header_size_5044": true,
+    "all_records_48_bytes": true,
+    "all_type_signatures_valid": true,
+    "bp_size_matches_records": true
+  },
+  "user_in_game_import": "Not yet tested for this mixed STL output."
+}

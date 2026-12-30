@@ -1,0 +1,79 @@
+{
+  "version": "1.6.0",
+  "target_game": "Approximately Up 1.0.327",
+  "syntax": {
+    "gui": true,
+    "preview_helper": true
+  },
+  "layout": {
+    "sections_02_and_03_stacked_left": true,
+    "preview_panel_right": true,
+    "preview_image_aspect_ratio": "1:1",
+    "preview_host_xvfb_pixels": [
+      680,
+      680
+    ],
+    "preview_mode_controls_vertical_left": true,
+    "zoom_slider_vertical_left": true,
+    "axis_names_outside_rendered_image": true
+  },
+  "rotation": {
+    "main_window_direct_controls": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "increments_degrees": 90,
+    "reset_button": true,
+    "direct_x_plus_90_test_result": [
+      90,
+      0,
+      0
+    ],
+    "static_stl_preview_updated_after_rotation": true,
+    "orientation_editor_retained": true
+  },
+  "zoom": {
+    "steps_percent": [
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "uses_cached_tk_photoimage": true,
+    "starts_new_3d_render": false,
+    "render_generation_unchanged_in_test": true
+  },
+  "preview": {
+    "stl_source": "models/source_stl/krait_mk2.stl",
+    "stl_triangles": 161524,
+    "all_triangles_rendered": true,
+    "static_stl_preview_loaded": true,
+    "blueprint_source": "models/known_good_outputs/krait_mk2_65_clean_shell.bp",
+    "blueprint_preview_from_real_bp_records": true,
+    "blueprint_preview_loaded": true,
+    "arrow_direction": "Y-",
+    "axis_labels": [
+      "X · Width",
+      "Y · Length",
+      "Z · Height"
+    ],
+    "base_image_size_xvfb_pixels": [
+      680,
+      680
+    ]
+  },
+  "settings": {
+    "advanced_settings_integrated_into_section_02": true,
+    "scale_x_y_z_controls": true,
+    "x_alignment_shift_control": true
+  },
+  "converter_integrity": {
+    "convert_stl_shell_py_unchanged_from_1_5_0": true,
+    "blueprint_serialization_changed": false,
+    "reference_calibration_files_changed": false
+  },
+  "native_windows_test": "not performed in this environment",
+  "in_game_test": "not performed"
+}

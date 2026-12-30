@@ -1,0 +1,57 @@
+{
+  "version": "1.4.0",
+  "python_syntax": {
+    "gui": true,
+    "converter": true,
+    "preview_helper": true
+  },
+  "rotation_pipeline": {
+    "controls": ["X", "Y", "Z"],
+    "increments_degrees": 90,
+    "fixed_application_order": ["X", "Y", "Z"],
+    "rotation_center": "source STL bounding-box centre",
+    "preview_and_export_use_same_transform": true
+  },
+  "stl_orientation_editor": {
+    "build_volume": [100, 100, 100],
+    "floor_platform": [100, 100],
+    "grid_spacing": 10,
+    "dimensions_include_scale_and_target_fit": true,
+    "longest_axis_y_warning": true,
+    "launched_under_xvfb": true,
+    "startup_errors": []
+  },
+  "blueprint_viewer": {
+    "reads_generated_bp_directly": true,
+    "supports_block_types": ["1x1x1", "2x1x1", "2x2x1"],
+    "renders_only_exposed_cell_faces": true,
+    "launched_under_xvfb": true,
+    "startup_errors": []
+  },
+  "converter_regressions": {
+    "venator_original_long_axis_stl_z_rotate_x_90_target_24": {
+      "success": true,
+      "rotation_degrees_xyz": [90, 0, 0],
+      "grid": [13, 24, 6],
+      "total_blocks": 130
+    },
+    "krait_mk2_target_65_zero_rotation": {
+      "success": true,
+      "rotation_degrees_xyz": [0, 0, 0],
+      "grid": [64, 65, 13],
+      "total_blocks": 2107,
+      "blocks": {
+        "1x1x1": 426,
+        "2x1x1": 475,
+        "2x2x1": 1206
+      }
+    },
+    "krait_generated_bp_decode": {
+      "blocks": 2107,
+      "occupied_cells": 6200,
+      "footprint_overlap": false,
+      "exposed_faces": 16448
+    }
+  },
+  "native_windows_test": "not performed in this environment"
+}

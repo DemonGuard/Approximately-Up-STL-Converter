@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-30",
+  "checks": {
+    "exact_model_bounding_box_preserved": "passed by source inspection and STL/BP render tests",
+    "vertical_corner_drop_lines_to_z0_removed": "passed in STL and BP render paths",
+    "dashed_floor_footprint_added_stl": "passed",
+    "dashed_floor_footprint_added_blueprint": "passed",
+    "floor_footprint_uses_exact_model_xy_bounds": "passed",
+    "rear_wall_guides_unchanged": true,
+    "production_converter_changed": false,
+    "bp_serializer_changed": false,
+    "native_windows_test": "not performed",
+    "in_game_import_test": "not performed"
+  }
+}

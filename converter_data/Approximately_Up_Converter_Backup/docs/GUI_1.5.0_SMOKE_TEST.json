@@ -1,0 +1,92 @@
+{
+  "version": "1.5.0",
+  "target_game": "Approximately Up 1.0.327",
+  "syntax": {
+    "gui": true,
+    "preview_helper": true
+  },
+  "integrated_preview": {
+    "main_window_panel": true,
+    "sections_02_and_03_stacked_left": true,
+    "preview_panel_right": true,
+    "fixed_camera": true,
+    "mouse_camera_navigation": false,
+    "refresh_triggers": [
+      "STL selection",
+      "target length",
+      "Scale X/Y/Z",
+      "rotation X/Y/Z",
+      "successful Blueprint conversion"
+    ],
+    "floor_arrow_direction": "+Y / ship forward",
+    "stl_all_triangles": true,
+    "stl_triangle_sampling_limit": null,
+    "blueprint_uses_actual_bp_records": true,
+    "blueprint_all_exposed_faces": true,
+    "shared_single_material": true,
+    "transparency_alpha": 0.455,
+    "independent_of_optional_export_png": true
+  },
+  "test_fixtures": {
+    "krait_mk2": {
+      "stl_triangles": 161524,
+      "static_stl_render": true,
+      "static_stl_render_size": [
+        830,
+        460
+      ],
+      "static_stl_render_seconds_approx": 3.9,
+      "blueprint_source": "models/known_good_outputs/krait_mk2_65_clean_shell.bp",
+      "static_blueprint_render": true,
+      "static_blueprint_render_size": [
+        830,
+        460
+      ]
+    }
+  },
+  "gui_layout_xvfb": {
+    "launch": true,
+    "window_geometry": "1440x980",
+    "min_size": [
+      1160,
+      780
+    ],
+    "preview_host": [
+      854,
+      480
+    ],
+    "stl_image_loaded": [
+      830,
+      460
+    ],
+    "blueprint_image_loaded": [
+      830,
+      460
+    ],
+    "orientation_editor_rotation_applied": [
+      90,
+      0,
+      0
+    ]
+  },
+  "native_windows_test": "not performed in this environment",
+  "in_game_test": "not performed for GUI 1.5.0; conversion and BP serialization are unchanged from 1.4.0",
+  "orientation_editor": {
+    "rotation_controls": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "increments_degrees": 90,
+    "fixed_camera": true,
+    "mouse_camera_navigation": false,
+    "static_renderer": true,
+    "initial_stl_render_under_xvfb": true,
+    "rotation_update_under_xvfb": true,
+    "temporary_image_cleanup_on_close": true,
+    "test_image_size": [
+      1200,
+      674
+    ]
+  }
+}
