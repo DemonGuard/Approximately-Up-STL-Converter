@@ -1,0 +1,473 @@
+{
+  "library_name": "Approximately Up – verifizierte Blockbibliothek",
+  "library_version": 2,
+  "game_version": "1.0.327",
+  "serialization": {
+    "header_length_bytes": 5044,
+    "record_length_bytes": 48,
+    "record_fields": {
+      "type_signature": [
+        0,
+        16
+      ],
+      "guid": [
+        16,
+        32
+      ],
+      "position": [
+        32,
+        35
+      ],
+      "orientation_and_properties": [
+        35,
+        48
+      ]
+    },
+    "position_byte_steps_per_1x1_cell": {
+      "U_byte_32": 4,
+      "V_byte_33": 8,
+      "W_byte_34": 16
+    },
+    "template_use": [
+      "Copy the complete 48-byte record.",
+      "Assign every instance a fresh unique GUID using .NET Guid byte order.",
+      "Set bytes 32..34 to the desired anchor position.",
+      "Preserve bytes 0..31 and 35..47 from the selected template unless separately verified."
+    ],
+    "anchor_rule": "For the tested larger blocks, the serialized position is the lower/starting corner of the footprint. The other occupied 1x1 cell positions are obtained by adding the verified byte step(s) along the footprint axes."
+  },
+  "verified_sources": [
+    {
+      "file": "2x2x1 block vorlage aus 1x1x1.bp",
+      "size_bytes": 5620,
+      "sha256": "52f3c07d273ffc449b701ce21f96cc8afab0ed56fc84fda365d98b2eb8f39440",
+      "record_count": 12,
+      "role": "2x2x1_unit_reference"
+    },
+    {
+      "file": "2x2x1 blöcke.bp",
+      "size_bytes": 5188,
+      "sha256": "36ae04d277065eec2978effe7331e66a2787867bcf9d8555d01281d044595e5e",
+      "record_count": 3,
+      "role": "2x2x1_large"
+    },
+    {
+      "file": "2x1x1 blöcke.bp",
+      "size_bytes": 5188,
+      "sha256": "8f0f929868b589b276142fb49c27f611079b95fe806506bff0102877b1e1a36f",
+      "record_count": 3,
+      "role": "2x1x1_large"
+    },
+    {
+      "file": "2x1x1 block vorlage aus 1x1x1.bp",
+      "size_bytes": 5332,
+      "sha256": "2abbfa689eeb9280dd532d57b8e0d6105b404c358efb795b5642b7695779fc40",
+      "record_count": 6,
+      "role": "2x1x1_unit_reference"
+    },
+    {
+      "file": "0ca1588e-a1b3-4ce4-ab6e-4e2a6b0739bb(1).bp",
+      "size_bytes": 5380,
+      "sha256": "ba99f70770773e6bc8e5bcde8710a3ee95ba87d4b96140b25bd8d370174a4674",
+      "record_count": 7,
+      "role": "1x1x1 baseline template and previous seven-block type reference"
+    }
+  ],
+  "correction_from_library_v1": "The earlier provisional block-size assignment was reversed. The controlled same-volume paired references prove d000... is 2x1x1 and a402... is 2x2x1.",
+  "block_types": [
+    {
+      "name": "1x1x1",
+      "size_cells": [
+        1,
+        1,
+        1
+      ],
+      "type_signature_hex": "23372f57ef7420480100000000000000",
+      "reference_template": {
+        "record_hex": "23372f57ef7420480100000000000000e1946734b856a3449bf1f7562c13fc41dc20108300c8c8c8c8c8c8c8c8000000",
+        "record_base64": "IzcvV+90IEgBAAAAAAAAAOGUZzS4VqNEm/H3ViwT/EHcIBCDAMjIyMjIyMjIAAAA",
+        "sample_guid_hex_dotnet_byte_order": "e1946734b856a3449bf1f7562c13fc41",
+        "sample_position_bytes": [
+          220,
+          32,
+          16
+        ],
+        "record_sha256": "94401de02b6c4c68045cbcb17f7862eaf446b0881a09d3b090b387c2f0dca32b"
+      },
+      "verified_orientation_count": 1
+    },
+    {
+      "name": "2x1x1",
+      "size_cells": [
+        2,
+        1,
+        1
+      ],
+      "type_signature_hex": "d000f6459a6eba650100000000000000",
+      "orientation_count": 3,
+      "variants": [
+        {
+          "variant": "along_0",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse U (Positionsbyte 32)",
+          "origin_position_bytes": [
+            200,
+            40,
+            32
+          ],
+          "origin_position_hex": "c82820",
+          "orientation_property_byte_35": "0x53",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "a73fed1643284f48af1440d34d02e72d",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "position_hex": "c82820"
+            },
+            {
+              "position_bytes": [
+                204,
+                40,
+                32
+              ],
+              "position_hex": "cc2820"
+            }
+          ],
+          "record_hex": "d000f6459a6eba650100000000000000a73fed1643284f48af1440d34d02e72dc828205300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAKc/7RZDKE9IrxRA000C5y3IKCBTAMjIyMjIyMjIAAAA",
+          "record_sha256": "2a2c79c1896ca8dab66131b0a00e4678f4475445960c03b91cf6556cf9741d47"
+        },
+        {
+          "variant": "along_1",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse V (Positionsbyte 33)",
+          "origin_position_bytes": [
+            212,
+            40,
+            32
+          ],
+          "origin_position_hex": "d42820",
+          "orientation_property_byte_35": "0x83",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "4845be2ea583654eb8418a946e5a5e47",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                212,
+                40,
+                32
+              ],
+              "position_hex": "d42820"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                32
+              ],
+              "position_hex": "d43020"
+            }
+          ],
+          "record_hex": "d000f6459a6eba6501000000000000004845be2ea583654eb8418a946e5a5e47d428208300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAEhFvi6lg2VOuEGKlG5aXkfUKCCDAMjIyMjIyMjIAAAA",
+          "record_sha256": "681ca1ae5f0c70bd27ebb513cd920624a105eee89c353ab5cbddec22e5c8a4b3"
+        },
+        {
+          "variant": "along_2",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse W (Positionsbyte 34)",
+          "origin_position_bytes": [
+            224,
+            40,
+            16
+          ],
+          "origin_position_hex": "e02810",
+          "orientation_property_byte_35": "0x43",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "4af61fb6434fba49a88e6af4f278ada6",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                224,
+                40,
+                16
+              ],
+              "position_hex": "e02810"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                32
+              ],
+              "position_hex": "e02820"
+            }
+          ],
+          "record_hex": "d000f6459a6eba6501000000000000004af61fb6434fba49a88e6af4f278ada6e028104300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAEr2H7ZDT7pJqI5q9PJ4rabgKBBDAMjIyMjIyMjIAAAA",
+          "record_sha256": "8e5203a81d31515bac2c7081c734ad2bf3d67fccc13f2c627e3c1b05951981d0"
+        }
+      ]
+    },
+    {
+      "name": "2x2x1",
+      "size_cells": [
+        2,
+        2,
+        1
+      ],
+      "type_signature_hex": "a402a0d04566fe300100000000000000",
+      "orientation_count": 3,
+      "variants": [
+        {
+          "variant": "plane_0_1",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche U–V (Positionsbytes 32 + 33)",
+          "origin_position_bytes": [
+            200,
+            40,
+            32
+          ],
+          "origin_position_hex": "c82820",
+          "orientation_property_byte_35": "0xBB",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "5ea8a5be7874a949aeddac3c3ac98986",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "position_hex": "c82820"
+            },
+            {
+              "position_bytes": [
+                200,
+                48,
+                32
+              ],
+              "position_hex": "c83020"
+            },
+            {
+              "position_bytes": [
+                204,
+                40,
+                32
+              ],
+              "position_hex": "cc2820"
+            },
+            {
+              "position_bytes": [
+                204,
+                48,
+                32
+              ],
+              "position_hex": "cc3020"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000005ea8a5be7874a949aeddac3c3ac98986c82820bb00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAF6opb54dKlJrt2sPDrJiYbIKCC7AMjIyMjIyMjIAAAA",
+          "record_sha256": "fce677d9b46a09613370936532dba177bc7089dd2d4be7d2e6efbf06b1a698ee"
+        },
+        {
+          "variant": "plane_0_2",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche U–W (Positionsbytes 32 + 34)",
+          "origin_position_bytes": [
+            220,
+            40,
+            16
+          ],
+          "origin_position_hex": "dc2810",
+          "orientation_property_byte_35": "0x4B",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "c8fd95226802014a8e25c1d5234ad753",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                220,
+                40,
+                16
+              ],
+              "position_hex": "dc2810"
+            },
+            {
+              "position_bytes": [
+                220,
+                40,
+                32
+              ],
+              "position_hex": "dc2820"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                16
+              ],
+              "position_hex": "e02810"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                32
+              ],
+              "position_hex": "e02820"
+            }
+          ],
+          "record_hex": "a402a0d04566fe300100000000000000c8fd95226802014a8e25c1d5234ad753dc28104b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAMj9lSJoAgFKjiXB1SNK11PcKBBLAMjIyMjIyMjIAAAA",
+          "record_sha256": "8e1e1611e9717a7fa73b95387d1b737124839e669639d303910a7828aa739b43"
+        },
+        {
+          "variant": "plane_1_2",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche V–W (Positionsbytes 33 + 34)",
+          "origin_position_bytes": [
+            212,
+            40,
+            16
+          ],
+          "origin_position_hex": "d42810",
+          "orientation_property_byte_35": "0x0B",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "32d62e6089ce30448b8433f8e0a9738e",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                212,
+                40,
+                16
+              ],
+              "position_hex": "d42810"
+            },
+            {
+              "position_bytes": [
+                212,
+                40,
+                32
+              ],
+              "position_hex": "d42820"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                16
+              ],
+              "position_hex": "d43010"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                32
+              ],
+              "position_hex": "d43020"
+            }
+          ],
+          "record_hex": "a402a0d04566fe30010000000000000032d62e6089ce30448b8433f8e0a9738ed428100b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAADLWLmCJzjBEi4Qz+OCpc47UKBALAMjIyMjIyMjIAAAA",
+          "record_sha256": "9cde6f9a2d8e367a29f64243b23747a6bac3b228556f7ed892bc33e71d3c83ae"
+        }
+      ]
+    }
+  ],
+  "validated_footprint_results": {
+    "2x1x1": [
+      {
+        "orientation": "Längsachse U (Positionsbyte 32)",
+        "anchor_position_hex": "c82820",
+        "covered_unit_cells_hex": [
+          "c82820",
+          "cc2820"
+        ],
+        "orientation_property_byte_35": "0x53"
+      },
+      {
+        "orientation": "Längsachse V (Positionsbyte 33)",
+        "anchor_position_hex": "d42820",
+        "covered_unit_cells_hex": [
+          "d42820",
+          "d43020"
+        ],
+        "orientation_property_byte_35": "0x83"
+      },
+      {
+        "orientation": "Längsachse W (Positionsbyte 34)",
+        "anchor_position_hex": "e02810",
+        "covered_unit_cells_hex": [
+          "e02810",
+          "e02820"
+        ],
+        "orientation_property_byte_35": "0x43"
+      }
+    ],
+    "2x2x1": [
+      {
+        "orientation": "Fläche U–V (Positionsbytes 32 + 33)",
+        "anchor_position_hex": "c82820",
+        "covered_unit_cells_hex": [
+          "c82820",
+          "c83020",
+          "cc2820",
+          "cc3020"
+        ],
+        "orientation_property_byte_35": "0xBB"
+      },
+      {
+        "orientation": "Fläche U–W (Positionsbytes 32 + 34)",
+        "anchor_position_hex": "dc2810",
+        "covered_unit_cells_hex": [
+          "dc2810",
+          "dc2820",
+          "e02810",
+          "e02820"
+        ],
+        "orientation_property_byte_35": "0x4B"
+      },
+      {
+        "orientation": "Fläche V–W (Positionsbytes 33 + 34)",
+        "anchor_position_hex": "d42810",
+        "covered_unit_cells_hex": [
+          "d42810",
+          "d42820",
+          "d43010",
+          "d43020"
+        ],
+        "orientation_property_byte_35": "0x0B"
+      }
+    ]
+  },
+  "global_rotation_note": "World-axis mapping is still awaiting a definitive visual calibration. ARGONAUT imported with a 90-degree clockwise roll around its flight direction; do not silently assume U/V/W correspond to world X/Y/Z."
+}

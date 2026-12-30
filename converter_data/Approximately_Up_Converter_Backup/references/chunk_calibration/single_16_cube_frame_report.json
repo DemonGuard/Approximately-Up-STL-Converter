@@ -1,0 +1,1789 @@
+{
+  "name": "CHUNK-16x16x16-Referenzrahmen",
+  "save_id": "74167668-5495-4e90-93b5-080177048b6d",
+  "game_version": "1.0.327",
+  "source_file": "0ca1588e-a1b3-4ce4-ab6e-4e2a6b0739bb(20261229-220648).bp",
+  "dimensions_cells": [
+    16,
+    16,
+    16
+  ],
+  "block_count": 176,
+  "edge_count_expected": 176,
+  "block_type": "1x1x1",
+  "anchor_position_bytes": "3C 01 00 82",
+  "per_cell_raw_steps": {
+    "right_byte32": -4,
+    "up_byte33": 8,
+    "back_byte34": 16
+  },
+  "position_bytes_32_to_35_preserved": true,
+  "guids_regenerated": true,
+  "unique_guids": 176,
+  "unique_position_keys": 176,
+  "bp_size_bytes": 13492,
+  "bp_sha256": "575c2ecd6eaee8e17245d3cad9d3522f524f20d259d84c2e4afce3e82476fae2",
+  "records": [
+    {
+      "local_xyz": [
+        0,
+        0,
+        0
+      ],
+      "source_key_hex": "3C 01 00 82",
+      "source_guid_dotnet_hex": "7550e490bf07ec4180de33636d8af54e",
+      "new_guid": "e0a7cfaa-58c1-4d59-b947-438fcc2f8c61"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        1
+      ],
+      "source_key_hex": "3C 01 10 82",
+      "source_guid_dotnet_hex": "92921888a59fe04d97fe042451523b6e",
+      "new_guid": "eb584fcc-4411-46f1-9bb6-9dcc1d9099d1"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        2
+      ],
+      "source_key_hex": "3C 01 20 82",
+      "source_guid_dotnet_hex": "72892f41d7924349a73c06a7816a5cf8",
+      "new_guid": "fefbfdc1-0fd4-42d1-adf9-62e787a551ba"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        3
+      ],
+      "source_key_hex": "3C 01 30 82",
+      "source_guid_dotnet_hex": "f80f08d835a54443b0cdcf29a0a75c1b",
+      "new_guid": "a614c5bd-37fd-49e6-9356-e13e8a1cc466"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        4
+      ],
+      "source_key_hex": "3C 01 40 82",
+      "source_guid_dotnet_hex": "37c7a3f3d03f3746a1c06a6182458d88",
+      "new_guid": "c2388597-8153-491c-b912-3d58e3e5778a"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        5
+      ],
+      "source_key_hex": "3C 01 50 82",
+      "source_guid_dotnet_hex": "f343235dd8b34a48ba17b8f3d863cadf",
+      "new_guid": "69d32040-e151-4e18-b78e-b1a64dce3454"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        6
+      ],
+      "source_key_hex": "3C 01 60 82",
+      "source_guid_dotnet_hex": "b1e98b818d02d744910aecf2beab79c0",
+      "new_guid": "5bad1bdc-08dd-4740-b8bd-63dfc239d7ad"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        7
+      ],
+      "source_key_hex": "3C 01 70 82",
+      "source_guid_dotnet_hex": "b1154e7e52c77743b6b308cc13ae2132",
+      "new_guid": "35131ab1-3371-44de-bcb2-7f93766f83b8"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        8
+      ],
+      "source_key_hex": "3C 01 80 82",
+      "source_guid_dotnet_hex": "5d1040fd32e1a04a8fea450418136d54",
+      "new_guid": "7819f0e4-778e-4583-b44d-4ecc87169506"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        9
+      ],
+      "source_key_hex": "3C 01 90 82",
+      "source_guid_dotnet_hex": "24f81f75e401684abe6cd7f5fe30276e",
+      "new_guid": "f3c4a44e-a891-43ec-8def-c2ef082235f0"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        10
+      ],
+      "source_key_hex": "3C 01 A0 82",
+      "source_guid_dotnet_hex": "b7e2e8ccc053164ba6a650407fa9537b",
+      "new_guid": "60fa8193-8485-4211-972f-0875f3fce33a"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        11
+      ],
+      "source_key_hex": "3C 01 B0 82",
+      "source_guid_dotnet_hex": "71e9afb95473b84cbe8a0c6b96a53821",
+      "new_guid": "da548930-4b77-4e9b-98ff-a72d672eccd9"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        12
+      ],
+      "source_key_hex": "3C 01 C0 82",
+      "source_guid_dotnet_hex": "4969cc213b5eb241bd97de85b081c83e",
+      "new_guid": "f20e0141-69c8-4694-a5ac-50069efa9554"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        13
+      ],
+      "source_key_hex": "3C 01 D0 82",
+      "source_guid_dotnet_hex": "e01497811f41c143ae316e7850cda317",
+      "new_guid": "906faf32-4f86-4f7a-a950-7c704a74f4ec"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        14
+      ],
+      "source_key_hex": "3C 01 E0 82",
+      "source_guid_dotnet_hex": "8bfca6aaabe06e469307d61b4615bfdf",
+      "new_guid": "ab536d13-f6b4-4b60-ae7d-28ec143cc79f"
+    },
+    {
+      "local_xyz": [
+        0,
+        0,
+        15
+      ],
+      "source_key_hex": "3C 01 F0 82",
+      "source_guid_dotnet_hex": "b0fb21e4b2950244806d6678cca85326",
+      "new_guid": "b5549038-d2ec-46ed-862e-cdd650ef3680"
+    },
+    {
+      "local_xyz": [
+        0,
+        1,
+        0
+      ],
+      "source_key_hex": "3C 09 00 82",
+      "source_guid_dotnet_hex": "0505723748708746bc41aa0ab01ba0f0",
+      "new_guid": "895be719-4593-410a-91f4-9a27eadd0134"
+    },
+    {
+      "local_xyz": [
+        0,
+        1,
+        15
+      ],
+      "source_key_hex": "3C 09 F0 82",
+      "source_guid_dotnet_hex": "5bb50f6c432711429cf4153e2ec94a96",
+      "new_guid": "6f39a339-24a5-4474-a26b-076c1b83f7b9"
+    },
+    {
+      "local_xyz": [
+        0,
+        2,
+        0
+      ],
+      "source_key_hex": "3C 11 00 82",
+      "source_guid_dotnet_hex": "57bff76f3adc3a4daab747a7714e0b84",
+      "new_guid": "c1b5bf93-6172-4f46-8037-5a19e808009c"
+    },
+    {
+      "local_xyz": [
+        0,
+        2,
+        15
+      ],
+      "source_key_hex": "3C 11 F0 82",
+      "source_guid_dotnet_hex": "a05556c751a8154aa9d028406d6ae35e",
+      "new_guid": "941a9807-5956-4083-9d7f-d245c8ac1cbe"
+    },
+    {
+      "local_xyz": [
+        0,
+        3,
+        0
+      ],
+      "source_key_hex": "3C 19 00 82",
+      "source_guid_dotnet_hex": "eb4235d9ea7b9c4986d2a7eae2569ac7",
+      "new_guid": "3c76fe09-f189-4d13-a820-e532401e616a"
+    },
+    {
+      "local_xyz": [
+        0,
+        3,
+        15
+      ],
+      "source_key_hex": "3C 19 F0 82",
+      "source_guid_dotnet_hex": "8f5404ce6965374f8d2a0cd6b8229ac0",
+      "new_guid": "856371db-57e9-4a26-b9b0-579fcca46c33"
+    },
+    {
+      "local_xyz": [
+        0,
+        4,
+        0
+      ],
+      "source_key_hex": "3C 21 00 82",
+      "source_guid_dotnet_hex": "1d3e104bdae45448898dfa9d37386675",
+      "new_guid": "f038aadb-ff33-430c-a7f6-d465dc26887a"
+    },
+    {
+      "local_xyz": [
+        0,
+        4,
+        15
+      ],
+      "source_key_hex": "3C 21 F0 82",
+      "source_guid_dotnet_hex": "459112414d60d646a8fb6736abdded87",
+      "new_guid": "913c9679-8636-4ab5-9b05-34abf7ddb468"
+    },
+    {
+      "local_xyz": [
+        0,
+        5,
+        0
+      ],
+      "source_key_hex": "3C 29 00 82",
+      "source_guid_dotnet_hex": "6de08f28bbe80a4f8d412cee0c76ca7f",
+      "new_guid": "bd7e8af1-8eec-4bd4-a996-92c8f647e9f3"
+    },
+    {
+      "local_xyz": [
+        0,
+        5,
+        15
+      ],
+      "source_key_hex": "3C 29 F0 82",
+      "source_guid_dotnet_hex": "806e26a300523b4b94b6b6c8be58c480",
+      "new_guid": "1249774b-f161-42b4-9738-0c9733819dfc"
+    },
+    {
+      "local_xyz": [
+        0,
+        6,
+        0
+      ],
+      "source_key_hex": "3C 31 00 82",
+      "source_guid_dotnet_hex": "b3b6717c75f71444bdea448a160698b2",
+      "new_guid": "6f597951-ed5a-4570-b140-6ae3f7fab9ca"
+    },
+    {
+      "local_xyz": [
+        0,
+        6,
+        15
+      ],
+      "source_key_hex": "3C 31 F0 82",
+      "source_guid_dotnet_hex": "c33db214e048884daca728e55933d17d",
+      "new_guid": "1997f40c-c8d5-4ed1-8354-7ceb494b5e98"
+    },
+    {
+      "local_xyz": [
+        0,
+        7,
+        0
+      ],
+      "source_key_hex": "3C 39 00 82",
+      "source_guid_dotnet_hex": "66d82500ffc0c34da9b8c079ca0fcdb7",
+      "new_guid": "4fe5524e-e85b-42aa-90e5-5e40631c46d5"
+    },
+    {
+      "local_xyz": [
+        0,
+        7,
+        15
+      ],
+      "source_key_hex": "3C 39 F0 82",
+      "source_guid_dotnet_hex": "febada628ff770499491929e4346ac92",
+      "new_guid": "5994d376-bfb3-4342-94c2-ef57871c1796"
+    },
+    {
+      "local_xyz": [
+        0,
+        8,
+        0
+      ],
+      "source_key_hex": "3C 41 00 82",
+      "source_guid_dotnet_hex": "ab05bceeccc29e44a0761e3eb032c623",
+      "new_guid": "f8929411-6998-4ba7-8b6d-cbcd54364092"
+    },
+    {
+      "local_xyz": [
+        0,
+        8,
+        15
+      ],
+      "source_key_hex": "3C 41 F0 82",
+      "source_guid_dotnet_hex": "0d58324a17b2b54d907cf6d7293f25dc",
+      "new_guid": "27433f2f-68ef-496c-a3ab-4f75c735f78f"
+    },
+    {
+      "local_xyz": [
+        0,
+        9,
+        0
+      ],
+      "source_key_hex": "3C 49 00 82",
+      "source_guid_dotnet_hex": "011845e9a8bd904fb9e8e014f951a3d7",
+      "new_guid": "34deb83f-5de3-4372-b4a1-32bbcac8d358"
+    },
+    {
+      "local_xyz": [
+        0,
+        9,
+        15
+      ],
+      "source_key_hex": "3C 49 F0 82",
+      "source_guid_dotnet_hex": "75a81c2f46e0d747a52fbd2c4b0a1e86",
+      "new_guid": "bde46102-bfde-4561-9572-69cfdac4f609"
+    },
+    {
+      "local_xyz": [
+        0,
+        10,
+        0
+      ],
+      "source_key_hex": "3C 51 00 82",
+      "source_guid_dotnet_hex": "b9d95de772f84b4387ed4f1a6e083408",
+      "new_guid": "140d6a65-f234-4a96-ba3d-99638b081b07"
+    },
+    {
+      "local_xyz": [
+        0,
+        10,
+        15
+      ],
+      "source_key_hex": "3C 51 F0 82",
+      "source_guid_dotnet_hex": "10c63d7dcf61b0409144c5b8573f0065",
+      "new_guid": "af7703fc-2ceb-4850-a9c4-b912e447ad4d"
+    },
+    {
+      "local_xyz": [
+        0,
+        11,
+        0
+      ],
+      "source_key_hex": "3C 59 00 82",
+      "source_guid_dotnet_hex": "68956b6bb43f1a48aa1fa5eae0508afe",
+      "new_guid": "e1a42281-4049-4753-a118-01a9914f96c7"
+    },
+    {
+      "local_xyz": [
+        0,
+        11,
+        15
+      ],
+      "source_key_hex": "3C 59 F0 82",
+      "source_guid_dotnet_hex": "ff1398c312ca214194c4e1a7fcfa3f36",
+      "new_guid": "10fc2f0f-f2bd-49f1-a21f-02faa9a05841"
+    },
+    {
+      "local_xyz": [
+        0,
+        12,
+        0
+      ],
+      "source_key_hex": "3C 61 00 82",
+      "source_guid_dotnet_hex": "6bea1e5c0a98f043af798f2b66db8ddf",
+      "new_guid": "ca56aba3-a55a-46ee-bba2-f4f61f3216b0"
+    },
+    {
+      "local_xyz": [
+        0,
+        12,
+        15
+      ],
+      "source_key_hex": "3C 61 F0 82",
+      "source_guid_dotnet_hex": "74944f458f2d8f4995a3ab3b94d81984",
+      "new_guid": "ec409986-033a-466f-bb1e-e86f8e5f8c06"
+    },
+    {
+      "local_xyz": [
+        0,
+        13,
+        0
+      ],
+      "source_key_hex": "3C 69 00 82",
+      "source_guid_dotnet_hex": "4f216b4e89953e44b3441b52503f9c9e",
+      "new_guid": "e24b78e9-b211-4686-b3cd-a156b721eaab"
+    },
+    {
+      "local_xyz": [
+        0,
+        13,
+        15
+      ],
+      "source_key_hex": "3C 69 F0 82",
+      "source_guid_dotnet_hex": "579cc4a42084b345a941ccc97ed6edce",
+      "new_guid": "4e2e1811-7d5a-483c-bca3-87a29e04b381"
+    },
+    {
+      "local_xyz": [
+        0,
+        14,
+        0
+      ],
+      "source_key_hex": "3C 71 00 82",
+      "source_guid_dotnet_hex": "c17fbe453ba53a40a8b626d2dba66d61",
+      "new_guid": "ad339fd8-4595-485e-9dd1-26746378d072"
+    },
+    {
+      "local_xyz": [
+        0,
+        14,
+        15
+      ],
+      "source_key_hex": "3C 71 F0 82",
+      "source_guid_dotnet_hex": "1ef11ada0eea154d89a881579cc42ff8",
+      "new_guid": "de20b9c6-0ec0-4384-af65-0c1a47a8b80e"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        0
+      ],
+      "source_key_hex": "3C 79 00 82",
+      "source_guid_dotnet_hex": "6fcc16264f940b45862517b0a547f3e8",
+      "new_guid": "6bba5c69-2023-4f25-947c-169243704f8d"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        1
+      ],
+      "source_key_hex": "3C 79 10 82",
+      "source_guid_dotnet_hex": "707d96a4a368df4aa8aaadd2b9a0fbc2",
+      "new_guid": "aeec9667-e308-4e47-9a77-107f1331a21c"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        2
+      ],
+      "source_key_hex": "3C 79 20 82",
+      "source_guid_dotnet_hex": "ffd0c3c5288186448187cbde64fd3ca9",
+      "new_guid": "967a59da-82c8-41ad-95c9-995417499f2a"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        3
+      ],
+      "source_key_hex": "3C 79 30 82",
+      "source_guid_dotnet_hex": "5af7df5160052d4ea590fae1b863d766",
+      "new_guid": "71d28414-bbb0-4746-ac81-6ba6e5cdabd6"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        4
+      ],
+      "source_key_hex": "3C 79 40 82",
+      "source_guid_dotnet_hex": "056f579b20eb594c9256a3ad261d3db4",
+      "new_guid": "e9cab6e7-05d2-4454-988f-07f0171b7fff"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        5
+      ],
+      "source_key_hex": "3C 79 50 82",
+      "source_guid_dotnet_hex": "a3b682bb13ca59469bf458e9bff6c713",
+      "new_guid": "0eaf8663-dafe-4250-a7f1-2b00ed451cc6"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        6
+      ],
+      "source_key_hex": "3C 79 60 82",
+      "source_guid_dotnet_hex": "450a1417c19feb4d98d846066ccaef55",
+      "new_guid": "2d15a016-2c21-4573-b639-ede5db9ed109"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        7
+      ],
+      "source_key_hex": "3C 79 70 82",
+      "source_guid_dotnet_hex": "d018917844cc0f4498003c07ac56aab3",
+      "new_guid": "144226ae-a7d9-448e-ab7e-950c001051c0"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        8
+      ],
+      "source_key_hex": "3C 79 80 82",
+      "source_guid_dotnet_hex": "04ba708000bf354980e0d91ec6104079",
+      "new_guid": "f10e6169-3207-4ead-91d0-50d5eca8f6be"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        9
+      ],
+      "source_key_hex": "3C 79 90 82",
+      "source_guid_dotnet_hex": "c3f967245936ca4e80e33e750d988116",
+      "new_guid": "304ad315-d8c9-4754-b5cd-68dbc1023fde"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        10
+      ],
+      "source_key_hex": "3C 79 A0 82",
+      "source_guid_dotnet_hex": "3a7711cd83e68d46baeb3866bd1cee43",
+      "new_guid": "a8361590-89b9-4c8f-81a7-2acb2ed92d7b"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        11
+      ],
+      "source_key_hex": "3C 79 B0 82",
+      "source_guid_dotnet_hex": "3e60ce10068233469fac9729f80b9c7d",
+      "new_guid": "b1149476-4757-46df-a202-fb253aea60d9"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        12
+      ],
+      "source_key_hex": "3C 79 C0 82",
+      "source_guid_dotnet_hex": "94e6a83ce263c346a8c12c39725a5ee3",
+      "new_guid": "40ee3d76-61da-4b51-a7c3-ac98ec3dbd70"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        13
+      ],
+      "source_key_hex": "3C 79 D0 82",
+      "source_guid_dotnet_hex": "3bd2cc9cb5556f4692a0046604846f53",
+      "new_guid": "21e9a432-4c78-44af-bf80-f699f7de41b3"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        14
+      ],
+      "source_key_hex": "3C 79 E0 82",
+      "source_guid_dotnet_hex": "59756bf9dca00144a650c9368c40f00c",
+      "new_guid": "701e46b0-45b9-4adf-b781-93ba64c9242a"
+    },
+    {
+      "local_xyz": [
+        0,
+        15,
+        15
+      ],
+      "source_key_hex": "3C 79 F0 82",
+      "source_guid_dotnet_hex": "fcf89a097d12c2409a3cf5f749f80233",
+      "new_guid": "ae54047e-0989-4fc7-bd2b-5dba976b2e3a"
+    },
+    {
+      "local_xyz": [
+        1,
+        0,
+        0
+      ],
+      "source_key_hex": "38 01 00 82",
+      "source_guid_dotnet_hex": "9dccee0ce986764687df8888328fdf82",
+      "new_guid": "73bfec59-7745-4590-a0a5-8d813c31d197"
+    },
+    {
+      "local_xyz": [
+        1,
+        0,
+        15
+      ],
+      "source_key_hex": "38 01 F0 82",
+      "source_guid_dotnet_hex": "113065a9d961f641a4630a4da8d77c44",
+      "new_guid": "e71433ca-863d-44ff-804b-eaabf987a7f9"
+    },
+    {
+      "local_xyz": [
+        1,
+        15,
+        0
+      ],
+      "source_key_hex": "38 79 00 82",
+      "source_guid_dotnet_hex": "c13e9b4f14128f48a29470bf701d5b17",
+      "new_guid": "0f9b905d-851d-4be6-b7b9-fd1a4cb05d81"
+    },
+    {
+      "local_xyz": [
+        1,
+        15,
+        15
+      ],
+      "source_key_hex": "38 79 F0 82",
+      "source_guid_dotnet_hex": "c8ef362d8869b942beb07fa22ee9f2ca",
+      "new_guid": "bd41efd0-b550-4479-b6f5-7a676c18693d"
+    },
+    {
+      "local_xyz": [
+        2,
+        0,
+        0
+      ],
+      "source_key_hex": "34 01 00 82",
+      "source_guid_dotnet_hex": "5e720a7b09d15641a12a24883a77b1c9",
+      "new_guid": "78615005-e296-48da-b222-621104ffae4e"
+    },
+    {
+      "local_xyz": [
+        2,
+        0,
+        15
+      ],
+      "source_key_hex": "34 01 F0 82",
+      "source_guid_dotnet_hex": "4fc2930b6718a44dbe3472b06f69ecf5",
+      "new_guid": "7b456d40-a984-4474-b46b-c10919f2cd86"
+    },
+    {
+      "local_xyz": [
+        2,
+        15,
+        0
+      ],
+      "source_key_hex": "34 79 00 82",
+      "source_guid_dotnet_hex": "4cf8793df054da4da56a21d9d1c35d97",
+      "new_guid": "9bc81c6a-6bf8-4b72-a7f3-fd7b629fb59f"
+    },
+    {
+      "local_xyz": [
+        2,
+        15,
+        15
+      ],
+      "source_key_hex": "34 79 F0 82",
+      "source_guid_dotnet_hex": "c838a1d82fa1334181619dd1c4d9fa74",
+      "new_guid": "fee90af1-8212-496f-9958-c9c7347dde27"
+    },
+    {
+      "local_xyz": [
+        3,
+        0,
+        0
+      ],
+      "source_key_hex": "30 01 00 82",
+      "source_guid_dotnet_hex": "3ca25afd9c0b2348abde254192d96d65",
+      "new_guid": "ddb5f96a-dff0-485d-a18a-b6a04ccd84ae"
+    },
+    {
+      "local_xyz": [
+        3,
+        0,
+        15
+      ],
+      "source_key_hex": "30 01 F0 82",
+      "source_guid_dotnet_hex": "a86dc93e8a4fc24b8e782294c204b93c",
+      "new_guid": "30e3464a-a910-46e4-8d19-1b8864170c34"
+    },
+    {
+      "local_xyz": [
+        3,
+        15,
+        0
+      ],
+      "source_key_hex": "30 79 00 82",
+      "source_guid_dotnet_hex": "9e1d4d2e5bef5547850d74555a715f19",
+      "new_guid": "6ef738be-eb5b-45be-98e2-646002697226"
+    },
+    {
+      "local_xyz": [
+        3,
+        15,
+        15
+      ],
+      "source_key_hex": "30 79 F0 82",
+      "source_guid_dotnet_hex": "d5c4917bab1f6a4e816f62ff72e54e03",
+      "new_guid": "1c76d331-f888-4a19-81c8-e354a9684269"
+    },
+    {
+      "local_xyz": [
+        4,
+        0,
+        0
+      ],
+      "source_key_hex": "2C 01 00 82",
+      "source_guid_dotnet_hex": "4897054b4491734cb60f3367dde7e39a",
+      "new_guid": "e9c4c99a-38f5-4094-9f48-3f0662e977df"
+    },
+    {
+      "local_xyz": [
+        4,
+        0,
+        15
+      ],
+      "source_key_hex": "2C 01 F0 82",
+      "source_guid_dotnet_hex": "adbae705739f284fba6cccbab312f9cb",
+      "new_guid": "afb78f02-713a-47fb-bba2-d687b0f6fb66"
+    },
+    {
+      "local_xyz": [
+        4,
+        15,
+        0
+      ],
+      "source_key_hex": "2C 79 00 82",
+      "source_guid_dotnet_hex": "bb57484036033745a005f894618f2f3d",
+      "new_guid": "9b92b450-cec6-4c0a-b406-3a67503a3573"
+    },
+    {
+      "local_xyz": [
+        4,
+        15,
+        15
+      ],
+      "source_key_hex": "2C 79 F0 82",
+      "source_guid_dotnet_hex": "c61f82a906798341a3a8e4c918f87e0f",
+      "new_guid": "303d8cb6-7ded-472c-a5e8-dc6b0ee45e2e"
+    },
+    {
+      "local_xyz": [
+        5,
+        0,
+        0
+      ],
+      "source_key_hex": "28 01 00 82",
+      "source_guid_dotnet_hex": "f1a468ee61433342a6386edb75495080",
+      "new_guid": "f7c8193c-98e6-465e-be29-9e2bc1e6d143"
+    },
+    {
+      "local_xyz": [
+        5,
+        0,
+        15
+      ],
+      "source_key_hex": "28 01 F0 82",
+      "source_guid_dotnet_hex": "ab69e3069ccd1045b25bbb701ef9ece0",
+      "new_guid": "c8fd9fd2-3133-47a2-a1a8-ae3c465074c7"
+    },
+    {
+      "local_xyz": [
+        5,
+        15,
+        0
+      ],
+      "source_key_hex": "28 79 00 82",
+      "source_guid_dotnet_hex": "a81dca29c83212479a321bc0145a2149",
+      "new_guid": "98b6db23-6f9e-4bf7-bc33-525c6d6b7808"
+    },
+    {
+      "local_xyz": [
+        5,
+        15,
+        15
+      ],
+      "source_key_hex": "28 79 F0 82",
+      "source_guid_dotnet_hex": "acd72143d9eef543be6220b9b862fa96",
+      "new_guid": "2ef5c130-bc8c-4889-97a7-5f5ff6f527d2"
+    },
+    {
+      "local_xyz": [
+        6,
+        0,
+        0
+      ],
+      "source_key_hex": "24 01 00 82",
+      "source_guid_dotnet_hex": "0aa9c889c1150543ad6d064f27034bcb",
+      "new_guid": "23f00cf8-416b-4017-8ced-e63d4a63b312"
+    },
+    {
+      "local_xyz": [
+        6,
+        0,
+        15
+      ],
+      "source_key_hex": "24 01 F0 82",
+      "source_guid_dotnet_hex": "21af002dcccb9144bcf3b7d9d29259c1",
+      "new_guid": "583bf97d-96a2-483a-a87c-7c24bf527b8c"
+    },
+    {
+      "local_xyz": [
+        6,
+        15,
+        0
+      ],
+      "source_key_hex": "24 79 00 82",
+      "source_guid_dotnet_hex": "48ab48a477046f42a2d396360a20284d",
+      "new_guid": "9044c838-40d6-47d3-b2fc-93c8b9243bcd"
+    },
+    {
+      "local_xyz": [
+        6,
+        15,
+        15
+      ],
+      "source_key_hex": "24 79 F0 82",
+      "source_guid_dotnet_hex": "487627f11e712440ba0494df93ba6c59",
+      "new_guid": "5b6afe17-4e37-4ab1-8d9f-33eba1256553"
+    },
+    {
+      "local_xyz": [
+        7,
+        0,
+        0
+      ],
+      "source_key_hex": "20 01 00 82",
+      "source_guid_dotnet_hex": "551145cd66122245a29f7dcdd7e0242a",
+      "new_guid": "d35488b4-55bd-4e01-83f5-48233c1a7801"
+    },
+    {
+      "local_xyz": [
+        7,
+        0,
+        15
+      ],
+      "source_key_hex": "20 01 F0 82",
+      "source_guid_dotnet_hex": "e369567a1b034c4db31abea2306ffe45",
+      "new_guid": "b05dd380-740a-4a54-b8da-9b882a98fa3b"
+    },
+    {
+      "local_xyz": [
+        7,
+        15,
+        0
+      ],
+      "source_key_hex": "20 79 00 82",
+      "source_guid_dotnet_hex": "04798a474b8a1a478257c06e603ebadf",
+      "new_guid": "308c21c8-2b11-4985-b794-8fdc75311cd7"
+    },
+    {
+      "local_xyz": [
+        7,
+        15,
+        15
+      ],
+      "source_key_hex": "20 79 F0 82",
+      "source_guid_dotnet_hex": "a6dde6ba9450a74480bd77691610f134",
+      "new_guid": "2b2c57a0-9de1-4a7e-830b-05a7b6c0e964"
+    },
+    {
+      "local_xyz": [
+        8,
+        0,
+        0
+      ],
+      "source_key_hex": "1C 01 00 82",
+      "source_guid_dotnet_hex": "0fbc7cdc349de34aa38a7a725d450c66",
+      "new_guid": "dbf0cbb2-6f1e-4d5d-8e2c-20e2af644e38"
+    },
+    {
+      "local_xyz": [
+        8,
+        0,
+        15
+      ],
+      "source_key_hex": "1C 01 F0 82",
+      "source_guid_dotnet_hex": "74338a6e6cf5ed42979ebb6c57af9315",
+      "new_guid": "10e07cbf-99b6-41a1-ab49-4817f28b3210"
+    },
+    {
+      "local_xyz": [
+        8,
+        15,
+        0
+      ],
+      "source_key_hex": "1C 79 00 82",
+      "source_guid_dotnet_hex": "b9e7d1306401394eb0748e16099b9272",
+      "new_guid": "73cf144a-169d-4279-bf20-accb6b9b89f0"
+    },
+    {
+      "local_xyz": [
+        8,
+        15,
+        15
+      ],
+      "source_key_hex": "1C 79 F0 82",
+      "source_guid_dotnet_hex": "396373ef3351f94d9d6872dfea1a52ba",
+      "new_guid": "c7cea653-f790-4ab2-842b-f426462368a2"
+    },
+    {
+      "local_xyz": [
+        9,
+        0,
+        0
+      ],
+      "source_key_hex": "18 01 00 82",
+      "source_guid_dotnet_hex": "6518f85d4fa8704596677cb2e619a0c6",
+      "new_guid": "e47b9913-f960-4460-adbf-baa8a801ffd5"
+    },
+    {
+      "local_xyz": [
+        9,
+        0,
+        15
+      ],
+      "source_key_hex": "18 01 F0 82",
+      "source_guid_dotnet_hex": "163c766faf6d494792b303d1a56b3530",
+      "new_guid": "bcfa15cb-7442-4644-bff3-b6b8a40b2c1d"
+    },
+    {
+      "local_xyz": [
+        9,
+        15,
+        0
+      ],
+      "source_key_hex": "18 79 00 82",
+      "source_guid_dotnet_hex": "31d5fb06ace17843833d6c2efd120563",
+      "new_guid": "8822b00b-a98e-4603-b5ec-5ad5822050cf"
+    },
+    {
+      "local_xyz": [
+        9,
+        15,
+        15
+      ],
+      "source_key_hex": "18 79 F0 82",
+      "source_guid_dotnet_hex": "e8ef64c34576b84dabeeaff758a91d96",
+      "new_guid": "a97a4c36-9cdc-408f-9718-651d2368bbdb"
+    },
+    {
+      "local_xyz": [
+        10,
+        0,
+        0
+      ],
+      "source_key_hex": "14 01 00 82",
+      "source_guid_dotnet_hex": "229f324c2cfd0049bd58240fd4f7b35c",
+      "new_guid": "535777f3-f46f-44bc-bb6c-ef46769a8bfd"
+    },
+    {
+      "local_xyz": [
+        10,
+        0,
+        15
+      ],
+      "source_key_hex": "14 01 F0 82",
+      "source_guid_dotnet_hex": "f9ee736daa83fa4dac92393bfdaf4d8d",
+      "new_guid": "27b12e3e-3707-4f2a-aa16-d5cd4acb25b3"
+    },
+    {
+      "local_xyz": [
+        10,
+        15,
+        0
+      ],
+      "source_key_hex": "14 79 00 82",
+      "source_guid_dotnet_hex": "ee9644f086b58e4a99329048c8978ff9",
+      "new_guid": "795b1843-9f38-4cd2-8745-9f96e18ae502"
+    },
+    {
+      "local_xyz": [
+        10,
+        15,
+        15
+      ],
+      "source_key_hex": "14 79 F0 82",
+      "source_guid_dotnet_hex": "fafd0cde8a03e742ac6cfe08a0750555",
+      "new_guid": "74928343-c515-4ba7-a706-e38aed0aa4fd"
+    },
+    {
+      "local_xyz": [
+        11,
+        0,
+        0
+      ],
+      "source_key_hex": "10 01 00 82",
+      "source_guid_dotnet_hex": "242269c2e4847c40b36a96141edfbed3",
+      "new_guid": "4d1b7083-b26a-4b25-a217-026480eccf20"
+    },
+    {
+      "local_xyz": [
+        11,
+        0,
+        15
+      ],
+      "source_key_hex": "10 01 F0 82",
+      "source_guid_dotnet_hex": "4ff38ee3caf38f4888f69fbba780d401",
+      "new_guid": "26950974-f0a4-4e94-aedb-8c9e85208442"
+    },
+    {
+      "local_xyz": [
+        11,
+        15,
+        0
+      ],
+      "source_key_hex": "10 79 00 82",
+      "source_guid_dotnet_hex": "f554a62cf51f1143a40154a862bfe06a",
+      "new_guid": "96807cfb-65ec-4130-998a-6220c1db75da"
+    },
+    {
+      "local_xyz": [
+        11,
+        15,
+        15
+      ],
+      "source_key_hex": "10 79 F0 82",
+      "source_guid_dotnet_hex": "c1cf5905e9aecc40ab6d482c2186ac4b",
+      "new_guid": "fef08d88-8214-4d7d-94f1-e9f6fcd6bfb5"
+    },
+    {
+      "local_xyz": [
+        12,
+        0,
+        0
+      ],
+      "source_key_hex": "0C 01 00 82",
+      "source_guid_dotnet_hex": "a1ac1902c194d9468eebe4aa24b160ae",
+      "new_guid": "3aa17123-5346-4c9b-bc95-85ad06422c7b"
+    },
+    {
+      "local_xyz": [
+        12,
+        0,
+        15
+      ],
+      "source_key_hex": "0C 01 F0 82",
+      "source_guid_dotnet_hex": "ccd4423fa6792a49aa20722d54250566",
+      "new_guid": "70db5111-67b2-4eea-9acf-d2b4d4fc78f0"
+    },
+    {
+      "local_xyz": [
+        12,
+        15,
+        0
+      ],
+      "source_key_hex": "0C 79 00 82",
+      "source_guid_dotnet_hex": "982c2f463f529545b49030af41cf6da1",
+      "new_guid": "2dffb547-997f-4bcf-b5ea-343bd88d40b1"
+    },
+    {
+      "local_xyz": [
+        12,
+        15,
+        15
+      ],
+      "source_key_hex": "0C 79 F0 82",
+      "source_guid_dotnet_hex": "fcf80305f54aac429dba651c1670992c",
+      "new_guid": "5729d602-fd16-42c3-9f53-6adee188e031"
+    },
+    {
+      "local_xyz": [
+        13,
+        0,
+        0
+      ],
+      "source_key_hex": "08 01 00 82",
+      "source_guid_dotnet_hex": "e14f52d9a9075e4c8b5e94147337912d",
+      "new_guid": "6f3580d3-3a2f-4424-ad9b-ad6915739a63"
+    },
+    {
+      "local_xyz": [
+        13,
+        0,
+        15
+      ],
+      "source_key_hex": "08 01 F0 82",
+      "source_guid_dotnet_hex": "ae253418d90a82468a138df9258fa24c",
+      "new_guid": "e84f679b-4316-4d03-be0f-9726703f75fe"
+    },
+    {
+      "local_xyz": [
+        13,
+        15,
+        0
+      ],
+      "source_key_hex": "08 79 00 82",
+      "source_guid_dotnet_hex": "bad12585cdc0a747bbb72a30044c5dd8",
+      "new_guid": "1a6454d9-8e7d-4e0f-b7a2-8887f5e165cf"
+    },
+    {
+      "local_xyz": [
+        13,
+        15,
+        15
+      ],
+      "source_key_hex": "08 79 F0 82",
+      "source_guid_dotnet_hex": "e24eebf959a5be4689e8d7024aef8b2f",
+      "new_guid": "5a7b1a1e-0510-4db9-969c-6e4d1567be1b"
+    },
+    {
+      "local_xyz": [
+        14,
+        0,
+        0
+      ],
+      "source_key_hex": "04 01 00 82",
+      "source_guid_dotnet_hex": "ad26c9682b5652468f2adfb5f3b99d53",
+      "new_guid": "50b13514-a32d-4ffb-9ef5-be495c8000ad"
+    },
+    {
+      "local_xyz": [
+        14,
+        0,
+        15
+      ],
+      "source_key_hex": "04 01 F0 82",
+      "source_guid_dotnet_hex": "d1b8aededcc7b14696b45908374bbae0",
+      "new_guid": "0fff6e83-7686-4a1b-891d-7bc76b6c7524"
+    },
+    {
+      "local_xyz": [
+        14,
+        15,
+        0
+      ],
+      "source_key_hex": "04 79 00 82",
+      "source_guid_dotnet_hex": "4dde3e605bb4a849a2355753ac368518",
+      "new_guid": "0f7ba3e7-ac4d-4aa6-a222-40ee2329d43e"
+    },
+    {
+      "local_xyz": [
+        14,
+        15,
+        15
+      ],
+      "source_key_hex": "04 79 F0 82",
+      "source_guid_dotnet_hex": "a41155a6ab34d6418bb486323f8d9057",
+      "new_guid": "e2103463-eb48-47e7-bed4-e0867f6ecc4c"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        0
+      ],
+      "source_key_hex": "00 01 00 82",
+      "source_guid_dotnet_hex": "3f112f736a14b444838f91951e543ac8",
+      "new_guid": "10b33950-2da5-45e4-9b44-918e0eb8fe44"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        1
+      ],
+      "source_key_hex": "00 01 10 82",
+      "source_guid_dotnet_hex": "a59c6ab806387f44a57c252fb9e28bf1",
+      "new_guid": "9f2b3a4d-ffe3-4bac-8aa7-78edb4ce971b"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        2
+      ],
+      "source_key_hex": "00 01 20 82",
+      "source_guid_dotnet_hex": "af46f096e5d45b408548fa4cd0ad3395",
+      "new_guid": "b097eb02-0477-4e38-82ab-b032b75b8df0"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        3
+      ],
+      "source_key_hex": "00 01 30 82",
+      "source_guid_dotnet_hex": "86bb936bf2ec564c8c13e5575b1f55bb",
+      "new_guid": "ab10a6e6-e838-46d1-8a6a-0bc3fdd7c43d"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        4
+      ],
+      "source_key_hex": "00 01 40 82",
+      "source_guid_dotnet_hex": "a95afb98430ce04f8173a33b490daf5d",
+      "new_guid": "266ac12e-51bd-4b23-9207-c7856d5b294c"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        5
+      ],
+      "source_key_hex": "00 01 50 82",
+      "source_guid_dotnet_hex": "30a11a92dc3f04479acda54edbab91c8",
+      "new_guid": "b06d6a44-b3ee-4ebd-8a57-ff0f3227231f"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        6
+      ],
+      "source_key_hex": "00 01 60 82",
+      "source_guid_dotnet_hex": "2467acc29790c94a88b1c1a5deb0af69",
+      "new_guid": "0bb8eb12-e9f6-44c0-8a07-28eca56b3757"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        7
+      ],
+      "source_key_hex": "00 01 70 82",
+      "source_guid_dotnet_hex": "10bfa05386ae904393c005e4a42a09af",
+      "new_guid": "ae4022f3-04ae-40d2-ba2f-d832b9611751"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        8
+      ],
+      "source_key_hex": "00 01 80 82",
+      "source_guid_dotnet_hex": "4620f81cb36c0e42987b2f188db7d4e0",
+      "new_guid": "a8d16259-84b3-4938-a4ed-e30365fa43c2"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        9
+      ],
+      "source_key_hex": "00 01 90 82",
+      "source_guid_dotnet_hex": "13657485d35ba84a85c88424b3e44439",
+      "new_guid": "029ad11c-9644-4b91-909a-73e76d9ca8e4"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        10
+      ],
+      "source_key_hex": "00 01 A0 82",
+      "source_guid_dotnet_hex": "b88e7d4e9c2d4f41b959592f1635b75b",
+      "new_guid": "c4470cb2-bf21-4006-9b01-2d2beb3df690"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        11
+      ],
+      "source_key_hex": "00 01 B0 82",
+      "source_guid_dotnet_hex": "8c9330b04683ee469bd425ed444b2f29",
+      "new_guid": "e72121bc-4223-44dc-a91d-5100e08c67f1"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        12
+      ],
+      "source_key_hex": "00 01 C0 82",
+      "source_guid_dotnet_hex": "87333c8f3a434148abeee6484fe33114",
+      "new_guid": "3ef08eaf-5443-4419-b473-a0f31972e8b1"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        13
+      ],
+      "source_key_hex": "00 01 D0 82",
+      "source_guid_dotnet_hex": "b3db8c5d0cf3134998ed70c7e8f017d6",
+      "new_guid": "63c47ab3-5a5d-436b-ad3a-96dc6f5c4ad2"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        14
+      ],
+      "source_key_hex": "00 01 E0 82",
+      "source_guid_dotnet_hex": "61063a9a5dadf6449965e7c44a4323ee",
+      "new_guid": "ca13330e-ce69-46b7-bffb-13e421a040d2"
+    },
+    {
+      "local_xyz": [
+        15,
+        0,
+        15
+      ],
+      "source_key_hex": "00 01 F0 82",
+      "source_guid_dotnet_hex": "c759d06120dc9245a0df97e973411bf3",
+      "new_guid": "c8014a0c-feb7-4634-a7c0-4dc055bc4764"
+    },
+    {
+      "local_xyz": [
+        15,
+        1,
+        0
+      ],
+      "source_key_hex": "00 09 00 82",
+      "source_guid_dotnet_hex": "1f6ebc17f717064e89c246e7d8171569",
+      "new_guid": "3f5c5684-b6fa-4298-91fb-6cd3e3497d47"
+    },
+    {
+      "local_xyz": [
+        15,
+        1,
+        15
+      ],
+      "source_key_hex": "00 09 F0 82",
+      "source_guid_dotnet_hex": "0d86803db7a99f4b9f36420ae7aba523",
+      "new_guid": "29d2a1ba-beec-4527-be5d-d2eed0acde41"
+    },
+    {
+      "local_xyz": [
+        15,
+        2,
+        0
+      ],
+      "source_key_hex": "00 11 00 82",
+      "source_guid_dotnet_hex": "5e277915082fa14882d5af90de098187",
+      "new_guid": "4b080779-1692-4499-bd47-48fbd80ab403"
+    },
+    {
+      "local_xyz": [
+        15,
+        2,
+        15
+      ],
+      "source_key_hex": "00 11 F0 82",
+      "source_guid_dotnet_hex": "6f9d4ffddff9a24295f2a8b9b44b049b",
+      "new_guid": "61bafd20-62a6-4332-b90d-dc5702fc3320"
+    },
+    {
+      "local_xyz": [
+        15,
+        3,
+        0
+      ],
+      "source_key_hex": "00 19 00 82",
+      "source_guid_dotnet_hex": "d6c18adb7261e14aaab84beb151b390a",
+      "new_guid": "15665928-6590-426a-b91d-f98b202cb0c3"
+    },
+    {
+      "local_xyz": [
+        15,
+        3,
+        15
+      ],
+      "source_key_hex": "00 19 F0 82",
+      "source_guid_dotnet_hex": "95825043633869429db74067e6b30a63",
+      "new_guid": "3c5a3ffb-d75e-4b18-b19e-ec00c6dcecac"
+    },
+    {
+      "local_xyz": [
+        15,
+        4,
+        0
+      ],
+      "source_key_hex": "00 21 00 82",
+      "source_guid_dotnet_hex": "51cfb245612e6541bca56bedabc56866",
+      "new_guid": "c69d5942-5e7f-4a4e-96bc-4539d2be3847"
+    },
+    {
+      "local_xyz": [
+        15,
+        4,
+        15
+      ],
+      "source_key_hex": "00 21 F0 82",
+      "source_guid_dotnet_hex": "92583ecef41f8c42ab3818eacc0d3b7b",
+      "new_guid": "1f381555-a17b-4ebb-98cb-010c7f4e7574"
+    },
+    {
+      "local_xyz": [
+        15,
+        5,
+        0
+      ],
+      "source_key_hex": "00 29 00 82",
+      "source_guid_dotnet_hex": "ef1f0a0256c0c9429bf57e8b90162a96",
+      "new_guid": "5beb8de8-25b5-48cf-88fe-fe8d17258671"
+    },
+    {
+      "local_xyz": [
+        15,
+        5,
+        15
+      ],
+      "source_key_hex": "00 29 F0 82",
+      "source_guid_dotnet_hex": "c3f8721d0ff50740a52366b96579c309",
+      "new_guid": "b6e7a5c2-7620-412b-951e-bb562a30f7b6"
+    },
+    {
+      "local_xyz": [
+        15,
+        6,
+        0
+      ],
+      "source_key_hex": "00 31 00 82",
+      "source_guid_dotnet_hex": "b8cec542afedb3438b6617b88c245539",
+      "new_guid": "759e303f-5d0b-486d-8d7f-9fa3a1ae46d7"
+    },
+    {
+      "local_xyz": [
+        15,
+        6,
+        15
+      ],
+      "source_key_hex": "00 31 F0 82",
+      "source_guid_dotnet_hex": "47a9ffe96356c84b91f1aa7f0ff2bc91",
+      "new_guid": "6a781d25-182f-4bac-b414-68d640874a13"
+    },
+    {
+      "local_xyz": [
+        15,
+        7,
+        0
+      ],
+      "source_key_hex": "00 39 00 82",
+      "source_guid_dotnet_hex": "26f93e6e09e5c84fb493273e73dfb45a",
+      "new_guid": "0e2f9771-2b7e-4dc9-8176-d20d043648e7"
+    },
+    {
+      "local_xyz": [
+        15,
+        7,
+        15
+      ],
+      "source_key_hex": "00 39 F0 82",
+      "source_guid_dotnet_hex": "c1024f4ee415764e8a20f959baedcad0",
+      "new_guid": "6f9a9360-97ee-46e9-9eb2-df56027b5539"
+    },
+    {
+      "local_xyz": [
+        15,
+        8,
+        0
+      ],
+      "source_key_hex": "00 41 00 82",
+      "source_guid_dotnet_hex": "d7977066b3a26c4191fa68fe33efa7b3",
+      "new_guid": "ee3c4d22-a86e-4080-9b22-d17a01372e77"
+    },
+    {
+      "local_xyz": [
+        15,
+        8,
+        15
+      ],
+      "source_key_hex": "00 41 F0 82",
+      "source_guid_dotnet_hex": "48ab55326875f148888fb31fd75a7faa",
+      "new_guid": "bce2d5d0-a3c7-4d22-80f8-55f0ea26c02d"
+    },
+    {
+      "local_xyz": [
+        15,
+        9,
+        0
+      ],
+      "source_key_hex": "00 49 00 82",
+      "source_guid_dotnet_hex": "c2c85306b740144a8b9135cea8dfeb9a",
+      "new_guid": "4c590661-c804-4dfc-a19e-72b81be7e9dc"
+    },
+    {
+      "local_xyz": [
+        15,
+        9,
+        15
+      ],
+      "source_key_hex": "00 49 F0 82",
+      "source_guid_dotnet_hex": "c96f7ea2eaf0c74dacb51dd45994eecb",
+      "new_guid": "37dba23d-c884-4d0a-ae77-84955ca33731"
+    },
+    {
+      "local_xyz": [
+        15,
+        10,
+        0
+      ],
+      "source_key_hex": "00 51 00 82",
+      "source_guid_dotnet_hex": "2071092cb8e60a44af8a26f1efcc361e",
+      "new_guid": "fd289c72-af03-4775-bdf2-223c530ae520"
+    },
+    {
+      "local_xyz": [
+        15,
+        10,
+        15
+      ],
+      "source_key_hex": "00 51 F0 82",
+      "source_guid_dotnet_hex": "ac0fef3a4dce7243b1134d9880955380",
+      "new_guid": "605ae247-0abc-4928-ba9a-05954299d8f3"
+    },
+    {
+      "local_xyz": [
+        15,
+        11,
+        0
+      ],
+      "source_key_hex": "00 59 00 82",
+      "source_guid_dotnet_hex": "b2f1d1dc3e69c5449ff8e2de62070288",
+      "new_guid": "29e91d49-d9e0-4f3d-9540-4c877d7524cc"
+    },
+    {
+      "local_xyz": [
+        15,
+        11,
+        15
+      ],
+      "source_key_hex": "00 59 F0 82",
+      "source_guid_dotnet_hex": "894ce8cb94a0c14b99fcc626dcfff226",
+      "new_guid": "bd5f6985-0347-43ef-891f-6fede121657c"
+    },
+    {
+      "local_xyz": [
+        15,
+        12,
+        0
+      ],
+      "source_key_hex": "00 61 00 82",
+      "source_guid_dotnet_hex": "e231571ce6739645ba2895d14f539bf5",
+      "new_guid": "fb40b8da-037f-4bd6-870b-c59044a13a51"
+    },
+    {
+      "local_xyz": [
+        15,
+        12,
+        15
+      ],
+      "source_key_hex": "00 61 F0 82",
+      "source_guid_dotnet_hex": "3618e269920b2f4aba0d51a83eb60511",
+      "new_guid": "307dad26-7c08-45e8-860f-a1427cd079ba"
+    },
+    {
+      "local_xyz": [
+        15,
+        13,
+        0
+      ],
+      "source_key_hex": "00 69 00 82",
+      "source_guid_dotnet_hex": "7870f67572a24640836a8d7018e294b9",
+      "new_guid": "aeef85f5-bce9-414f-a05a-289256040173"
+    },
+    {
+      "local_xyz": [
+        15,
+        13,
+        15
+      ],
+      "source_key_hex": "00 69 F0 82",
+      "source_guid_dotnet_hex": "0f480c3cbe0f5e4ebfdedc92637c330c",
+      "new_guid": "42bd68e0-7e03-49fa-8f07-9135a3b149bf"
+    },
+    {
+      "local_xyz": [
+        15,
+        14,
+        0
+      ],
+      "source_key_hex": "00 71 00 82",
+      "source_guid_dotnet_hex": "d3a8ef70e56b7941b1379db5db154ae3",
+      "new_guid": "ea91dc4f-f14e-4ecd-938b-1c9c9c0ddcf5"
+    },
+    {
+      "local_xyz": [
+        15,
+        14,
+        15
+      ],
+      "source_key_hex": "00 71 F0 82",
+      "source_guid_dotnet_hex": "287b50aba8b35749b252d63dac235102",
+      "new_guid": "2fe7d84a-d563-427d-8777-f30dc15eedb7"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        0
+      ],
+      "source_key_hex": "00 79 00 82",
+      "source_guid_dotnet_hex": "4c3406a4a03f9a45825e3b8fe31f7879",
+      "new_guid": "6f73faa0-959e-443d-9e46-e88c6fc18379"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        1
+      ],
+      "source_key_hex": "00 79 10 82",
+      "source_guid_dotnet_hex": "007750cbd41c044f97ed593443e9b8cb",
+      "new_guid": "a56452dd-2b2d-4496-a69e-160dea78f939"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        2
+      ],
+      "source_key_hex": "00 79 20 82",
+      "source_guid_dotnet_hex": "b7f1f3f74caedc438f489b92c0ddb135",
+      "new_guid": "be87172e-3af3-4534-bcae-913cd3d16d1e"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        3
+      ],
+      "source_key_hex": "00 79 30 82",
+      "source_guid_dotnet_hex": "46e748d642fffe4f892ca7b2303f03af",
+      "new_guid": "83a710d7-7fa2-4d33-a9e5-f611b70d9985"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        4
+      ],
+      "source_key_hex": "00 79 40 82",
+      "source_guid_dotnet_hex": "e2eaef87ce33714b9b33304b911a06f7",
+      "new_guid": "7ea2cfa5-402c-4a1b-bdb6-98449ca75f30"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        5
+      ],
+      "source_key_hex": "00 79 50 82",
+      "source_guid_dotnet_hex": "1cdd209d4471364bb2f5c33210a4366b",
+      "new_guid": "1857050d-a42e-429b-b80b-366bdef51bc6"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        6
+      ],
+      "source_key_hex": "00 79 60 82",
+      "source_guid_dotnet_hex": "258f3e58c117374eae6416580386808b",
+      "new_guid": "52ce1083-9c8e-4517-8904-f62f3bc0f901"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        7
+      ],
+      "source_key_hex": "00 79 70 82",
+      "source_guid_dotnet_hex": "cec3e1cd98b18441aeac8ddcb8750f19",
+      "new_guid": "e1d0d298-4610-45a2-bf2b-3a24a226c116"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        8
+      ],
+      "source_key_hex": "00 79 80 82",
+      "source_guid_dotnet_hex": "1c7b8c678df2cc4aad62f386e6fdf735",
+      "new_guid": "15ccd883-0223-4f26-b602-bf43ad75e42c"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        9
+      ],
+      "source_key_hex": "00 79 90 82",
+      "source_guid_dotnet_hex": "2400190141187442be3b6c15f2049200",
+      "new_guid": "73247dd6-83f7-4e08-9ba5-21c6dede38d9"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        10
+      ],
+      "source_key_hex": "00 79 A0 82",
+      "source_guid_dotnet_hex": "9c96f2c574b3b044a10318d1adf76e5d",
+      "new_guid": "4c60333c-b0b5-4cae-9f6d-d743146951d2"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        11
+      ],
+      "source_key_hex": "00 79 B0 82",
+      "source_guid_dotnet_hex": "d91daa32b552bd47876d06e64545ec39",
+      "new_guid": "30fd9d23-637c-4396-855a-ac693c5de91e"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        12
+      ],
+      "source_key_hex": "00 79 C0 82",
+      "source_guid_dotnet_hex": "3c17e249be30cf4c8670da4b6e1727ff",
+      "new_guid": "b8b8d046-421c-40d1-a0ea-f89c9cb7a31b"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        13
+      ],
+      "source_key_hex": "00 79 D0 82",
+      "source_guid_dotnet_hex": "7e227c8dcf9b2f49b5aed08464d98e94",
+      "new_guid": "83d12843-6c9e-4b24-92c8-1ba619023f96"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        14
+      ],
+      "source_key_hex": "00 79 E0 82",
+      "source_guid_dotnet_hex": "90c6b1959d2b6c4283f5476b5c664e41",
+      "new_guid": "84e5bcfa-7c7e-4ce3-94b8-623b3e40e5fa"
+    },
+    {
+      "local_xyz": [
+        15,
+        15,
+        15
+      ],
+      "source_key_hex": "00 79 F0 82",
+      "source_guid_dotnet_hex": "fb8eca78af8ac74695bef0fcd4ce0f90",
+      "new_guid": "8053da0d-9593-4b20-a082-b1596ae25705"
+    }
+  ],
+  "caveat": "Geometrisch 16x16x16; kubische Chunk-Hypothese bleibt im Spiel zu bestätigen."
+}

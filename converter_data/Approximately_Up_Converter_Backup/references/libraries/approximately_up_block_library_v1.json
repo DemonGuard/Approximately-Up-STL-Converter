@@ -1,0 +1,170 @@
+{
+  "library_name": "Approximately Up – Block Library",
+  "library_version": 1,
+  "game_version_observed": "1.0.327",
+  "source": {
+    "filename": "0ca1588e-a1b3-4ce4-ab6e-4e2a6b0739bb(1).bp",
+    "save_id": "0ca1588e-a1b3-4ce4-ab6e-4e2a6b0739bb",
+    "source_sha256": "ba99f70770773e6bc8e5bcde8710a3ee95ba87d4b96140b25bd8d370174a4674",
+    "source_file_size": 5380,
+    "was_user_verified_in_game": true,
+    "description": "Original seven-block test save: one 1x1x1, three 2x1x1 and three 2x2x1 blocks with the three visual orientation variants."
+  },
+  "serialization": {
+    "header_length_bytes": 5044,
+    "block_record_length_bytes": 48,
+    "record_fields_known": {
+      "block_type_signature": {
+        "start": 0,
+        "end_exclusive": 16
+      },
+      "guid": {
+        "start": 16,
+        "end_exclusive": 32
+      },
+      "position": {
+        "start": 32,
+        "end_exclusive": 35
+      },
+      "remaining_properties": {
+        "start": 35,
+        "end_exclusive": 48
+      }
+    },
+    "orientation_note": "The three visually distinct orientation variants are preserved as complete original records. Byte 35 differs between the variants, but its full rotation encoding and global axis mapping have not yet been decoded.",
+    "instantiation_rule": "Clone the selected full 48-byte record, assign a new unique GUID in .NET Guid byte order, and update position bytes 32..34 using the verified coordinate mapping. Preserve all remaining template bytes unless independently verified.",
+    "guid_note": "Stored template GUIDs are examples only. Do not reuse the same GUID for multiple instances in a generated save."
+  },
+  "coordinate_system": {
+    "verified_steps_per_grid_cell": {
+      "position_byte_32": 4,
+      "position_byte_33": 8,
+      "position_byte_34": 16
+    },
+    "note": "The signed direction / mapping of each byte to world axes depends on the known save coordinate transform; the byte steps are validated from successful saves."
+  },
+  "known_ship_orientation_note": {
+    "ship": "ARGONAUT - Langstreckenkreuzer",
+    "reported_issue": "Imported ship is rolled 90 degrees clockwise around the flight direction.",
+    "future_build_action": "Apply a compensating roll transform to future ship layouts after the exact world-axis mapping has been checked."
+  },
+  "block_types": [
+    {
+      "block_size": [
+        1,
+        1,
+        1
+      ],
+      "category": "unit",
+      "type_signature_hex": "23372f57ef7420480100000000000000",
+      "orientation_variants": [
+        {
+          "template_id": "block_01",
+          "orientation_variant": "baseline",
+          "record_index_in_source": 0,
+          "block_type_signature_hex": "23372f57ef7420480100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "e1946734b856a3449bf1f7562c13fc41",
+          "sample_position_bytes_hex": "dc2010",
+          "byte_35_signature": "0x83",
+          "record_hex": "23372f57ef7420480100000000000000e1946734b856a3449bf1f7562c13fc41dc20108300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "IzcvV+90IEgBAAAAAAAAAOGUZzS4VqNEm/H3ViwT/EHcIBCDAMjIyMjIyMjIAAAA",
+          "sha256": "94401de02b6c4c68045cbcb17f7862eaf446b0881a09d3b090b387c2f0dca32b"
+        }
+      ]
+    },
+    {
+      "block_size": [
+        2,
+        1,
+        1
+      ],
+      "category": "rectangular",
+      "type_signature_hex": "a402a0d04566fe300100000000000000",
+      "orientation_variants": [
+        {
+          "template_id": "block_02",
+          "orientation_variant": "A",
+          "record_index_in_source": 1,
+          "block_type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "608c6320a23f3e4582bd1ccf4de656c0",
+          "sample_position_bytes_hex": "dc2040",
+          "byte_35_signature": "0x43",
+          "record_hex": "a402a0d04566fe300100000000000000608c6320a23f3e4582bd1ccf4de656c0dc20404300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAGCMYyCiPz5Fgr0cz03mVsDcIEBDAMjIyMjIyMjIAAAA",
+          "sha256": "bb2dd7dcb0103fb2921f0eb39e678b15bcef58da4223acabf33cc9eab7527fe2"
+        },
+        {
+          "template_id": "block_03",
+          "orientation_variant": "B",
+          "record_index_in_source": 2,
+          "block_type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "9aead70c92b90b4a92a4a7fa4af2c34c",
+          "sample_position_bytes_hex": "c02050",
+          "byte_35_signature": "0x9B",
+          "record_hex": "a402a0d04566fe3001000000000000009aead70c92b90b4a92a4a7fa4af2c34cc020509b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAJrq1wySuQtKkqSn+kryw0zAIFCbAMjIyMjIyMjIAAAA",
+          "sha256": "c82665e843eba6178f96db9e5ad5055dc33286fa646a8ecb688db9e27a45017c"
+        },
+        {
+          "template_id": "block_04",
+          "orientation_variant": "C",
+          "record_index_in_source": 3,
+          "block_type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "3109d743be8f2f43a355ba5783708769",
+          "sample_position_bytes_hex": "d02040",
+          "byte_35_signature": "0x0B",
+          "record_hex": "a402a0d04566fe3001000000000000003109d743be8f2f43a355ba5783708769d020400b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAADEJ10O+jy9Do1W6V4Nwh2nQIEALAMjIyMjIyMjIAAAA",
+          "sha256": "51000bff90def5a8eb9b0175b551118a03ff4c1aa2cbade1224b604bcca404f9"
+        }
+      ]
+    },
+    {
+      "block_size": [
+        2,
+        2,
+        1
+      ],
+      "category": "square_plate",
+      "type_signature_hex": "d000f6459a6eba650100000000000000",
+      "orientation_variants": [
+        {
+          "template_id": "block_05",
+          "orientation_variant": "A",
+          "record_index_in_source": 4,
+          "block_type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "b602370f0f5a7c4eabe0c4778188e573",
+          "sample_position_bytes_hex": "d02090",
+          "byte_35_signature": "0x83",
+          "record_hex": "d000f6459a6eba650100000000000000b602370f0f5a7c4eabe0c4778188e573d020908300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAALYCNw8PWnxOq+DEd4GI5XPQIJCDAMjIyMjIyMjIAAAA",
+          "sha256": "797ccc44cd35f9de6c15e62e7fb7d1b6a4c560c9b63c69dfdc298f2481eb714d"
+        },
+        {
+          "template_id": "block_06",
+          "orientation_variant": "B",
+          "record_index_in_source": 5,
+          "block_type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "76a514f9a795aa499fb581fd2bb91752",
+          "sample_position_bytes_hex": "dc2080",
+          "byte_35_signature": "0x43",
+          "record_hex": "d000f6459a6eba65010000000000000076a514f9a795aa499fb581fd2bb91752dc20804300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAHalFPmnlapJn7WB/Su5F1LcIIBDAMjIyMjIyMjIAAAA",
+          "sha256": "141047a005ddaa9179398644a3331349652b3a498199c26de0713b87c80e96e0"
+        },
+        {
+          "template_id": "block_07",
+          "orientation_variant": "C",
+          "record_index_in_source": 6,
+          "block_type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "32974e5d34ebc947a99e68c3c4d3b20e",
+          "sample_position_bytes_hex": "c02090",
+          "byte_35_signature": "0x93",
+          "record_hex": "d000f6459a6eba65010000000000000032974e5d34ebc947a99e68c3c4d3b20ec020909300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAADKXTl0068lHqZ5ow8TTsg7AIJCTAMjIyMjIyMjIAAAA",
+          "sha256": "b23e6d0e7cb9e4326b4f4e94fedc277c356152cb3f8795428a5046b919e5c581"
+        }
+      ]
+    }
+  ]
+}

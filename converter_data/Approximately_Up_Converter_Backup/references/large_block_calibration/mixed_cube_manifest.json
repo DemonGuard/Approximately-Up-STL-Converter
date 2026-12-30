@@ -1,0 +1,93 @@
+{
+  "title": "Approximately Up – Mixed Block Cube Tests",
+  "source_saves": [
+    "251a3804-c168-4ad4-9487-2af19f3c9d41.bp",
+    "2x1x1 and 2x2x1 blocks.bp"
+  ],
+  "cubes": [
+    {
+      "key": "cube4",
+      "name": "CUBE-4 Chunk X0 Y0 Z0",
+      "save_id": "eb34780d-ffe6-47a5-8f92-ebab20ca4b6b",
+      "edge": 4,
+      "chunk_placement": "X0/Y0/Z0",
+      "global_min": [
+        4,
+        4,
+        4
+      ],
+      "global_max": [
+        7,
+        7,
+        7
+      ],
+      "block_counts": {
+        "1x1x1": 8,
+        "2x1x1": 12,
+        "2x2x1": 6
+      },
+      "total_blocks": 26,
+      "occupied_surface_cells": 56
+    },
+    {
+      "key": "cube8",
+      "name": "CUBE-8 Chunk X1 Y1 Z1",
+      "save_id": "4887a043-2ba7-46d9-a50f-f03dc1460df7",
+      "edge": 8,
+      "chunk_placement": "X1/Y1/Z1",
+      "global_min": [
+        20,
+        20,
+        20
+      ],
+      "global_max": [
+        27,
+        27,
+        27
+      ],
+      "block_counts": {
+        "1x1x1": 8,
+        "2x1x1": 36,
+        "2x2x1": 54
+      },
+      "total_blocks": 98,
+      "occupied_surface_cells": 296
+    },
+    {
+      "key": "cube16",
+      "name": "CUBE-16 Boundary 8 Chunks",
+      "save_id": "51c99435-e368-44a0-abd0-1000aa444938",
+      "edge": 16,
+      "chunk_placement": "X2..3/Y2..3/Z2..3",
+      "global_min": [
+        40,
+        40,
+        40
+      ],
+      "global_max": [
+        55,
+        55,
+        55
+      ],
+      "block_counts": {
+        "1x1x1": 8,
+        "2x1x1": 84,
+        "2x2x1": 294
+      },
+      "total_blocks": 386,
+      "occupied_surface_cells": 1352
+    }
+  ],
+  "total_across_separate_saves": 510,
+  "orientation_map": {
+    "2x1_X": 9,
+    "2x1_Y": 6,
+    "2x1_Z": 8,
+    "2x2_XY": 6,
+    "2x2_XZ": 8,
+    "2x2_YZ": 1
+  },
+  "packing": "packed=(X<<2)|(Z<<11)|(((Y+128+y_field_correction)&0xFF)<<20)|(orientation<<28), little-endian",
+  "special_case": "2x2_YZ uses y_field_correction=128, observed in paired in-game save. Other variants use zero correction.",
+  "note": "The 4/8/16 cube structures tile each one-cell-thick shell exactly. The 16 cube spans the intersection of chunks 2/3 on all three axes (eight chunks). Import each test independently, starting with the 4 cube."
+}

@@ -1,0 +1,148 @@
+{
+  "analysis": "Approximately Up 16x16x16 repeated-frame coordinate analysis",
+  "game_version": "1.0.327",
+  "input_files": {
+    "horizontal_6x6x1": {
+      "filename": "16x16x16 cubes 6x6x1.bp",
+      "records": 6336,
+      "frames_expected": 36,
+      "records_per_frame": 176,
+      "unique_guids": 6336,
+      "unique_full_position_keys": 6336,
+      "byte35_values": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85"
+      ],
+      "records_per_byte35": {
+        "0x80": 1056,
+        "0x81": 1056,
+        "0x82": 1056,
+        "0x83": 1056,
+        "0x84": 1056,
+        "0x85": 1056
+      },
+      "unique_xyz_triplets_per_byte35": {
+        "0x80": 1056,
+        "0x81": 1056,
+        "0x82": 1056,
+        "0x83": 1056,
+        "0x84": 1056,
+        "0x85": 1056
+      }
+    },
+    "volume_6x6x6": {
+      "filename": "16x16x16 cubes 6x6x6.bp",
+      "records": 38016,
+      "frames_expected": 216,
+      "records_per_frame": 176,
+      "unique_guids": 38016,
+      "unique_full_position_keys": 38016,
+      "byte35_values": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85"
+      ],
+      "records_per_byte35": {
+        "0x80": 6336,
+        "0x81": 6336,
+        "0x82": 6336,
+        "0x83": 6336,
+        "0x84": 6336,
+        "0x85": 6336
+      },
+      "unique_xyz_triplets_per_byte35": {
+        "0x80": 6336,
+        "0x81": 6336,
+        "0x82": 6336,
+        "0x83": 6336,
+        "0x84": 6336,
+        "0x85": 6336
+      }
+    }
+  },
+  "verified_structure": {
+    "all_records_are_1x1x1": true,
+    "record_bytes": 48,
+    "six_byte35_values": [
+      "0x80",
+      "0x81",
+      "0x82",
+      "0x83",
+      "0x84",
+      "0x85"
+    ],
+    "same_xyz_triplet_set_for_all_byte35_values_in_each_file": true,
+    "every_full_position_key_unique": true,
+    "no_duplicate_guids": true
+  },
+  "translation_decomposition_relative_to_base_frame": {
+    "reference_anchor_key": "3C 01 00 82",
+    "six_offsets_along_one_horizontal_axis_posbytes_32_34": [
+      {
+        "delta": "00 00 00"
+      },
+      {
+        "delta": "00 FF 00"
+      },
+      {
+        "delta": "40 00 00"
+      },
+      {
+        "delta": "40 FF 00"
+      },
+      {
+        "delta": "80 FF 00"
+      },
+      {
+        "delta": "C0 FF 00"
+      }
+    ],
+    "six_offsets_for_vertical_levels_posbytes_32_34": [
+      {
+        "level_from_start": 0,
+        "delta": "00 00 00"
+      },
+      {
+        "level_from_start": 1,
+        "delta": "00 80 00"
+      },
+      {
+        "level_from_start": 2,
+        "delta": "00 00 01"
+      },
+      {
+        "level_from_start": 3,
+        "delta": "00 80 01"
+      },
+      {
+        "level_from_start": 4,
+        "delta": "00 00 02"
+      },
+      {
+        "level_from_start": 5,
+        "delta": "00 80 02"
+      }
+    ],
+    "sixteen_cell_back_axis": "byte35 progresses 0x80 through 0x85, one value per 16-cell step; consistent with earlier controlled POS-TEST movement."
+  },
+  "interpretation": {
+    "supported": [
+      "The 6x6x1 save consists of 36 exact 176-record frame copies.",
+      "The 6x6x6 save consists of 216 exact 176-record frame copies.",
+      "The repeated frames form a 6x6x6 set of 16-cell-spaced placements in the saved coordinate representation.",
+      "The 6 values of byte35 independently address one of the three placement axes.",
+      "The vertical six-level pattern is encoded across byte33 and byte34, not byte35."
+    ],
+    "not_proven": [
+      "That the game engine internally calls these regions chunks.",
+      "That the engine's streaming or storage chunk implementation is strictly 16x16x16 rather than a different internal scheme with the same 16-cell placement lattice."
+    ]
+  }
+}

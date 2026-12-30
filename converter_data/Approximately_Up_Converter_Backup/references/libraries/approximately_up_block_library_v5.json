@@ -1,0 +1,1997 @@
+{
+  "library_name": "Approximately Up – verified block library",
+  "library_version": 5,
+  "game_version": "1.0.327",
+  "supersedes": "approximately_up_block_library_v4.json",
+  "previous_library": {
+    "library_name": "Approximately Up – verified block library",
+    "library_version": 4,
+    "game_version": "1.0.327",
+    "supersedes": "approximately_up_block_library_v3.json",
+    "previous_library": {
+      "library_name": "Approximately Up – verified block library",
+      "library_version": 3,
+      "game_version": "1.0.327",
+      "supersedes": "approximately_up_block_library_v2.json",
+      "binary_format": {
+        "header_length_bytes": 5044,
+        "record_length_bytes": 48,
+        "record_fields": {
+          "type_signature": [
+            0,
+            16
+          ],
+          "guid": [
+            16,
+            32
+          ],
+          "position": [
+            32,
+            35
+          ],
+          "orientation_and_properties": [
+            35,
+            48
+          ]
+        },
+        "position_byte_steps_per_1x1_cell": {
+          "U_byte_32": 4,
+          "V_byte_33": 8,
+          "W_byte_34": 16
+        },
+        "template_use": [
+          "Copy the complete 48-byte record.",
+          "Assign every instance a fresh unique GUID using .NET Guid byte order.",
+          "Set bytes 32..34 to the desired anchor position.",
+          "Preserve bytes 0..31 and 35..47 from the selected template unless separately verified."
+        ],
+        "anchor_rule": "For the tested larger blocks, the serialized position is the lower/starting corner of the footprint. The other occupied 1x1 cell positions are obtained by adding the verified byte step(s) along the footprint axes."
+      },
+      "block_types": [
+        {
+          "name": "1x1x1",
+          "size_cells": [
+            1,
+            1,
+            1
+          ],
+          "type_signature_hex": "23372f57ef7420480100000000000000",
+          "reference_template": {
+            "record_hex": "23372f57ef7420480100000000000000e1946734b856a3449bf1f7562c13fc41dc20108300c8c8c8c8c8c8c8c8000000",
+            "record_base64": "IzcvV+90IEgBAAAAAAAAAOGUZzS4VqNEm/H3ViwT/EHcIBCDAMjIyMjIyMjIAAAA",
+            "sample_guid_hex_dotnet_byte_order": "e1946734b856a3449bf1f7562c13fc41",
+            "sample_position_bytes": [
+              220,
+              32,
+              16
+            ],
+            "record_sha256": "94401de02b6c4c68045cbcb17f7862eaf446b0881a09d3b090b387c2f0dca32b"
+          },
+          "verified_orientation_count": 1
+        },
+        {
+          "name": "2x1x1",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "orientation_count": 3,
+          "variants": [
+            {
+              "variant": "along_0",
+              "size_cells": [
+                2,
+                1,
+                1
+              ],
+              "orientation": "Längsachse U (Positionsbyte 32)",
+              "origin_position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "origin_position_hex": "c82820",
+              "orientation_property_byte_35": "0x53",
+              "type_signature_hex": "d000f6459a6eba650100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "a73fed1643284f48af1440d34d02e72d",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    200,
+                    40,
+                    32
+                  ],
+                  "position_hex": "c82820"
+                },
+                {
+                  "position_bytes": [
+                    204,
+                    40,
+                    32
+                  ],
+                  "position_hex": "cc2820"
+                }
+              ],
+              "record_hex": "d000f6459a6eba650100000000000000a73fed1643284f48af1440d34d02e72dc828205300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAKc/7RZDKE9IrxRA000C5y3IKCBTAMjIyMjIyMjIAAAA",
+              "record_sha256": "2a2c79c1896ca8dab66131b0a00e4678f4475445960c03b91cf6556cf9741d47"
+            },
+            {
+              "variant": "along_1",
+              "size_cells": [
+                2,
+                1,
+                1
+              ],
+              "orientation": "Längsachse V (Positionsbyte 33)",
+              "origin_position_bytes": [
+                212,
+                40,
+                32
+              ],
+              "origin_position_hex": "d42820",
+              "orientation_property_byte_35": "0x83",
+              "type_signature_hex": "d000f6459a6eba650100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "4845be2ea583654eb8418a946e5a5e47",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    212,
+                    40,
+                    32
+                  ],
+                  "position_hex": "d42820"
+                },
+                {
+                  "position_bytes": [
+                    212,
+                    48,
+                    32
+                  ],
+                  "position_hex": "d43020"
+                }
+              ],
+              "record_hex": "d000f6459a6eba6501000000000000004845be2ea583654eb8418a946e5a5e47d428208300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAEhFvi6lg2VOuEGKlG5aXkfUKCCDAMjIyMjIyMjIAAAA",
+              "record_sha256": "681ca1ae5f0c70bd27ebb513cd920624a105eee89c353ab5cbddec22e5c8a4b3"
+            },
+            {
+              "variant": "along_2",
+              "size_cells": [
+                2,
+                1,
+                1
+              ],
+              "orientation": "Längsachse W (Positionsbyte 34)",
+              "origin_position_bytes": [
+                224,
+                40,
+                16
+              ],
+              "origin_position_hex": "e02810",
+              "orientation_property_byte_35": "0x43",
+              "type_signature_hex": "d000f6459a6eba650100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "4af61fb6434fba49a88e6af4f278ada6",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    224,
+                    40,
+                    16
+                  ],
+                  "position_hex": "e02810"
+                },
+                {
+                  "position_bytes": [
+                    224,
+                    40,
+                    32
+                  ],
+                  "position_hex": "e02820"
+                }
+              ],
+              "record_hex": "d000f6459a6eba6501000000000000004af61fb6434fba49a88e6af4f278ada6e028104300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAEr2H7ZDT7pJqI5q9PJ4rabgKBBDAMjIyMjIyMjIAAAA",
+              "record_sha256": "8e5203a81d31515bac2c7081c734ad2bf3d67fccc13f2c627e3c1b05951981d0"
+            }
+          ]
+        },
+        {
+          "name": "2x2x1",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "orientation_count": 3,
+          "variants": [
+            {
+              "variant": "plane_0_1",
+              "size_cells": [
+                2,
+                2,
+                1
+              ],
+              "orientation": "Fläche U–V (Positionsbytes 32 + 33)",
+              "origin_position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "origin_position_hex": "c82820",
+              "orientation_property_byte_35": "0xBB",
+              "type_signature_hex": "a402a0d04566fe300100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "5ea8a5be7874a949aeddac3c3ac98986",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    200,
+                    40,
+                    32
+                  ],
+                  "position_hex": "c82820"
+                },
+                {
+                  "position_bytes": [
+                    200,
+                    48,
+                    32
+                  ],
+                  "position_hex": "c83020"
+                },
+                {
+                  "position_bytes": [
+                    204,
+                    40,
+                    32
+                  ],
+                  "position_hex": "cc2820"
+                },
+                {
+                  "position_bytes": [
+                    204,
+                    48,
+                    32
+                  ],
+                  "position_hex": "cc3020"
+                }
+              ],
+              "record_hex": "a402a0d04566fe3001000000000000005ea8a5be7874a949aeddac3c3ac98986c82820bb00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "pAKg0EVm/jABAAAAAAAAAF6opb54dKlJrt2sPDrJiYbIKCC7AMjIyMjIyMjIAAAA",
+              "record_sha256": "fce677d9b46a09613370936532dba177bc7089dd2d4be7d2e6efbf06b1a698ee"
+            },
+            {
+              "variant": "plane_0_2",
+              "size_cells": [
+                2,
+                2,
+                1
+              ],
+              "orientation": "Fläche U–W (Positionsbytes 32 + 34)",
+              "origin_position_bytes": [
+                220,
+                40,
+                16
+              ],
+              "origin_position_hex": "dc2810",
+              "orientation_property_byte_35": "0x4B",
+              "type_signature_hex": "a402a0d04566fe300100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "c8fd95226802014a8e25c1d5234ad753",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    220,
+                    40,
+                    16
+                  ],
+                  "position_hex": "dc2810"
+                },
+                {
+                  "position_bytes": [
+                    220,
+                    40,
+                    32
+                  ],
+                  "position_hex": "dc2820"
+                },
+                {
+                  "position_bytes": [
+                    224,
+                    40,
+                    16
+                  ],
+                  "position_hex": "e02810"
+                },
+                {
+                  "position_bytes": [
+                    224,
+                    40,
+                    32
+                  ],
+                  "position_hex": "e02820"
+                }
+              ],
+              "record_hex": "a402a0d04566fe300100000000000000c8fd95226802014a8e25c1d5234ad753dc28104b00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "pAKg0EVm/jABAAAAAAAAAMj9lSJoAgFKjiXB1SNK11PcKBBLAMjIyMjIyMjIAAAA",
+              "record_sha256": "8e1e1611e9717a7fa73b95387d1b737124839e669639d303910a7828aa739b43"
+            },
+            {
+              "variant": "plane_1_2",
+              "size_cells": [
+                2,
+                2,
+                1
+              ],
+              "orientation": "Fläche V–W (Positionsbytes 33 + 34)",
+              "origin_position_bytes": [
+                212,
+                40,
+                16
+              ],
+              "origin_position_hex": "d42810",
+              "orientation_property_byte_35": "0x0B",
+              "type_signature_hex": "a402a0d04566fe300100000000000000",
+              "sample_guid_hex_dotnet_byte_order": "32d62e6089ce30448b8433f8e0a9738e",
+              "covered_1x1_reference_cells": [
+                {
+                  "position_bytes": [
+                    212,
+                    40,
+                    16
+                  ],
+                  "position_hex": "d42810"
+                },
+                {
+                  "position_bytes": [
+                    212,
+                    40,
+                    32
+                  ],
+                  "position_hex": "d42820"
+                },
+                {
+                  "position_bytes": [
+                    212,
+                    48,
+                    16
+                  ],
+                  "position_hex": "d43010"
+                },
+                {
+                  "position_bytes": [
+                    212,
+                    48,
+                    32
+                  ],
+                  "position_hex": "d43020"
+                }
+              ],
+              "record_hex": "a402a0d04566fe30010000000000000032d62e6089ce30448b8433f8e0a9738ed428100b00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "pAKg0EVm/jABAAAAAAAAADLWLmCJzjBEi4Qz+OCpc47UKBALAMjIyMjIyMjIAAAA",
+              "record_sha256": "9cde6f9a2d8e367a29f64243b23747a6bac3b228556f7ed892bc33e71d3c83ae"
+            }
+          ]
+        }
+      ],
+      "world_axis_calibration": {
+        "reference_block": "1x1x1 at position bytes d4 38 30",
+        "storage_to_world": {
+          "U_position_byte_32": {
+            "world_direction": "right",
+            "world_direction_sign": "negative",
+            "cell_step": -4,
+            "evidence": "XYZ save: three 2x1x1 blocks at relative U offsets -2,-4,-6 from the 1x1x1 origin."
+          },
+          "V_position_byte_33": {
+            "world_direction": "up",
+            "world_direction_sign": "positive",
+            "cell_step": 8,
+            "evidence": "XYZ save: four 2x1x1 blocks at relative V offsets +1,+3,+5,+7."
+          },
+          "W_position_byte_34": {
+            "world_direction": "forward",
+            "world_direction_sign": "negative",
+            "cell_step": -16,
+            "evidence": "XYZ save: five 2x1x1 blocks at relative W offsets -2,-4,-6,-8,-10."
+          }
+        },
+        "interpretation": "For world-direction placement, use U negative for right, V positive for up, and W negative for forward.",
+        "orientation_note": "This maps the translational storage axes. It does not by itself prove how pitch/yaw/roll rotations are encoded."
+      },
+      "rotation_calibration": {
+        "evidence_file": "uvw.bp",
+        "user_description": {
+          "forward_line": "Only Roll was adjusted",
+          "up_line": "Only Yaw was adjusted",
+          "right_line": "Only Pitch was adjusted"
+        },
+        "line_to_euler_axis": {
+          "W_forward": "Roll",
+          "V_up": "Yaw",
+          "U_right": "Pitch"
+        },
+        "xyz_reference_codes": {
+          "U_right": [
+            "0xB3",
+            "0xB3",
+            "0xB3"
+          ],
+          "V_up": [
+            "0x3B",
+            "0x3B",
+            "0x3B",
+            "0x3B"
+          ],
+          "W_forward": [
+            "0x23",
+            "0x22",
+            "0x22",
+            "0x22",
+            "0x22"
+          ]
+        },
+        "uvw_rotation_samples": {
+          "U": [
+            {
+              "source_file": "uvw.bp",
+              "record_index": 4,
+              "block_type": "2x1x1",
+              "line_direction": "U",
+              "relative_anchor_in_grid_cells": -2,
+              "orientation_field_bytes_35_36_hex": "7300",
+              "orientation_code_byte_35": "0x73",
+              "position_bytes_hex": "cc3830",
+              "guid_hex_dotnet_byte_order": "f1269f2a1d06894fb285078d4c8402f8",
+              "record_hex": "d000f6459a6eba650100000000000000f1269f2a1d06894fb285078d4c8402f8cc38307300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAPEmnyodBolPsoUHjUyEAvjMODBzAMjIyMjIyMjIAAAA",
+              "record_sha256": "c2ab55f2b301ff1da91e161d82435e8200d24ce4a33c464a9a8200b7b15d92a2",
+              "user_rotated_euler_axis": "Pitch"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 6,
+              "block_type": "2x1x1",
+              "line_direction": "U",
+              "relative_anchor_in_grid_cells": -4,
+              "orientation_field_bytes_35_36_hex": "9300",
+              "orientation_code_byte_35": "0x93",
+              "position_bytes_hex": "c43830",
+              "guid_hex_dotnet_byte_order": "35744c57196dbb47b2f396a7234e0e8c",
+              "record_hex": "d000f6459a6eba65010000000000000035744c57196dbb47b2f396a7234e0e8cc438309300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAADV0TFcZbbtHsvOWpyNODozEODCTAMjIyMjIyMjIAAAA",
+              "record_sha256": "0d3abcf295a650c8dc26b25a18c7f7e103a320370c288a698d4b2c9fb958faf6",
+              "user_rotated_euler_axis": "Pitch"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 7,
+              "block_type": "2x1x1",
+              "line_direction": "U",
+              "relative_anchor_in_grid_cells": -6,
+              "orientation_field_bytes_35_36_hex": "5b00",
+              "orientation_code_byte_35": "0x5B",
+              "position_bytes_hex": "bc3830",
+              "guid_hex_dotnet_byte_order": "08d9e818b3d0be49bc596f6a9b3d7dea",
+              "record_hex": "d000f6459a6eba65010000000000000008d9e818b3d0be49bc596f6a9b3d7deabc38305b00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAAjZ6Biz0L5JvFlvaps9feq8ODBbAMjIyMjIyMjIAAAA",
+              "record_sha256": "1a9d4796edd5359d86b8f81dc949a083b676a19c80efd9628b1bf2313adb7fc2",
+              "user_rotated_euler_axis": "Pitch"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 8,
+              "block_type": "2x1x1",
+              "line_direction": "U",
+              "relative_anchor_in_grid_cells": -8,
+              "orientation_field_bytes_35_36_hex": "bb00",
+              "orientation_code_byte_35": "0xBB",
+              "position_bytes_hex": "b43830",
+              "guid_hex_dotnet_byte_order": "201fee048c8cbd4db4940420159e6a87",
+              "record_hex": "d000f6459a6eba650100000000000000201fee048c8cbd4db4940420159e6a87b43830bb00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAACAf7gSMjL1NtJQEIBWeaoe0ODC7AMjIyMjIyMjIAAAA",
+              "record_sha256": "7ea5391061c2c76db1ebd3c89646a1ddaf83d3c814bb98147d3183fc0babc5f0",
+              "user_rotated_euler_axis": "Pitch"
+            }
+          ],
+          "V": [
+            {
+              "source_file": "uvw.bp",
+              "record_index": 9,
+              "block_type": "2x1x1",
+              "line_direction": "V",
+              "relative_anchor_in_grid_cells": 1,
+              "orientation_field_bytes_35_36_hex": "ab00",
+              "orientation_code_byte_35": "0xAB",
+              "position_bytes_hex": "d44030",
+              "guid_hex_dotnet_byte_order": "ad582e760b07a443aebfcfa2b19e149a",
+              "record_hex": "d000f6459a6eba650100000000000000ad582e760b07a443aebfcfa2b19e149ad44030ab00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAK1YLnYLB6RDrr/PorGeFJrUQDCrAMjIyMjIyMjIAAAA",
+              "record_sha256": "1b59364a371f9ba49954e9003c91e7c2ad4ffc01ce568b63cec8f73baba672d8",
+              "user_rotated_euler_axis": "Yaw"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 10,
+              "block_type": "2x1x1",
+              "line_direction": "V",
+              "relative_anchor_in_grid_cells": 3,
+              "orientation_field_bytes_35_36_hex": "3300",
+              "orientation_code_byte_35": "0x33",
+              "position_bytes_hex": "d45030",
+              "guid_hex_dotnet_byte_order": "eaf611bedb25174d89a7820b11ed58d5",
+              "record_hex": "d000f6459a6eba650100000000000000eaf611bedb25174d89a7820b11ed58d5d450303300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAOr2Eb7bJRdNiaeCCxHtWNXUUDAzAMjIyMjIyMjIAAAA",
+              "record_sha256": "27f934882dbb2c3046dbc01867f056b605fade0a21b0de0186f396e69073c2e9",
+              "user_rotated_euler_axis": "Yaw"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 11,
+              "block_type": "2x1x1",
+              "line_direction": "V",
+              "relative_anchor_in_grid_cells": 5,
+              "orientation_field_bytes_35_36_hex": "8300",
+              "orientation_code_byte_35": "0x83",
+              "position_bytes_hex": "d46030",
+              "guid_hex_dotnet_byte_order": "1489d5650f6cd94a92c6d63159efc85b",
+              "record_hex": "d000f6459a6eba6501000000000000001489d5650f6cd94a92c6d63159efc85bd460308300c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAABSJ1WUPbNlKksbWMVnvyFvUYDCDAMjIyMjIyMjIAAAA",
+              "record_sha256": "7d43aaf7b7fe5bc872d4319470a902c9b30540d7d278648119cd3d36c0a99a85",
+              "user_rotated_euler_axis": "Yaw"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 5,
+              "block_type": "2x1x1",
+              "line_direction": "V",
+              "relative_anchor_in_grid_cells": 7,
+              "orientation_field_bytes_35_36_hex": "1b00",
+              "orientation_code_byte_35": "0x1B",
+              "position_bytes_hex": "d47030",
+              "guid_hex_dotnet_byte_order": "612b17c939410c49a564086ae5b77323",
+              "record_hex": "d000f6459a6eba650100000000000000612b17c939410c49a564086ae5b77323d470301b00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAGErF8k5QQxJpWQIauW3cyPUcDAbAMjIyMjIyMjIAAAA",
+              "record_sha256": "85544f84ebcbab8194b84de9ebbf3f3c1a9a7863d18c5f025cc3f3956dfcd0c4",
+              "user_rotated_euler_axis": "Yaw"
+            }
+          ],
+          "W": [
+            {
+              "source_file": "uvw.bp",
+              "record_index": 12,
+              "block_type": "2x1x1",
+              "line_direction": "W",
+              "relative_anchor_in_grid_cells": -2,
+              "orientation_field_bytes_35_36_hex": "6b00",
+              "orientation_code_byte_35": "0x6B",
+              "position_bytes_hex": "d43810",
+              "guid_hex_dotnet_byte_order": "26b94feb9a0b6e4da9e25da80edec395",
+              "record_hex": "d000f6459a6eba65010000000000000026b94feb9a0b6e4da9e25da80edec395d438106b00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAACa5T+uaC25NqeJdqA7ew5XUOBBrAMjIyMjIyMjIAAAA",
+              "record_sha256": "0527620b0cdd31bde130c843b0a68e5d8ac668bdd9e40ebd3d73c81f77773659",
+              "user_rotated_euler_axis": "Roll"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 2,
+              "block_type": "2x1x1",
+              "line_direction": "W",
+              "relative_anchor_in_grid_cells": -4,
+              "orientation_field_bytes_35_36_hex": "0a00",
+              "orientation_code_byte_35": "0x0A",
+              "position_bytes_hex": "d438f0",
+              "guid_hex_dotnet_byte_order": "85a2086a6ce66d43ab9e1e82f923e870",
+              "record_hex": "d000f6459a6eba65010000000000000085a2086a6ce66d43ab9e1e82f923e870d438f00a00c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAIWiCGps5m1Dq54egvkj6HDUOPAKAMjIyMjIyMjIAAAA",
+              "record_sha256": "7dae06c0ac0356e6b588bb1e32e5cc8af49e170006d2321fbf6ed8a6463bca00",
+              "user_rotated_euler_axis": "Roll"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 3,
+              "block_type": "2x1x1",
+              "line_direction": "W",
+              "relative_anchor_in_grid_cells": -6,
+              "orientation_field_bytes_35_36_hex": "4200",
+              "orientation_code_byte_35": "0x42",
+              "position_bytes_hex": "d438d0",
+              "guid_hex_dotnet_byte_order": "368949f15849da478bf0eff8db7d6db7",
+              "record_hex": "d000f6459a6eba650100000000000000368949f15849da478bf0eff8db7d6db7d438d04200c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAADaJSfFYSdpHi/Dv+Nt9bbfUONBCAMjIyMjIyMjIAAAA",
+              "record_sha256": "19ae13176793025c2ff6a8329aa573f3cc73a2b0ca8cd81a35b1110268b76723",
+              "user_rotated_euler_axis": "Roll"
+            },
+            {
+              "source_file": "uvw.bp",
+              "record_index": 1,
+              "block_type": "2x1x1",
+              "line_direction": "W",
+              "relative_anchor_in_grid_cells": -8,
+              "orientation_field_bytes_35_36_hex": "2200",
+              "orientation_code_byte_35": "0x22",
+              "position_bytes_hex": "d438b0",
+              "guid_hex_dotnet_byte_order": "947204e1a4758c499564618470b6af0e",
+              "record_hex": "d000f6459a6eba650100000000000000947204e1a4758c499564618470b6af0ed438b02200c8c8c8c8c8c8c8c8000000",
+              "record_base64": "0AD2RZpuumUBAAAAAAAAAJRyBOGkdYxJlWRhhHC2rw7UOLAiAMjIyMjIyMjIAAAA",
+              "record_sha256": "dab9ae517b0b412f7800b9212ec5c55a4929d87c9e3705079bc7e6f02b562e44",
+              "user_rotated_euler_axis": "Roll"
+            }
+          ]
+        },
+        "limitations": [
+          "Exact degrees per UVW sample were not supplied, so byte-to-degree lookup is not yet solved.",
+          "The one-byte orientation code at record byte 35 changes across rotations; it should be retained as an opaque code, not arithmetically edited.",
+          "The ARGONAUT 90-degree roll observation may be compensated at layout level, but do not modify orientation bytes by guesswork."
+        ]
+      },
+      "source_files": [
+        {
+          "file": "xyz.bp",
+          "size_bytes": 5668,
+          "sha256": "a01733931b2f9919aeb141768249ffee89c27e75e6e5a2e3c7c538967fda9bbc",
+          "record_count": 13,
+          "description": "1x1x1 reference plus 3 right, 4 up, and 5 forward 2x1x1 blocks."
+        },
+        {
+          "file": "uvw.bp",
+          "size_bytes": 5668,
+          "sha256": "a7e9a6d9220f73cffa206557fdab98cd0c3761fdc93caae9b02f880a145476e0",
+          "record_count": 13,
+          "description": "1x1x1 reference plus four 2x1x1 blocks along each direction, with Roll/Yaw/Pitch samples as described by user."
+        }
+      ]
+    },
+    "new_calibration": {
+      "title": "2x2x1 UVW successive-rotation test",
+      "source_files": [
+        {
+          "file": "2x2x1 blöcke uvw test.bp",
+          "size_bytes": 5668,
+          "sha256": "702b3b1fd87726e6e9e530b5e89e7242f709f2ba513e85480687fd168b7fa3b3",
+          "record_count": 13,
+          "role": "One 1x1x1 origin plus twelve 2x2x1 blocks with successive rotations."
+        },
+        {
+          "file": "2x2x1 blöcke uvw test referenz.bp",
+          "size_bytes": 7396,
+          "sha256": "bef413d0cbde15a96b1e3bd3cd5666c657933647e5cdf60313c561ce64955357",
+          "record_count": 49,
+          "role": "Same occupied volume represented using 1x1x1 blocks."
+        }
+      ],
+      "volume_validation": {
+        "large_block_count": 12,
+        "volume_per_large_block_in_unit_cells": 4,
+        "covered_unit_cells_total": 48,
+        "reference_unit_cells_excluding_origin": 48,
+        "exact_match": true,
+        "overlap_count": 0,
+        "uncovered_reference_cells": 0,
+        "central_1x1x1_position_hex": "d43830"
+      },
+      "rotation_sequences": {
+        "forward_yaw_right": {
+          "user_description": "Four 2x2x1 blocks in the forward row; each successive block is turned 90 degrees to the right around Yaw.",
+          "record_indices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation_codes_byte_35": [
+            "0x5B",
+            "0x4A",
+            "0x52",
+            "0x42"
+          ]
+        },
+        "right_roll_clockwise": {
+          "user_description": "Four 2x2x1 blocks in the right row; each successive block is turned 90 degrees clockwise around Roll.",
+          "record_indices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "orientation_codes_byte_35": [
+            "0x43",
+            "0x23",
+            "0x6B",
+            "0x0B"
+          ]
+        },
+        "left_pitch_down": {
+          "user_description": "Four 2x2x1 blocks in the left row; each successive block is pitched 90 degrees downward.",
+          "record_indices": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "orientation_codes_byte_35": [
+            "0x73",
+            "0x93",
+            "0x5B",
+            "0xBB"
+          ]
+        },
+        "absolute_angle_caveat": "Each next block differs by a user-reported 90-degree increment. The absolute starting angle of sequence item 1 was not specified and is left unset rather than guessed."
+      },
+      "all_12_raw_orientation_templates": [
+        {
+          "sample_id": "forward_1",
+          "source_record_index": 1,
+          "line_direction_from_user": "forward",
+          "rotation_axis_from_user": "Yaw",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 1,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x5B",
+          "orientation_field_bytes_35_36_hex": "5b00",
+          "block_position_bytes": [
+            208,
+            56,
+            0
+          ],
+          "block_position_hex": "d03800",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                208,
+                56,
+                0
+              ],
+              "position_hex": "d03800"
+            },
+            {
+              "position_bytes": [
+                208,
+                56,
+                16
+              ],
+              "position_hex": "d03810"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                0
+              ],
+              "position_hex": "d43800"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                16
+              ],
+              "position_hex": "d43810"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000004798d8a95535fe4f811a9bea3c705c19d038005b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAEeY2KlVNf5PgRqb6jxwXBnQOABbAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "4798d8a95535fe4f811a9bea3c705c19",
+          "record_sha256": "a749e329ee19d920a0af7f66478e691137bba217f8cf2eb8bd842aa540034a60"
+        },
+        {
+          "sample_id": "forward_2",
+          "source_record_index": 2,
+          "line_direction_from_user": "forward",
+          "rotation_axis_from_user": "Yaw",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 2,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x4A",
+          "orientation_field_bytes_35_36_hex": "4a00",
+          "block_position_bytes": [
+            208,
+            56,
+            192
+          ],
+          "block_position_hex": "d038c0",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                208,
+                56,
+                192
+              ],
+              "position_hex": "d038c0"
+            },
+            {
+              "position_bytes": [
+                208,
+                56,
+                208
+              ],
+              "position_hex": "d038d0"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                192
+              ],
+              "position_hex": "d438c0"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                208
+              ],
+              "position_hex": "d438d0"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000001d44e55a1efd46488d4165f0390f9310d038c04a00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAB1E5Voe/UZIjUFl8DkPkxDQOMBKAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "1d44e55a1efd46488d4165f0390f9310",
+          "record_sha256": "f4de0f2f737a2083135b9a0db21204ceb6a619e9b93505046a4d86a83873d6f6"
+        },
+        {
+          "sample_id": "forward_3",
+          "source_record_index": 3,
+          "line_direction_from_user": "forward",
+          "rotation_axis_from_user": "Yaw",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 3,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x52",
+          "orientation_field_bytes_35_36_hex": "5200",
+          "block_position_bytes": [
+            208,
+            56,
+            128
+          ],
+          "block_position_hex": "d03880",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                208,
+                56,
+                128
+              ],
+              "position_hex": "d03880"
+            },
+            {
+              "position_bytes": [
+                208,
+                56,
+                144
+              ],
+              "position_hex": "d03890"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                128
+              ],
+              "position_hex": "d43880"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                144
+              ],
+              "position_hex": "d43890"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000007dbdbfb5501de945bf762508457c1a3dd038805200c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAH29v7VQHelFv3YlCEV8Gj3QOIBSAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "7dbdbfb5501de945bf762508457c1a3d",
+          "record_sha256": "d128fa3acf189ed2a821189c2ec3869d594790dba33709d9f161dce509dc757a"
+        },
+        {
+          "sample_id": "forward_4",
+          "source_record_index": 4,
+          "line_direction_from_user": "forward",
+          "rotation_axis_from_user": "Yaw",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 4,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x42",
+          "orientation_field_bytes_35_36_hex": "4200",
+          "block_position_bytes": [
+            208,
+            56,
+            64
+          ],
+          "block_position_hex": "d03840",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                208,
+                56,
+                64
+              ],
+              "position_hex": "d03840"
+            },
+            {
+              "position_bytes": [
+                208,
+                56,
+                80
+              ],
+              "position_hex": "d03850"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                64
+              ],
+              "position_hex": "d43840"
+            },
+            {
+              "position_bytes": [
+                212,
+                56,
+                80
+              ],
+              "position_hex": "d43850"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000007948e0fb1c0b144b98d3ef3ebf27d265d038404200c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAHlI4PscCxRLmNPvPr8n0mXQOEBCAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "7948e0fb1c0b144b98d3ef3ebf27d265",
+          "record_sha256": "3476c8b9e1fe92dfb312a7eb7bfbd1d5970958525f83b98a742bcf5ca182eaf1"
+        },
+        {
+          "sample_id": "right_1",
+          "source_record_index": 5,
+          "line_direction_from_user": "right",
+          "rotation_axis_from_user": "Roll",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 1,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x43",
+          "orientation_field_bytes_35_36_hex": "4300",
+          "block_position_bytes": [
+            196,
+            56,
+            32
+          ],
+          "block_position_hex": "c43820",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                196,
+                56,
+                32
+              ],
+              "position_hex": "c43820"
+            },
+            {
+              "position_bytes": [
+                196,
+                56,
+                48
+              ],
+              "position_hex": "c43830"
+            },
+            {
+              "position_bytes": [
+                200,
+                56,
+                32
+              ],
+              "position_hex": "c83820"
+            },
+            {
+              "position_bytes": [
+                200,
+                56,
+                48
+              ],
+              "position_hex": "c83830"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000001e07b695c2593a43abeacd7bda76bb0cc438204300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAB4HtpXCWTpDq+rNe9p2uwzEOCBDAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "1e07b695c2593a43abeacd7bda76bb0c",
+          "record_sha256": "8b6c4720355272dd0816571f4dc567abd3e178a67b99c63d3afb0c209f8b5a9c"
+        },
+        {
+          "sample_id": "right_2",
+          "source_record_index": 6,
+          "line_direction_from_user": "right",
+          "rotation_axis_from_user": "Roll",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 2,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x23",
+          "orientation_field_bytes_35_36_hex": "2300",
+          "block_position_bytes": [
+            184,
+            56,
+            32
+          ],
+          "block_position_hex": "b83820",
+          "footprint_plane_storage_axes": [
+            "V",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "up",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                184,
+                56,
+                32
+              ],
+              "position_hex": "b83820"
+            },
+            {
+              "position_bytes": [
+                184,
+                56,
+                48
+              ],
+              "position_hex": "b83830"
+            },
+            {
+              "position_bytes": [
+                184,
+                64,
+                32
+              ],
+              "position_hex": "b84020"
+            },
+            {
+              "position_bytes": [
+                184,
+                64,
+                48
+              ],
+              "position_hex": "b84030"
+            }
+          ],
+          "record_hex": "a402a0d04566fe30010000000000000034d00baa3d2ba0439e9d719faa7a48b1b838202300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAADTQC6o9K6BDnp1xn6p6SLG4OCAjAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "34d00baa3d2ba0439e9d719faa7a48b1",
+          "record_sha256": "6ac7bff586c96e5b5170de0d5502c6725597e06f0dbae9d79d78ff2a9b70e943"
+        },
+        {
+          "sample_id": "right_3",
+          "source_record_index": 7,
+          "line_direction_from_user": "right",
+          "rotation_axis_from_user": "Roll",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 3,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x6B",
+          "orientation_field_bytes_35_36_hex": "6b00",
+          "block_position_bytes": [
+            168,
+            56,
+            32
+          ],
+          "block_position_hex": "a83820",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                168,
+                56,
+                32
+              ],
+              "position_hex": "a83820"
+            },
+            {
+              "position_bytes": [
+                168,
+                56,
+                48
+              ],
+              "position_hex": "a83830"
+            },
+            {
+              "position_bytes": [
+                172,
+                56,
+                32
+              ],
+              "position_hex": "ac3820"
+            },
+            {
+              "position_bytes": [
+                172,
+                56,
+                48
+              ],
+              "position_hex": "ac3830"
+            }
+          ],
+          "record_hex": "a402a0d04566fe30010000000000000026f76a71fd3ba643b189e045a73b9fb5a838206b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAACb3anH9O6ZDsYngRac7n7WoOCBrAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "26f76a71fd3ba643b189e045a73b9fb5",
+          "record_sha256": "3fea4f5f7990272d10c9db8a4f09d683868455ef09c7c6a2188627634f8a8e4f"
+        },
+        {
+          "sample_id": "right_4",
+          "source_record_index": 8,
+          "line_direction_from_user": "right",
+          "rotation_axis_from_user": "Roll",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 4,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x0B",
+          "orientation_field_bytes_35_36_hex": "0b00",
+          "block_position_bytes": [
+            156,
+            56,
+            32
+          ],
+          "block_position_hex": "9c3820",
+          "footprint_plane_storage_axes": [
+            "V",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "up",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                156,
+                56,
+                32
+              ],
+              "position_hex": "9c3820"
+            },
+            {
+              "position_bytes": [
+                156,
+                56,
+                48
+              ],
+              "position_hex": "9c3830"
+            },
+            {
+              "position_bytes": [
+                156,
+                64,
+                32
+              ],
+              "position_hex": "9c4020"
+            },
+            {
+              "position_bytes": [
+                156,
+                64,
+                48
+              ],
+              "position_hex": "9c4030"
+            }
+          ],
+          "record_hex": "a402a0d04566fe300100000000000000e86cd1cc7fed3141a9c53f4bd47b0cf99c38200b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAOhs0cx/7TFBqcU/S9R7DPmcOCALAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "e86cd1cc7fed3141a9c53f4bd47b0cf9",
+          "record_sha256": "c98622c85f15f43875f6706cc95fc654a2399eda9a817a7927b032bdf4ef7fd1"
+        },
+        {
+          "sample_id": "left_1",
+          "source_record_index": 9,
+          "line_direction_from_user": "left",
+          "rotation_axis_from_user": "Pitch",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 1,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x73",
+          "orientation_field_bytes_35_36_hex": "7300",
+          "block_position_bytes": [
+            220,
+            56,
+            32
+          ],
+          "block_position_hex": "dc3820",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                220,
+                56,
+                32
+              ],
+              "position_hex": "dc3820"
+            },
+            {
+              "position_bytes": [
+                220,
+                56,
+                48
+              ],
+              "position_hex": "dc3830"
+            },
+            {
+              "position_bytes": [
+                224,
+                56,
+                32
+              ],
+              "position_hex": "e03820"
+            },
+            {
+              "position_bytes": [
+                224,
+                56,
+                48
+              ],
+              "position_hex": "e03830"
+            }
+          ],
+          "record_hex": "a402a0d04566fe300100000000000000342c2fdc619ec441857cd5e2630e0132dc38207300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAADQsL9xhnsRBhXzV4mMOATLcOCBzAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "342c2fdc619ec441857cd5e2630e0132",
+          "record_sha256": "445617c174ba09012ef988861da44719609cadd1cd1d398e4283de7b4b5e37c7"
+        },
+        {
+          "sample_id": "left_2",
+          "source_record_index": 10,
+          "line_direction_from_user": "left",
+          "rotation_axis_from_user": "Pitch",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 2,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x93",
+          "orientation_field_bytes_35_36_hex": "9300",
+          "block_position_bytes": [
+            232,
+            56,
+            48
+          ],
+          "block_position_hex": "e83830",
+          "footprint_plane_storage_axes": [
+            "U",
+            "V"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "up"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                232,
+                56,
+                48
+              ],
+              "position_hex": "e83830"
+            },
+            {
+              "position_bytes": [
+                232,
+                64,
+                48
+              ],
+              "position_hex": "e84030"
+            },
+            {
+              "position_bytes": [
+                236,
+                56,
+                48
+              ],
+              "position_hex": "ec3830"
+            },
+            {
+              "position_bytes": [
+                236,
+                64,
+                48
+              ],
+              "position_hex": "ec4030"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000005da9d6d84f694a4896c8064e3ec6e8b0e838309300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAF2p1thPaUpIlsgGTj7G6LDoODCTAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "5da9d6d84f694a4896c8064e3ec6e8b0",
+          "record_sha256": "0a958f04377260e6989c486c63f18a2cdcd8a53cbf3ddb5bf030a5ec45791eaa"
+        },
+        {
+          "sample_id": "left_3",
+          "source_record_index": 11,
+          "line_direction_from_user": "left",
+          "rotation_axis_from_user": "Pitch",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 3,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0x5B",
+          "orientation_field_bytes_35_36_hex": "5b00",
+          "block_position_bytes": [
+            244,
+            56,
+            32
+          ],
+          "block_position_hex": "f43820",
+          "footprint_plane_storage_axes": [
+            "U",
+            "W"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "forward"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                244,
+                56,
+                32
+              ],
+              "position_hex": "f43820"
+            },
+            {
+              "position_bytes": [
+                244,
+                56,
+                48
+              ],
+              "position_hex": "f43830"
+            },
+            {
+              "position_bytes": [
+                248,
+                56,
+                32
+              ],
+              "position_hex": "f83820"
+            },
+            {
+              "position_bytes": [
+                248,
+                56,
+                48
+              ],
+              "position_hex": "f83830"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000006e4c68a21cce5345a5f93b5cec77f1f5f438205b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAG5MaKIczlNFpfk7XOx38fX0OCBbAMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "6e4c68a21cce5345a5f93b5cec77f1f5",
+          "record_sha256": "baf98e27dca77462824599c06000646cf2e5431851cc0a02db9a55297accd6ad"
+        },
+        {
+          "sample_id": "left_4",
+          "source_record_index": 12,
+          "line_direction_from_user": "left",
+          "rotation_axis_from_user": "Pitch",
+          "rotation_increment_reported_degrees": 90,
+          "rotation_sequence_number": 4,
+          "rotation_sequence_start_angle": null,
+          "rotation_sequence_note": "The user reported successive 90-degree increments. The absolute angle of sequence item 1 (0 or 90 degrees) has not been independently established.",
+          "orientation_code_byte_35": "0xBB",
+          "orientation_field_bytes_35_36_hex": "bb00",
+          "block_position_bytes": [
+            0,
+            57,
+            32
+          ],
+          "block_position_hex": "003920",
+          "footprint_plane_storage_axes": [
+            "U",
+            "V"
+          ],
+          "footprint_plane_axis_names": [
+            "right",
+            "up"
+          ],
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                0,
+                57,
+                32
+              ],
+              "position_hex": "003920"
+            },
+            {
+              "position_bytes": [
+                0,
+                65,
+                32
+              ],
+              "position_hex": "004120"
+            },
+            {
+              "position_bytes": [
+                4,
+                57,
+                32
+              ],
+              "position_hex": "043920"
+            },
+            {
+              "position_bytes": [
+                4,
+                65,
+                32
+              ],
+              "position_hex": "044120"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000002579b88cf3497c4dabddf41163932151003920bb00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAACV5uIzzSXxNq930EWOTIVEAOSC7AMjIyMjIyMjIAAAA",
+          "sample_guid_hex_dotnet_byte_order": "2579b88cf3497c4dabddf41163932151",
+          "record_sha256": "ce5e66bc12d43cd3b249e74b6243dfd92377da85a9fb1ccfde01cba205dbc0e7"
+        }
+      ],
+      "practical_rule": "For new 2x2x1 placements, select a complete record template from the matching rotation-axis sequence; assign a fresh GUID; set only the position bytes 32..34. Do not edit byte 35 arithmetically."
+    }
+  },
+  "single_axis_rotation_calibration": {
+    "reference_save": "ROT_00.bp",
+    "block_type": "2x2x1",
+    "block_type_signature_hex": "a402a0d04566fe300100000000000000",
+    "reference_position_bytes_32_34_hex": "c82870",
+    "reference_guid_hex_dotnet_byte_order": "fafce763551f2e44a68266eae0b2b046",
+    "record_length_bytes": 48,
+    "common_header_length_bytes": 5044,
+    "common_header_sha256": "3c04eebac08d4c5296d6fb564cf0035d95983182e771d18cd5113202301dc352",
+    "axis_samples": {
+      "Roll": {
+        "direction": "clockwise",
+        "angle_names": [
+          "0",
+          "90",
+          "180",
+          "270",
+          "360"
+        ],
+        "save_names": [
+          "ROT_00",
+          "ROLL_90",
+          "ROLL_180",
+          "ROLL_270",
+          "ROLL_360"
+        ],
+        "codes": [
+          "BB",
+          "A3",
+          "B3",
+          "AB",
+          "BB"
+        ],
+        "samples": [
+          {
+            "angle_degrees": 0,
+            "save_name": "ROT_00",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          },
+          {
+            "angle_degrees": 90,
+            "save_name": "ROLL_90",
+            "orientation_byte_35": "0xA3",
+            "position_bytes_32_34_hex": "c82070",
+            "record_changed_offsets_vs_ROT_00": [
+              33,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82070a300c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIIHCjAMjIyMjIyMjIAAAA",
+            "record_sha256": "58eb5b6d7755bc82ff329ab6f9fe2d75b189b0a60068009e6c86487d92650882",
+            "byte_changes_vs_ROT_00": {
+              "33": {
+                "base": "28",
+                "sample": "20"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "A3"
+              }
+            }
+          },
+          {
+            "angle_degrees": 180,
+            "save_name": "ROLL_180",
+            "orientation_byte_35": "0xB3",
+            "position_bytes_32_34_hex": "cc2070",
+            "record_changed_offsets_vs_ROT_00": [
+              32,
+              33,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046cc2070b300c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbMIHCzAMjIyMjIyMjIAAAA",
+            "record_sha256": "f596699855adeb26deed29e547a3cd004a67cf3fe246cd598663b7d5717bed6c",
+            "byte_changes_vs_ROT_00": {
+              "32": {
+                "base": "C8",
+                "sample": "CC"
+              },
+              "33": {
+                "base": "28",
+                "sample": "20"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "B3"
+              }
+            }
+          },
+          {
+            "angle_degrees": 270,
+            "save_name": "ROLL_270",
+            "orientation_byte_35": "0xAB",
+            "position_bytes_32_34_hex": "cc2870",
+            "record_changed_offsets_vs_ROT_00": [
+              32,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046cc2870ab00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbMKHCrAMjIyMjIyMjIAAAA",
+            "record_sha256": "0c26aec4bfd525a78a5754e1d736c9178afe81c5b451c590f9d8849dea411099",
+            "byte_changes_vs_ROT_00": {
+              "32": {
+                "base": "C8",
+                "sample": "CC"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "AB"
+              }
+            }
+          },
+          {
+            "angle_degrees": 360,
+            "save_name": "ROLL_360",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          }
+        ]
+      },
+      "Pitch": {
+        "direction": "forward",
+        "angle_names": [
+          "0",
+          "90",
+          "180",
+          "270",
+          "360"
+        ],
+        "save_names": [
+          "ROT_00",
+          "PITCH_90",
+          "PITCH_180",
+          "PITCH_270",
+          "PITCH_360"
+        ],
+        "codes": [
+          "BB",
+          "5B",
+          "93",
+          "73",
+          "BB"
+        ],
+        "samples": [
+          {
+            "angle_degrees": 0,
+            "save_name": "ROT_00",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          },
+          {
+            "angle_degrees": 90,
+            "save_name": "PITCH_90",
+            "orientation_byte_35": "0x5B",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c828705b00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHBbAMjIyMjIyMjIAAAA",
+            "record_sha256": "e4d67d29962c426ea2fbff453c859254b5af40507287c6fe6c2a4c57751f5a4c",
+            "byte_changes_vs_ROT_00": {
+              "35": {
+                "base": "BB",
+                "sample": "5B"
+              }
+            }
+          },
+          {
+            "angle_degrees": 180,
+            "save_name": "PITCH_180",
+            "orientation_byte_35": "0x93",
+            "position_bytes_32_34_hex": "c82070",
+            "record_changed_offsets_vs_ROT_00": [
+              33,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c820709300c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIIHCTAMjIyMjIyMjIAAAA",
+            "record_sha256": "c304c40ed0c25a15fb5afc51ffa881120178212b79159abf60994c6c28159aa1",
+            "byte_changes_vs_ROT_00": {
+              "33": {
+                "base": "28",
+                "sample": "20"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "93"
+              }
+            }
+          },
+          {
+            "angle_degrees": 270,
+            "save_name": "PITCH_270",
+            "orientation_byte_35": "0x73",
+            "position_bytes_32_34_hex": "c82860",
+            "record_changed_offsets_vs_ROT_00": [
+              34,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c828607300c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKGBzAMjIyMjIyMjIAAAA",
+            "record_sha256": "d8762c21d44e2396180f31867ed8edc6bc90aa468273e648c2bff46d79ea550e",
+            "byte_changes_vs_ROT_00": {
+              "34": {
+                "base": "70",
+                "sample": "60"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "73"
+              }
+            }
+          },
+          {
+            "angle_degrees": 360,
+            "save_name": "PITCH_360",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          }
+        ]
+      },
+      "Yaw": {
+        "direction": "right",
+        "angle_names": [
+          "0",
+          "90",
+          "180",
+          "270",
+          "360"
+        ],
+        "save_names": [
+          "ROT_00",
+          "YAW_90",
+          "YAW_180",
+          "YAW_270",
+          "YAW_360"
+        ],
+        "codes": [
+          "BB",
+          "2B",
+          "9B",
+          "0B",
+          "BB"
+        ],
+        "samples": [
+          {
+            "angle_degrees": 0,
+            "save_name": "ROT_00",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          },
+          {
+            "angle_degrees": 90,
+            "save_name": "YAW_90",
+            "orientation_byte_35": "0x2B",
+            "position_bytes_32_34_hex": "cc2870",
+            "record_changed_offsets_vs_ROT_00": [
+              32,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046cc28702b00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbMKHArAMjIyMjIyMjIAAAA",
+            "record_sha256": "6fa7d107570ca5aae3f514d63ca97eec8b2d9c37ebd8dad3fdf2b0c7d4524687",
+            "byte_changes_vs_ROT_00": {
+              "32": {
+                "base": "C8",
+                "sample": "CC"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "2B"
+              }
+            }
+          },
+          {
+            "angle_degrees": 180,
+            "save_name": "YAW_180",
+            "orientation_byte_35": "0x9B",
+            "position_bytes_32_34_hex": "cc2870",
+            "record_changed_offsets_vs_ROT_00": [
+              32,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046cc28709b00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbMKHCbAMjIyMjIyMjIAAAA",
+            "record_sha256": "0a9c5822b487d5b64a917c110652f0cad61a0795518bb71cdffbca5b34a0dcb0",
+            "byte_changes_vs_ROT_00": {
+              "32": {
+                "base": "C8",
+                "sample": "CC"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "9B"
+              }
+            }
+          },
+          {
+            "angle_degrees": 270,
+            "save_name": "YAW_270",
+            "orientation_byte_35": "0x0B",
+            "position_bytes_32_34_hex": "cc2860",
+            "record_changed_offsets_vs_ROT_00": [
+              32,
+              34,
+              35
+            ],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046cc28600b00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbMKGALAMjIyMjIyMjIAAAA",
+            "record_sha256": "f7830db8e6e12e0d4b22bc947e7c23641fec225f24f53574a091d282bfaa9d37",
+            "byte_changes_vs_ROT_00": {
+              "32": {
+                "base": "C8",
+                "sample": "CC"
+              },
+              "34": {
+                "base": "70",
+                "sample": "60"
+              },
+              "35": {
+                "base": "BB",
+                "sample": "0B"
+              }
+            }
+          },
+          {
+            "angle_degrees": 360,
+            "save_name": "YAW_360",
+            "orientation_byte_35": "0xBB",
+            "position_bytes_32_34_hex": "c82870",
+            "record_changed_offsets_vs_ROT_00": [],
+            "record_hex": "a402a0d04566fe300100000000000000fafce763551f2e44a68266eae0b2b046c82870bb00c8c8c8c8c8c8c8c8000000",
+            "record_base64": "pAKg0EVm/jABAAAAAAAAAPr852NVHy5EpoJm6uCysEbIKHC7AMjIyMjIyMjIAAAA",
+            "record_sha256": "ab79d065ce334f9fd5359e1f4506404782b836cde54d13ba7448dc26ff0ded07",
+            "byte_changes_vs_ROT_00": {}
+          }
+        ]
+      }
+    },
+    "360_degree_roundtrip_verification": {
+      "Roll": {
+        "360_equals_ROT_00_full_record": true,
+        "360_equals_ROT_00_full_file": true,
+        "file_sha256_matches_ROT_00": true
+      },
+      "Pitch": {
+        "360_equals_ROT_00_full_record": true,
+        "360_equals_ROT_00_full_file": true,
+        "file_sha256_matches_ROT_00": true
+      },
+      "Yaw": {
+        "360_equals_ROT_00_full_record": true,
+        "360_equals_ROT_00_full_file": true,
+        "file_sha256_matches_ROT_00": true
+      }
+    },
+    "important_observations": [
+      "All 13 saves have byte-identical 5,044-byte headers.",
+      "All 13 saves contain the same 2x2x1 block type and the same GUID.",
+      "The 360-degree record for Roll, Pitch, and Yaw is byte-for-byte identical to ROT_00.",
+      "A rotation may alter position bytes 32..34 as well as orientation byte 35. For actual block placement, preserve the complete record sample rather than copying byte 35 alone.",
+      "The position shift is consistent with the block's stored anchor corner changing as its footprint rotates."
+    ],
+    "rotation_sign_convention_from_user": {
+      "Roll": "clockwise",
+      "Pitch": "forward",
+      "Yaw": "right"
+    },
+    "usage_rule": "Use the full 48-byte record corresponding to the desired axis and angle as the orientation template. Assign a fresh unique GUID for each new instance. Position bytes may then be set only after accounting for the rotated footprint and desired anchor cell."
+  },
+  "rotation_lookup_table": {
+    "Roll": {
+      "0": "0xBB",
+      "90": "0xA3",
+      "180": "0xB3",
+      "270": "0xAB",
+      "360": "0xBB"
+    },
+    "Pitch": {
+      "0": "0xBB",
+      "90": "0x5B",
+      "180": "0x93",
+      "270": "0x73",
+      "360": "0xBB"
+    },
+    "Yaw": {
+      "0": "0xBB",
+      "90": "0x2B",
+      "180": "0x9B",
+      "270": "0x0B",
+      "360": "0xBB"
+    }
+  },
+  "source_files": [
+    {
+      "file": "ROT_00.bp",
+      "size_bytes": 5092,
+      "sha256": "93eddf293e4407e63210a93aa361ec846bc9329c21d542abf738ac1cfaadc736",
+      "role": "ROT_00"
+    },
+    {
+      "file": "ROLL_90.bp",
+      "size_bytes": 5092,
+      "sha256": "65945a49f7b42173dae25a31ad0db02c5f37d486e1603ef490b0df435197ff93",
+      "role": "ROLL_90"
+    },
+    {
+      "file": "ROLL_180.bp",
+      "size_bytes": 5092,
+      "sha256": "0535dffdf6329312d5b7362310380b04d1967a728b0928b93349731c9c5d5744",
+      "role": "ROLL_180"
+    },
+    {
+      "file": "ROLL_270.bp",
+      "size_bytes": 5092,
+      "sha256": "759e7c71f3b195c86b7d686fcba71e865738982e77d05217c7ce6c2244cbc0fa",
+      "role": "ROLL_270"
+    },
+    {
+      "file": "ROLL_360.bp",
+      "size_bytes": 5092,
+      "sha256": "93eddf293e4407e63210a93aa361ec846bc9329c21d542abf738ac1cfaadc736",
+      "role": "ROLL_360"
+    },
+    {
+      "file": "PITCH_90.bp",
+      "size_bytes": 5092,
+      "sha256": "164c32f978e8f14825e04cd140c19d2522a9728bac3511596829c05670d369f4",
+      "role": "PITCH_90"
+    },
+    {
+      "file": "PITCH_180.bp",
+      "size_bytes": 5092,
+      "sha256": "b22e8409056785f8645db20e01d22b683a59e079ecb851c3c6bf3820d93edfa9",
+      "role": "PITCH_180"
+    },
+    {
+      "file": "PITCH_270.bp",
+      "size_bytes": 5092,
+      "sha256": "506030bbd2617820b3b9bfd964ba619443df46e8ee3603a8abc0bcc55630e63c",
+      "role": "PITCH_270"
+    },
+    {
+      "file": "PITCH_360.bp",
+      "size_bytes": 5092,
+      "sha256": "93eddf293e4407e63210a93aa361ec846bc9329c21d542abf738ac1cfaadc736",
+      "role": "PITCH_360"
+    },
+    {
+      "file": "YAW_90.bp",
+      "size_bytes": 5092,
+      "sha256": "b3f8729cae80040cf5ec97a4630221b412516779762090e4e27dedecd1a0d934",
+      "role": "YAW_90"
+    },
+    {
+      "file": "YAW_180.bp",
+      "size_bytes": 5092,
+      "sha256": "06a9b2e8f36d671068eaa2465f1dfb8d69c917387b05a41eeb17dac758e9c10b",
+      "role": "YAW_180"
+    },
+    {
+      "file": "YAW_270.bp",
+      "size_bytes": 5092,
+      "sha256": "8e9edf757ad0f3636cae16283cf6b40f960620e592aad08851113ef8d623f160",
+      "role": "YAW_270"
+    },
+    {
+      "file": "YAW_360.bp",
+      "size_bytes": 5092,
+      "sha256": "93eddf293e4407e63210a93aa361ec846bc9329c21d542abf738ac1cfaadc736",
+      "role": "YAW_360"
+    }
+  ]
+}

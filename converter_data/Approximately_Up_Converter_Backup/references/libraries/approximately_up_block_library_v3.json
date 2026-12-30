@@ -1,0 +1,636 @@
+{
+  "library_name": "Approximately Up – verified block library",
+  "library_version": 3,
+  "game_version": "1.0.327",
+  "supersedes": "approximately_up_block_library_v2.json",
+  "binary_format": {
+    "header_length_bytes": 5044,
+    "record_length_bytes": 48,
+    "record_fields": {
+      "type_signature": [
+        0,
+        16
+      ],
+      "guid": [
+        16,
+        32
+      ],
+      "position": [
+        32,
+        35
+      ],
+      "orientation_and_properties": [
+        35,
+        48
+      ]
+    },
+    "position_byte_steps_per_1x1_cell": {
+      "U_byte_32": 4,
+      "V_byte_33": 8,
+      "W_byte_34": 16
+    },
+    "template_use": [
+      "Copy the complete 48-byte record.",
+      "Assign every instance a fresh unique GUID using .NET Guid byte order.",
+      "Set bytes 32..34 to the desired anchor position.",
+      "Preserve bytes 0..31 and 35..47 from the selected template unless separately verified."
+    ],
+    "anchor_rule": "For the tested larger blocks, the serialized position is the lower/starting corner of the footprint. The other occupied 1x1 cell positions are obtained by adding the verified byte step(s) along the footprint axes."
+  },
+  "block_types": [
+    {
+      "name": "1x1x1",
+      "size_cells": [
+        1,
+        1,
+        1
+      ],
+      "type_signature_hex": "23372f57ef7420480100000000000000",
+      "reference_template": {
+        "record_hex": "23372f57ef7420480100000000000000e1946734b856a3449bf1f7562c13fc41dc20108300c8c8c8c8c8c8c8c8000000",
+        "record_base64": "IzcvV+90IEgBAAAAAAAAAOGUZzS4VqNEm/H3ViwT/EHcIBCDAMjIyMjIyMjIAAAA",
+        "sample_guid_hex_dotnet_byte_order": "e1946734b856a3449bf1f7562c13fc41",
+        "sample_position_bytes": [
+          220,
+          32,
+          16
+        ],
+        "record_sha256": "94401de02b6c4c68045cbcb17f7862eaf446b0881a09d3b090b387c2f0dca32b"
+      },
+      "verified_orientation_count": 1
+    },
+    {
+      "name": "2x1x1",
+      "size_cells": [
+        2,
+        1,
+        1
+      ],
+      "type_signature_hex": "d000f6459a6eba650100000000000000",
+      "orientation_count": 3,
+      "variants": [
+        {
+          "variant": "along_0",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse U (Positionsbyte 32)",
+          "origin_position_bytes": [
+            200,
+            40,
+            32
+          ],
+          "origin_position_hex": "c82820",
+          "orientation_property_byte_35": "0x53",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "a73fed1643284f48af1440d34d02e72d",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "position_hex": "c82820"
+            },
+            {
+              "position_bytes": [
+                204,
+                40,
+                32
+              ],
+              "position_hex": "cc2820"
+            }
+          ],
+          "record_hex": "d000f6459a6eba650100000000000000a73fed1643284f48af1440d34d02e72dc828205300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAKc/7RZDKE9IrxRA000C5y3IKCBTAMjIyMjIyMjIAAAA",
+          "record_sha256": "2a2c79c1896ca8dab66131b0a00e4678f4475445960c03b91cf6556cf9741d47"
+        },
+        {
+          "variant": "along_1",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse V (Positionsbyte 33)",
+          "origin_position_bytes": [
+            212,
+            40,
+            32
+          ],
+          "origin_position_hex": "d42820",
+          "orientation_property_byte_35": "0x83",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "4845be2ea583654eb8418a946e5a5e47",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                212,
+                40,
+                32
+              ],
+              "position_hex": "d42820"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                32
+              ],
+              "position_hex": "d43020"
+            }
+          ],
+          "record_hex": "d000f6459a6eba6501000000000000004845be2ea583654eb8418a946e5a5e47d428208300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAEhFvi6lg2VOuEGKlG5aXkfUKCCDAMjIyMjIyMjIAAAA",
+          "record_sha256": "681ca1ae5f0c70bd27ebb513cd920624a105eee89c353ab5cbddec22e5c8a4b3"
+        },
+        {
+          "variant": "along_2",
+          "size_cells": [
+            2,
+            1,
+            1
+          ],
+          "orientation": "Längsachse W (Positionsbyte 34)",
+          "origin_position_bytes": [
+            224,
+            40,
+            16
+          ],
+          "origin_position_hex": "e02810",
+          "orientation_property_byte_35": "0x43",
+          "type_signature_hex": "d000f6459a6eba650100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "4af61fb6434fba49a88e6af4f278ada6",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                224,
+                40,
+                16
+              ],
+              "position_hex": "e02810"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                32
+              ],
+              "position_hex": "e02820"
+            }
+          ],
+          "record_hex": "d000f6459a6eba6501000000000000004af61fb6434fba49a88e6af4f278ada6e028104300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAEr2H7ZDT7pJqI5q9PJ4rabgKBBDAMjIyMjIyMjIAAAA",
+          "record_sha256": "8e5203a81d31515bac2c7081c734ad2bf3d67fccc13f2c627e3c1b05951981d0"
+        }
+      ]
+    },
+    {
+      "name": "2x2x1",
+      "size_cells": [
+        2,
+        2,
+        1
+      ],
+      "type_signature_hex": "a402a0d04566fe300100000000000000",
+      "orientation_count": 3,
+      "variants": [
+        {
+          "variant": "plane_0_1",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche U–V (Positionsbytes 32 + 33)",
+          "origin_position_bytes": [
+            200,
+            40,
+            32
+          ],
+          "origin_position_hex": "c82820",
+          "orientation_property_byte_35": "0xBB",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "5ea8a5be7874a949aeddac3c3ac98986",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                200,
+                40,
+                32
+              ],
+              "position_hex": "c82820"
+            },
+            {
+              "position_bytes": [
+                200,
+                48,
+                32
+              ],
+              "position_hex": "c83020"
+            },
+            {
+              "position_bytes": [
+                204,
+                40,
+                32
+              ],
+              "position_hex": "cc2820"
+            },
+            {
+              "position_bytes": [
+                204,
+                48,
+                32
+              ],
+              "position_hex": "cc3020"
+            }
+          ],
+          "record_hex": "a402a0d04566fe3001000000000000005ea8a5be7874a949aeddac3c3ac98986c82820bb00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAF6opb54dKlJrt2sPDrJiYbIKCC7AMjIyMjIyMjIAAAA",
+          "record_sha256": "fce677d9b46a09613370936532dba177bc7089dd2d4be7d2e6efbf06b1a698ee"
+        },
+        {
+          "variant": "plane_0_2",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche U–W (Positionsbytes 32 + 34)",
+          "origin_position_bytes": [
+            220,
+            40,
+            16
+          ],
+          "origin_position_hex": "dc2810",
+          "orientation_property_byte_35": "0x4B",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "c8fd95226802014a8e25c1d5234ad753",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                220,
+                40,
+                16
+              ],
+              "position_hex": "dc2810"
+            },
+            {
+              "position_bytes": [
+                220,
+                40,
+                32
+              ],
+              "position_hex": "dc2820"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                16
+              ],
+              "position_hex": "e02810"
+            },
+            {
+              "position_bytes": [
+                224,
+                40,
+                32
+              ],
+              "position_hex": "e02820"
+            }
+          ],
+          "record_hex": "a402a0d04566fe300100000000000000c8fd95226802014a8e25c1d5234ad753dc28104b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAAMj9lSJoAgFKjiXB1SNK11PcKBBLAMjIyMjIyMjIAAAA",
+          "record_sha256": "8e1e1611e9717a7fa73b95387d1b737124839e669639d303910a7828aa739b43"
+        },
+        {
+          "variant": "plane_1_2",
+          "size_cells": [
+            2,
+            2,
+            1
+          ],
+          "orientation": "Fläche V–W (Positionsbytes 33 + 34)",
+          "origin_position_bytes": [
+            212,
+            40,
+            16
+          ],
+          "origin_position_hex": "d42810",
+          "orientation_property_byte_35": "0x0B",
+          "type_signature_hex": "a402a0d04566fe300100000000000000",
+          "sample_guid_hex_dotnet_byte_order": "32d62e6089ce30448b8433f8e0a9738e",
+          "covered_1x1_reference_cells": [
+            {
+              "position_bytes": [
+                212,
+                40,
+                16
+              ],
+              "position_hex": "d42810"
+            },
+            {
+              "position_bytes": [
+                212,
+                40,
+                32
+              ],
+              "position_hex": "d42820"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                16
+              ],
+              "position_hex": "d43010"
+            },
+            {
+              "position_bytes": [
+                212,
+                48,
+                32
+              ],
+              "position_hex": "d43020"
+            }
+          ],
+          "record_hex": "a402a0d04566fe30010000000000000032d62e6089ce30448b8433f8e0a9738ed428100b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "pAKg0EVm/jABAAAAAAAAADLWLmCJzjBEi4Qz+OCpc47UKBALAMjIyMjIyMjIAAAA",
+          "record_sha256": "9cde6f9a2d8e367a29f64243b23747a6bac3b228556f7ed892bc33e71d3c83ae"
+        }
+      ]
+    }
+  ],
+  "world_axis_calibration": {
+    "reference_block": "1x1x1 at position bytes d4 38 30",
+    "storage_to_world": {
+      "U_position_byte_32": {
+        "world_direction": "right",
+        "world_direction_sign": "negative",
+        "cell_step": -4,
+        "evidence": "XYZ save: three 2x1x1 blocks at relative U offsets -2,-4,-6 from the 1x1x1 origin."
+      },
+      "V_position_byte_33": {
+        "world_direction": "up",
+        "world_direction_sign": "positive",
+        "cell_step": 8,
+        "evidence": "XYZ save: four 2x1x1 blocks at relative V offsets +1,+3,+5,+7."
+      },
+      "W_position_byte_34": {
+        "world_direction": "forward",
+        "world_direction_sign": "negative",
+        "cell_step": -16,
+        "evidence": "XYZ save: five 2x1x1 blocks at relative W offsets -2,-4,-6,-8,-10."
+      }
+    },
+    "interpretation": "For world-direction placement, use U negative for right, V positive for up, and W negative for forward.",
+    "orientation_note": "This maps the translational storage axes. It does not by itself prove how pitch/yaw/roll rotations are encoded."
+  },
+  "rotation_calibration": {
+    "evidence_file": "uvw.bp",
+    "user_description": {
+      "forward_line": "Only Roll was adjusted",
+      "up_line": "Only Yaw was adjusted",
+      "right_line": "Only Pitch was adjusted"
+    },
+    "line_to_euler_axis": {
+      "W_forward": "Roll",
+      "V_up": "Yaw",
+      "U_right": "Pitch"
+    },
+    "xyz_reference_codes": {
+      "U_right": [
+        "0xB3",
+        "0xB3",
+        "0xB3"
+      ],
+      "V_up": [
+        "0x3B",
+        "0x3B",
+        "0x3B",
+        "0x3B"
+      ],
+      "W_forward": [
+        "0x23",
+        "0x22",
+        "0x22",
+        "0x22",
+        "0x22"
+      ]
+    },
+    "uvw_rotation_samples": {
+      "U": [
+        {
+          "source_file": "uvw.bp",
+          "record_index": 4,
+          "block_type": "2x1x1",
+          "line_direction": "U",
+          "relative_anchor_in_grid_cells": -2,
+          "orientation_field_bytes_35_36_hex": "7300",
+          "orientation_code_byte_35": "0x73",
+          "position_bytes_hex": "cc3830",
+          "guid_hex_dotnet_byte_order": "f1269f2a1d06894fb285078d4c8402f8",
+          "record_hex": "d000f6459a6eba650100000000000000f1269f2a1d06894fb285078d4c8402f8cc38307300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAPEmnyodBolPsoUHjUyEAvjMODBzAMjIyMjIyMjIAAAA",
+          "record_sha256": "c2ab55f2b301ff1da91e161d82435e8200d24ce4a33c464a9a8200b7b15d92a2",
+          "user_rotated_euler_axis": "Pitch"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 6,
+          "block_type": "2x1x1",
+          "line_direction": "U",
+          "relative_anchor_in_grid_cells": -4,
+          "orientation_field_bytes_35_36_hex": "9300",
+          "orientation_code_byte_35": "0x93",
+          "position_bytes_hex": "c43830",
+          "guid_hex_dotnet_byte_order": "35744c57196dbb47b2f396a7234e0e8c",
+          "record_hex": "d000f6459a6eba65010000000000000035744c57196dbb47b2f396a7234e0e8cc438309300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAADV0TFcZbbtHsvOWpyNODozEODCTAMjIyMjIyMjIAAAA",
+          "record_sha256": "0d3abcf295a650c8dc26b25a18c7f7e103a320370c288a698d4b2c9fb958faf6",
+          "user_rotated_euler_axis": "Pitch"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 7,
+          "block_type": "2x1x1",
+          "line_direction": "U",
+          "relative_anchor_in_grid_cells": -6,
+          "orientation_field_bytes_35_36_hex": "5b00",
+          "orientation_code_byte_35": "0x5B",
+          "position_bytes_hex": "bc3830",
+          "guid_hex_dotnet_byte_order": "08d9e818b3d0be49bc596f6a9b3d7dea",
+          "record_hex": "d000f6459a6eba65010000000000000008d9e818b3d0be49bc596f6a9b3d7deabc38305b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAAjZ6Biz0L5JvFlvaps9feq8ODBbAMjIyMjIyMjIAAAA",
+          "record_sha256": "1a9d4796edd5359d86b8f81dc949a083b676a19c80efd9628b1bf2313adb7fc2",
+          "user_rotated_euler_axis": "Pitch"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 8,
+          "block_type": "2x1x1",
+          "line_direction": "U",
+          "relative_anchor_in_grid_cells": -8,
+          "orientation_field_bytes_35_36_hex": "bb00",
+          "orientation_code_byte_35": "0xBB",
+          "position_bytes_hex": "b43830",
+          "guid_hex_dotnet_byte_order": "201fee048c8cbd4db4940420159e6a87",
+          "record_hex": "d000f6459a6eba650100000000000000201fee048c8cbd4db4940420159e6a87b43830bb00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAACAf7gSMjL1NtJQEIBWeaoe0ODC7AMjIyMjIyMjIAAAA",
+          "record_sha256": "7ea5391061c2c76db1ebd3c89646a1ddaf83d3c814bb98147d3183fc0babc5f0",
+          "user_rotated_euler_axis": "Pitch"
+        }
+      ],
+      "V": [
+        {
+          "source_file": "uvw.bp",
+          "record_index": 9,
+          "block_type": "2x1x1",
+          "line_direction": "V",
+          "relative_anchor_in_grid_cells": 1,
+          "orientation_field_bytes_35_36_hex": "ab00",
+          "orientation_code_byte_35": "0xAB",
+          "position_bytes_hex": "d44030",
+          "guid_hex_dotnet_byte_order": "ad582e760b07a443aebfcfa2b19e149a",
+          "record_hex": "d000f6459a6eba650100000000000000ad582e760b07a443aebfcfa2b19e149ad44030ab00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAK1YLnYLB6RDrr/PorGeFJrUQDCrAMjIyMjIyMjIAAAA",
+          "record_sha256": "1b59364a371f9ba49954e9003c91e7c2ad4ffc01ce568b63cec8f73baba672d8",
+          "user_rotated_euler_axis": "Yaw"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 10,
+          "block_type": "2x1x1",
+          "line_direction": "V",
+          "relative_anchor_in_grid_cells": 3,
+          "orientation_field_bytes_35_36_hex": "3300",
+          "orientation_code_byte_35": "0x33",
+          "position_bytes_hex": "d45030",
+          "guid_hex_dotnet_byte_order": "eaf611bedb25174d89a7820b11ed58d5",
+          "record_hex": "d000f6459a6eba650100000000000000eaf611bedb25174d89a7820b11ed58d5d450303300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAOr2Eb7bJRdNiaeCCxHtWNXUUDAzAMjIyMjIyMjIAAAA",
+          "record_sha256": "27f934882dbb2c3046dbc01867f056b605fade0a21b0de0186f396e69073c2e9",
+          "user_rotated_euler_axis": "Yaw"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 11,
+          "block_type": "2x1x1",
+          "line_direction": "V",
+          "relative_anchor_in_grid_cells": 5,
+          "orientation_field_bytes_35_36_hex": "8300",
+          "orientation_code_byte_35": "0x83",
+          "position_bytes_hex": "d46030",
+          "guid_hex_dotnet_byte_order": "1489d5650f6cd94a92c6d63159efc85b",
+          "record_hex": "d000f6459a6eba6501000000000000001489d5650f6cd94a92c6d63159efc85bd460308300c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAABSJ1WUPbNlKksbWMVnvyFvUYDCDAMjIyMjIyMjIAAAA",
+          "record_sha256": "7d43aaf7b7fe5bc872d4319470a902c9b30540d7d278648119cd3d36c0a99a85",
+          "user_rotated_euler_axis": "Yaw"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 5,
+          "block_type": "2x1x1",
+          "line_direction": "V",
+          "relative_anchor_in_grid_cells": 7,
+          "orientation_field_bytes_35_36_hex": "1b00",
+          "orientation_code_byte_35": "0x1B",
+          "position_bytes_hex": "d47030",
+          "guid_hex_dotnet_byte_order": "612b17c939410c49a564086ae5b77323",
+          "record_hex": "d000f6459a6eba650100000000000000612b17c939410c49a564086ae5b77323d470301b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAGErF8k5QQxJpWQIauW3cyPUcDAbAMjIyMjIyMjIAAAA",
+          "record_sha256": "85544f84ebcbab8194b84de9ebbf3f3c1a9a7863d18c5f025cc3f3956dfcd0c4",
+          "user_rotated_euler_axis": "Yaw"
+        }
+      ],
+      "W": [
+        {
+          "source_file": "uvw.bp",
+          "record_index": 12,
+          "block_type": "2x1x1",
+          "line_direction": "W",
+          "relative_anchor_in_grid_cells": -2,
+          "orientation_field_bytes_35_36_hex": "6b00",
+          "orientation_code_byte_35": "0x6B",
+          "position_bytes_hex": "d43810",
+          "guid_hex_dotnet_byte_order": "26b94feb9a0b6e4da9e25da80edec395",
+          "record_hex": "d000f6459a6eba65010000000000000026b94feb9a0b6e4da9e25da80edec395d438106b00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAACa5T+uaC25NqeJdqA7ew5XUOBBrAMjIyMjIyMjIAAAA",
+          "record_sha256": "0527620b0cdd31bde130c843b0a68e5d8ac668bdd9e40ebd3d73c81f77773659",
+          "user_rotated_euler_axis": "Roll"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 2,
+          "block_type": "2x1x1",
+          "line_direction": "W",
+          "relative_anchor_in_grid_cells": -4,
+          "orientation_field_bytes_35_36_hex": "0a00",
+          "orientation_code_byte_35": "0x0A",
+          "position_bytes_hex": "d438f0",
+          "guid_hex_dotnet_byte_order": "85a2086a6ce66d43ab9e1e82f923e870",
+          "record_hex": "d000f6459a6eba65010000000000000085a2086a6ce66d43ab9e1e82f923e870d438f00a00c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAIWiCGps5m1Dq54egvkj6HDUOPAKAMjIyMjIyMjIAAAA",
+          "record_sha256": "7dae06c0ac0356e6b588bb1e32e5cc8af49e170006d2321fbf6ed8a6463bca00",
+          "user_rotated_euler_axis": "Roll"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 3,
+          "block_type": "2x1x1",
+          "line_direction": "W",
+          "relative_anchor_in_grid_cells": -6,
+          "orientation_field_bytes_35_36_hex": "4200",
+          "orientation_code_byte_35": "0x42",
+          "position_bytes_hex": "d438d0",
+          "guid_hex_dotnet_byte_order": "368949f15849da478bf0eff8db7d6db7",
+          "record_hex": "d000f6459a6eba650100000000000000368949f15849da478bf0eff8db7d6db7d438d04200c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAADaJSfFYSdpHi/Dv+Nt9bbfUONBCAMjIyMjIyMjIAAAA",
+          "record_sha256": "19ae13176793025c2ff6a8329aa573f3cc73a2b0ca8cd81a35b1110268b76723",
+          "user_rotated_euler_axis": "Roll"
+        },
+        {
+          "source_file": "uvw.bp",
+          "record_index": 1,
+          "block_type": "2x1x1",
+          "line_direction": "W",
+          "relative_anchor_in_grid_cells": -8,
+          "orientation_field_bytes_35_36_hex": "2200",
+          "orientation_code_byte_35": "0x22",
+          "position_bytes_hex": "d438b0",
+          "guid_hex_dotnet_byte_order": "947204e1a4758c499564618470b6af0e",
+          "record_hex": "d000f6459a6eba650100000000000000947204e1a4758c499564618470b6af0ed438b02200c8c8c8c8c8c8c8c8000000",
+          "record_base64": "0AD2RZpuumUBAAAAAAAAAJRyBOGkdYxJlWRhhHC2rw7UOLAiAMjIyMjIyMjIAAAA",
+          "record_sha256": "dab9ae517b0b412f7800b9212ec5c55a4929d87c9e3705079bc7e6f02b562e44",
+          "user_rotated_euler_axis": "Roll"
+        }
+      ]
+    },
+    "limitations": [
+      "Exact degrees per UVW sample were not supplied, so byte-to-degree lookup is not yet solved.",
+      "The one-byte orientation code at record byte 35 changes across rotations; it should be retained as an opaque code, not arithmetically edited.",
+      "The ARGONAUT 90-degree roll observation may be compensated at layout level, but do not modify orientation bytes by guesswork."
+    ]
+  },
+  "source_files": [
+    {
+      "file": "xyz.bp",
+      "size_bytes": 5668,
+      "sha256": "a01733931b2f9919aeb141768249ffee89c27e75e6e5a2e3c7c538967fda9bbc",
+      "record_count": 13,
+      "description": "1x1x1 reference plus 3 right, 4 up, and 5 forward 2x1x1 blocks."
+    },
+    {
+      "file": "uvw.bp",
+      "size_bytes": 5668,
+      "sha256": "a7e9a6d9220f73cffa206557fdab98cd0c3761fdc93caae9b02f880a145476e0",
+      "record_count": 13,
+      "description": "1x1x1 reference plus four 2x1x1 blocks along each direction, with Roll/Yaw/Pitch samples as described by user."
+    }
+  ]
+}

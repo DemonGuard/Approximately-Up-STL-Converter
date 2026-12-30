@@ -1,0 +1,429 @@
+{
+  "name": "BLOCK-TEST 2x1x1 + 2x2x1 – Footprints",
+  "save_id": "75ce43c8-d906-4e68-a891-0a10e28a8f58",
+  "game_version": "1.0.327",
+  "test_purpose": "Empirical verification of large-block occupancy/footprints by replacing every large block with 1x1x1 cells in the same occupied volume.",
+  "coordinate_system": {
+    "X": "left/right",
+    "Y": "front/back",
+    "Z": "up/down",
+    "chunk_size": [
+      16,
+      16,
+      16
+    ],
+    "test_chunk": [
+      2,
+      2,
+      2
+    ]
+  },
+  "position_model": "Base anchor bytes come from the user-confirmed single-cell encoder: A=X; B=Z; C=384+Y; packed=(A<<2)|(B<<11)|(C<<20), little-endian. For each large-block variant, byte 35 is adjusted by XOR delta measured between the original large-block record and the 1x1 record at the same anchor in the controlled paired source saves.",
+  "important_caveat": "The byte-35 XOR transfer from source templates to the new packed XYZ positions is the hypothesis being tested; user in-game replacement save is needed to validate actual footprint and anchoring.",
+  "source_files": [
+    "0ca1588e-a1b3-4ce4-ab6e-4e2a6b0739bb(20261230-010256).bp",
+    "2x1x1 blöcke.bp",
+    "2x2x1 blöcke.bp",
+    "2x1x1 block vorlage aus 1x1x1.bp",
+    "2x2x1 block vorlage aus 1x1x1.bp"
+  ],
+  "block_count": 6,
+  "covered_unit_cells_if_templates_are_correct": 18,
+  "counts": {
+    "2x1x1": 3,
+    "2x2x1": 3
+  },
+  "templates": {
+    "2x1_X": {
+      "byte35_xor_mask": "0xD0",
+      "source_large_byte35": "0x53",
+      "source_unit_byte35": "0x83"
+    },
+    "2x1_Z": {
+      "byte35_xor_mask": "0x00",
+      "source_large_byte35": "0x83",
+      "source_unit_byte35": "0x83"
+    },
+    "2x1_Y": {
+      "byte35_xor_mask": "0xC0",
+      "source_large_byte35": "0x43",
+      "source_unit_byte35": "0x83"
+    },
+    "2x2_XZ": {
+      "byte35_xor_mask": "0x38",
+      "source_large_byte35": "0xBB",
+      "source_unit_byte35": "0x83"
+    },
+    "2x2_XY": {
+      "byte35_xor_mask": "0xC8",
+      "source_large_byte35": "0x4B",
+      "source_unit_byte35": "0x83"
+    },
+    "2x2_YZ": {
+      "byte35_xor_mask": "0x88",
+      "source_large_byte35": "0x0B",
+      "source_unit_byte35": "0x83"
+    }
+  },
+  "blocks": [
+    {
+      "id": "A",
+      "kind": "2x1x1",
+      "variant": "along_X",
+      "orientation": "2x1_X",
+      "anchor": [
+        34,
+        34,
+        34
+      ],
+      "cells": [
+        [
+          34,
+          34,
+          34
+        ],
+        [
+          35,
+          34,
+          34
+        ]
+      ],
+      "coord": "X2.2 / Y2.2 / Z2.2",
+      "guid": "9fccacbd-930c-4a77-8d62-30061055466f",
+      "base_unit_key": "88 10 21 1A",
+      "large_key": "88 10 21 CA",
+      "byte35_xor_mask": "0xD0",
+      "source_large_anchor": "C8 28 20",
+      "source_large_byte35": "0x53",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        34,
+        34,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          34,
+          34,
+          34
+        ],
+        [
+          35,
+          34,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "kind": "2x1x1",
+      "variant": "along_Y",
+      "orientation": "2x1_Y",
+      "anchor": [
+        38,
+        34,
+        34
+      ],
+      "cells": [
+        [
+          38,
+          34,
+          34
+        ],
+        [
+          38,
+          35,
+          34
+        ]
+      ],
+      "coord": "X2.6 / Y2.2 / Z2.2",
+      "guid": "117ee68a-9d25-4628-8a5d-f2a078334d69",
+      "base_unit_key": "98 10 21 1A",
+      "large_key": "98 10 21 DA",
+      "byte35_xor_mask": "0xC0",
+      "source_large_anchor": "E0 28 10",
+      "source_large_byte35": "0x43",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        38,
+        34,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          38,
+          34,
+          34
+        ],
+        [
+          38,
+          35,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "kind": "2x1x1",
+      "variant": "along_Z",
+      "orientation": "2x1_Z",
+      "anchor": [
+        42,
+        34,
+        34
+      ],
+      "cells": [
+        [
+          42,
+          34,
+          34
+        ],
+        [
+          42,
+          34,
+          35
+        ]
+      ],
+      "coord": "X2.10 / Y2.2 / Z2.2",
+      "guid": "60bf3177-c396-4dad-9e83-9d9d2ba16aff",
+      "base_unit_key": "A8 10 21 1A",
+      "large_key": "A8 10 21 1A",
+      "byte35_xor_mask": "0x00",
+      "source_large_anchor": "D4 28 20",
+      "source_large_byte35": "0x83",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        42,
+        34,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          42,
+          34,
+          34
+        ],
+        [
+          42,
+          34,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "D",
+      "kind": "2x2x1",
+      "variant": "plane_XY",
+      "orientation": "2x2_XY",
+      "anchor": [
+        34,
+        40,
+        34
+      ],
+      "cells": [
+        [
+          34,
+          40,
+          34
+        ],
+        [
+          35,
+          40,
+          34
+        ],
+        [
+          34,
+          41,
+          34
+        ],
+        [
+          35,
+          41,
+          34
+        ]
+      ],
+      "coord": "X2.2 / Y2.8 / Z2.2",
+      "guid": "e5bb0b9b-af4f-433b-a766-b0ff6521d6bd",
+      "base_unit_key": "88 10 81 1A",
+      "large_key": "88 10 81 D2",
+      "byte35_xor_mask": "0xC8",
+      "source_large_anchor": "DC 28 10",
+      "source_large_byte35": "0x4B",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        34,
+        40,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          34,
+          40,
+          34
+        ],
+        [
+          35,
+          40,
+          34
+        ],
+        [
+          34,
+          41,
+          34
+        ],
+        [
+          35,
+          41,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "E",
+      "kind": "2x2x1",
+      "variant": "plane_XZ",
+      "orientation": "2x2_XZ",
+      "anchor": [
+        40,
+        40,
+        34
+      ],
+      "cells": [
+        [
+          40,
+          40,
+          34
+        ],
+        [
+          41,
+          40,
+          34
+        ],
+        [
+          40,
+          40,
+          35
+        ],
+        [
+          41,
+          40,
+          35
+        ]
+      ],
+      "coord": "X2.8 / Y2.8 / Z2.2",
+      "guid": "d3261908-944f-45a9-804a-b40e39536f95",
+      "base_unit_key": "A0 10 81 1A",
+      "large_key": "A0 10 81 22",
+      "byte35_xor_mask": "0x38",
+      "source_large_anchor": "C8 28 20",
+      "source_large_byte35": "0xBB",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        40,
+        40,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          40,
+          40,
+          34
+        ],
+        [
+          41,
+          40,
+          34
+        ],
+        [
+          40,
+          40,
+          35
+        ],
+        [
+          41,
+          40,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "F",
+      "kind": "2x2x1",
+      "variant": "plane_YZ",
+      "orientation": "2x2_YZ",
+      "anchor": [
+        46,
+        40,
+        34
+      ],
+      "cells": [
+        [
+          46,
+          40,
+          34
+        ],
+        [
+          46,
+          41,
+          34
+        ],
+        [
+          46,
+          40,
+          35
+        ],
+        [
+          46,
+          41,
+          35
+        ]
+      ],
+      "coord": "X2.14 / Y2.8 / Z2.2",
+      "guid": "b4d67ae3-837e-4ea3-bcde-41ebf9d74fb0",
+      "base_unit_key": "B8 10 81 1A",
+      "large_key": "B8 10 81 92",
+      "byte35_xor_mask": "0x88",
+      "source_large_anchor": "D4 28 10",
+      "source_large_byte35": "0x0B",
+      "source_unit_byte35": "0x83",
+      "absolute_anchor_xyz": [
+        46,
+        40,
+        34
+      ],
+      "covered_cells_xyz": [
+        [
+          46,
+          40,
+          34
+        ],
+        [
+          46,
+          41,
+          34
+        ],
+        [
+          46,
+          40,
+          35
+        ],
+        [
+          46,
+          41,
+          35
+        ]
+      ]
+    }
+  ],
+  "validation": {
+    "header_length_5044": true,
+    "all_records_48_bytes": true,
+    "type_signatures_match": true,
+    "unique_guids": true,
+    "unique_anchor_keys": true,
+    "non_overlapping_expected_footprints": true,
+    "all_footprints_within_test_chunk": true,
+    "record_count_matches_file": true
+  },
+  "bp_sha256": "d729cf214c4769eacbccf97172cecbebea2103ce7a4275ae1a8273e40c29b9a9"
+}
